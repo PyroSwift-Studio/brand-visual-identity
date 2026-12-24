@@ -7,9 +7,9 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              1.0,
-              1.0,
-              1.0
+              1,
+              1,
+              1
             ],
             "hex": "#FFFFFF"
           },
@@ -26,7 +26,7 @@
             ],
             "hex": "#F7F6F4"
           },
-          "$description": "Reference Logo Warm Alabaster Canvas (oklch 97.3% 0.003 84.6)"
+          "$description": "Warm Alabaster Canvas (oklch 97.3% 0.003 84.6)"
         },
         "200": {
           "$type": "color",
@@ -39,7 +39,7 @@
             ],
             "hex": "#ECEAE4"
           },
-          "$description": "600gsm cotton secondary surface"
+          "$description": "Secondary warm paper surface"
         },
         "300": {
           "$type": "color",
@@ -52,61 +52,87 @@
             ],
             "hex": "#DDD9D0"
           },
-          "$description": "1px warm stone hairline"
+          "$description": "Subtle architectural divider hairline on light surfaces"
+        },
+        "400": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.541176,
+              0.517647,
+              0.47451
+            ],
+            "hex": "#8A8479"
+          },
+          "$description": "Light-mode non-text control border (WCAG 3.44:1 on #F7F6F4, 3.71:1 on #FFFFFF)"
         }
       },
       "obsidian": {
-        "950": {
+        "250": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.031373,
-              0.035294,
-              0.047059
+              0.729412,
+              0.760784,
+              0.815686
             ],
-            "hex": "#08090C"
+            "hex": "#BAC2D0"
           },
-          "$description": "Gaming Deep Void anti-halation canvas"
+          "$description": "Dark-mode secondary and caption ink (WCAG 10.37:1 on #111317)"
         },
-        "900": {
+        "400": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.058824,
-              0.058824,
-              0.07451
+              0.427451,
+              0.462745,
+              0.533333
             ],
-            "hex": "#0F0F13"
+            "hex": "#6D7688"
           },
-          "$description": "Reference Mark Obsidian Core & light-mode primary ink (WCAG 17.71:1, Lc +100.2)"
+          "$description": "Dark-mode non-text control border (WCAG 3.69:1 on #1A1D24, 4.07:1 on #111317, 4.36:1 on #08090C)"
         },
-        "850": {
+        "500": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.066667,
-              0.07451,
-              0.090196
+              0.290196,
+              0.305882,
+              0.341176
             ],
-            "hex": "#111317"
+            "hex": "#4A4E57"
           },
-          "$description": "Tech Engineering Slate primary canvas"
+          "$description": "Light-mode secondary ink (WCAG 7.72:1 on #F7F6F4)"
         },
-        "800": {
+        "600": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.07451,
-              0.086275,
-              0.117647
+              0.2,
+              0.215686,
+              0.243137
             ],
-            "hex": "#13161E"
+            "hex": "#33373E"
           },
-          "$description": "Gaming HUD elevated module"
+          "$description": "Reference mark dorsal slate facet (Pantone 432 C)"
+        },
+        "650": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.180392,
+              0.203922,
+              0.258824
+            ],
+            "hex": "#2E3442"
+          },
+          "$description": "Dark-void calibrated mark shadow facet"
         },
         "750": {
           "$type": "color",
@@ -121,57 +147,57 @@
           },
           "$description": "Tech UI elevated panel"
         },
-        "650": {
+        "800": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.180392,
-              0.203922,
-              0.258824
+              0.07451,
+              0.086275,
+              0.117647
             ],
-            "hex": "#2E3442"
+            "hex": "#13161E"
           },
-          "$description": "Dark-Void Calibrated Mark shadow facet (prevents OLED silhouette collapse)"
+          "$description": "Gaming elevated module"
         },
-        "600": {
+        "850": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.2,
-              0.215686,
-              0.243137
+              0.066667,
+              0.07451,
+              0.090196
             ],
-            "hex": "#33373E"
+            "hex": "#111317"
           },
-          "$description": "Reference Mark Dorsal Slate facet (Pantone 432 C)"
+          "$description": "Tech Engineering Slate primary canvas"
         },
-        "500": {
+        "900": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.290196,
-              0.305882,
-              0.341176
+              0.058824,
+              0.058824,
+              0.07451
             ],
-            "hex": "#4A4E57"
+            "hex": "#0F0F13"
           },
-          "$description": "Light-mode secondary ink (WCAG 7.72:1, Lc +83.5)"
+          "$description": "Obsidian Core and light-mode primary ink (WCAG 17.71:1 on #F7F6F4)"
         },
-        "250": {
+        "950": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.729412,
-              0.760784,
-              0.815686
+              0.031373,
+              0.035294,
+              0.047059
             ],
-            "hex": "#BAC2D0"
+            "hex": "#08090C"
           },
-          "$description": "APCA-audited dark-mode secondary & 12px mono ink (WCAG 10.37:1, APCA Lc -68.8)"
+          "$description": "Gaming Deep Void anti-halation canvas"
         }
       },
       "ember": {
@@ -180,26 +206,26 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              1.0,
+              1,
               0.552941,
               0.380392
             ],
             "hex": "#FF8D61"
           },
-          "$description": "High-APCA dark-mode CTA hover/active fill (WCAG 8.76:1, Lc +59.4 with #08090C ink)"
+          "$description": "Dark-mode primary CTA hover fill (WCAG 8.76:1 with #08090C ink)"
         },
         "400": {
           "$type": "color",
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              1.0,
+              1,
               0.368627,
               0.168627
             ],
             "hex": "#FF5E2B"
           },
-          "$description": "Radiant Pyro Ember (Pantone Orange 021 C; Display-P3 0.927 0.412 0.241)"
+          "$description": "Radiant Pyro Ember for dark-mode signals, accent text, and primary CTA fill (WCAG 6.53:1 with #08090C ink)"
         },
         "500": {
           "$type": "color",
@@ -212,7 +238,7 @@
             ],
             "hex": "#EF4F24"
           },
-          "$description": "Canonical Ventral Pyro Ember (Pantone 1655 C / 1655 U; Display-P3 0.867 0.356 0.211)"
+          "$description": "Canonical Ventral Pyro Ember (Pantone 1655 C; Display-P3 0.867 0.356 0.211)"
         },
         "700": {
           "$type": "color",
@@ -225,7 +251,61 @@
             ],
             "hex": "#B8320E"
           },
-          "$description": "OKLCH 35deg Burnt Mineral Ember for accessible light-mode text (WCAG 5.55:1, Lc +73.3)"
+          "$description": "Burnt Mineral Ember for accessible light-mode text and focus rings (WCAG 5.55:1 on #F7F6F4)"
+        }
+      },
+      "cobalt": {
+        "300": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.607843,
+              0.772549,
+              1
+            ],
+            "hex": "#9BC5FF"
+          },
+          "$description": "Dark-mode accessible cobalt flame text (WCAG 10.47:1 on #111317, 9.50:1 on #1A1D24)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.458824,
+              0.654902,
+              1
+            ],
+            "hex": "#75A7FF"
+          },
+          "$description": "Dark-mode cobalt thermal seam signal and dark secondary mark facet (WCAG 7.73:1 on #111317)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.129412,
+              0.309804,
+              0.87451
+            ],
+            "hex": "#214FDF"
+          },
+          "$description": "Canonical light-mode cobalt thermal seam signal and positive secondary mark facet (WCAG 5.99:1 on #F7F6F4)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.086275,
+              0.243137,
+              0.666667
+            ],
+            "hex": "#163EAA"
+          },
+          "$description": "Light-mode accessible cobalt flame text for research and precision labels (WCAG 8.44:1 on #F7F6F4)"
         }
       },
       "status": {
@@ -240,7 +320,7 @@
             ],
             "hex": "#1F9D6B"
           },
-          "$description": "Orthogonal emerald build/nominal state"
+          "$description": "Orthogonal emerald nominal state (always paired with icon and text label)"
         },
         "info": {
           "$type": "color",
@@ -253,7 +333,7 @@
             ],
             "hex": "#28B5E1"
           },
-          "$description": "Orthogonal telemetry cyan"
+          "$description": "Orthogonal system info cyan (always paired with icon and text; distinct from Cobalt Flame)"
         },
         "warning": {
           "$type": "color",
@@ -266,7 +346,7 @@
             ],
             "hex": "#E5A91A"
           },
-          "$description": "Distinct solar gold warning (hue-separated from Pyro Ember CTA)"
+          "$description": "Solar gold warning state (hue-separated from Pyro Ember)"
         },
         "destructive": {
           "$type": "color",
@@ -279,7 +359,7 @@
             ],
             "hex": "#E12D53"
           },
-          "$description": "Distinct crimson-rose error/destructive (hue-separated from Pyro Ember CTA)"
+          "$description": "Crimson error and destructive state (hue-separated from Pyro Ember)"
         }
       }
     },
@@ -355,18 +435,18 @@
           "$type": "cubicBezier",
           "$value": [
             0.16,
-            1.0,
+            1,
             0.3,
-            1.0
+            1
           ]
         },
         "origamiSnap": {
           "$type": "cubicBezier",
           "$value": [
             0.2,
-            0.0,
-            0.0,
-            1.0
+            0,
+            0,
+            1
           ]
         }
       },

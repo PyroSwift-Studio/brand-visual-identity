@@ -1,22 +1,32 @@
 # Changelog
 
-All notable changes to the **PyroSwift Studio Brand Visual Identity System** are documented in this file.
+All notable changes to the PyroSwift Studio Brand Visual Identity System are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.1.0] - 2026-12-24
+## [2.2.0] - 2026-12-25
 
 ### Added
-- **Optical Navigation Cut & Outlined Masters:** Added optically heavier `horizontal-nav` lockups and converted all horizontal, compact, gallery, division, and banner wordmarks to outlined Space Grotesk paths.
-- **Machine-Readable Rules & 1x Optical Proofs:** Added `assets/production-rules.json`, `assets/proofs/optical-metrics.json`, `optical-proof-1x.png`, `gallery-stencil-proof-1x.png`, `social-crop-study.png`, and `logo-off.svg`.
-- **Editorial Practice Studies:** Added bespoke 4:3 visual studies (`assets/artwork/study_design_fold.png`, `study_tech_edge.png`, `study_gaming_reveal.png`) driving Plates 01 through 04 and the logo-off comparison.
-- **DTCG Resolver Parity Checks:** Added `tokens/pyroswift.primitives.json` and `scripts/resolve-tokens.mjs` to validate all three polarity modes, 21 CSS role bindings, 18 sRGB AA text pairs, and negative alias controls.
-- **Reproducible Build Pipeline:** Added `scripts/build-art.py` and `scripts/build-docs.py` (supporting `resvg-py` or Inkscape) to regenerate artwork, Markdown docs, the offline HTML gallery, and the 10-page PDF manual from one rule record.
+- **Unified Dual-Temperature Palette (`tokens/`):** Promoted `primitive.color.cobalt.300/400/500/700` plus semantic `text.cobalt` and `signal.cobalt` roles across `design-alabaster`, `tech-obsidian`, and `gaming-void`.
+- **Accessible Control Border Tokens:** Added `primitive.color.alabaster.400` (`#8A8479`), `primitive.color.obsidian.400` (`#6D7688`), and semantic `border.control` across all three modes (each >= 3.0:1 on both canvas and elevated panels).
+- **Approved Secondary Mark (Cobalt Thermal Seam):** Promoted 8 exact-geometry Cobalt Thermal Seam SVGs (positive and darkvoid standalone, micro, horizontal, and nav lockups) into `assets/logos/` for R&D publications and precision tooling editions.
+- **Root Design Direction (`DESIGN.md`):** Documented explicit liveliness dials (`ENERGY 2 / RHYTHM 2 / MOTION 1`), palette proportion rules, typography rationale, and one-line visual decision records.
+- **Refined Editorial Imagery (`assets/artwork/`):** Added Nano Banana architectural photography (`study-design-fold.jpg`, `study-dual-thermal.jpg`) alongside `study-tech-seam.jpg` and `study-gaming-world.jpg` to replace flat vector study placeholders.
+- **Portable Brand Book Builder (`scripts/build-brand-book.mjs`):** Generates the interactive HTML Brand Book (`docs/index.html`) and print-ready 10-page landscape PDF Brand Book (`docs/PyroSwift_Brand_Identity_Manual.pdf`) with Node.js and headless Chrome.
 
 ### Changed
-- **Micro Mark & GitHub Org Avatars:** Redesigned the 16 to 31 px micro symbol directly from the canonical swift contour (preserving the crown, beak, neck notch, and forked tail) and restored the canonical 18-facet darkvoid swift on 1024 px GitHub Org avatars.
-- **Division Lockups & X Header Safe Zone:** Normalized `DESIGN`, `TECH`, and `GAMING` division labels to a uniform 38 px optical cap height and adjusted the 1500x500 X header layout so the wordmark and full swift stay intact inside the 1120x500 center crop.
-- **Secondary Motif & Documentation:** Aligned `pyroswift_secondary_motif_aerodynamics.svg` to the v2.1 80/15/5 surface ratio, retired the 120 px wordmark floor in favor of 160 px (nav/compact) and 240 px (full/gallery) floors, and rebuilt the PDF manual and offline HTML gallery with cleaner layouts and consistent American English copy.
+- **Token Validator (`scripts/resolve-tokens.mjs`, `scripts/validate.mjs`):** Expanded checks to 30 CSS role comparisons, 24 normal-text AA pairs (>= 4.5:1), 18 non-text pairs (>= 3.0:1), `DESIGN.md` presence, and Cobalt Thermal Seam outlined wordmarks.
+- **Documentation & Copy:** Rewrote `README.md`, `docs/specification.md`, and `experiments/blue-combustion/` records for natural prose, removing em dashes and AI-rhythm boilerplate.
+- **Blue Combustion Study Archive (`experiments/blue-combustion/`):** Converged the issue #2 study into v2.2.0, replaced `editorial-ignition.jpg` with the refined architectural fold study, and removed the redundant 10.1 MB standalone HTML dump.
+
+## [2.1.0] - 2026-12-24
+
+- Retained canonical master swift silhouette and ember; outlined horizontal, navigation, compact, gallery and division lockups.
+- Defined visible-bound avatar geometry in one rule record; distinct micro avatar and dark micro symbol, upload-ready social crops.
+- Replaced repeated brand-first specimens with original content-first vector art, logo-off study and real-pixel optical proofs.
+- Preserved primitive namespace in selected resolver sources; checked three modes, CSS parity, text contrast and failures.
+- Rebuilt Markdown/PDF/HTML from the production record; removed stale v1 claims and ambiguous licensing from the kit social card.
+- Explicitly deferred press/device/platform and viewer approval; blue-fire exploration remained separate.
 
 ## [2.0.0] - 2026-12-24
 
@@ -40,7 +50,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ## [1.0.0] - 2026-12-24
 
 ### Added
-- Initial master release of the PyroSwift Studio Brand Visual Identity System (*Thermal Precision & Faceted Aerodynamics*).
+- Initial master release of the PyroSwift Studio Brand Visual Identity System.
 - 18-facet / 27-node origami swift mark architecture (`+24.7°` flight vector, `157.2°` wing sweep).
-- Triple-polarity surface system (`DESIGN`, `TECH`, `GAMING`), modular typography triad (`Space Grotesk`, `Inter`, `JetBrains Mono`), and 5 scenario visual plates.
+- Triple-polarity surface system (`DESIGN`, `TECH`, `GAMING`), typography system (`Space Grotesk`, `Inter`, `JetBrains Mono`), and 5 scenario visual plates.
 - Printable Brand Identity Standards Manual (`docs/PyroSwift_Brand_Identity_Manual.pdf`) and interactive HTML preview portal (`docs/index.html`).

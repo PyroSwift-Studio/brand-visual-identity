@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img"><defs><linearGradient id="ignition-beak" gradientUnits="userSpaceOnUse" x1="675" y1="426" x2="740" y2="426"><stop stop-color="#214FDF" offset="0" /><stop stop-color="#A7C4FF" offset="0.23" /><stop stop-color="#F5F3E9" offset="0.49" /><stop stop-color="#A7C4FF" offset="0.73" /><stop stop-color="#214FDF" offset="1" /></linearGradient><linearGradient id="ignition-keel" gradientUnits="userSpaceOnUse" x1="368" y1="609" x2="669" y2="437"><stop stop-color="#214FDF" offset="0" /><stop stop-color="#214FDF" offset="0.63" /><stop stop-color="#A7C4FF" offset="0.86" /><stop stop-color="#214FDF" offset="1" /></linearGradient></defs><title>PyroSwift EXPERIMENT — ignition light circle; not approved</title><desc>PyroSwift xcom circle alabaster design</desc>
+<defs><clipPath id="mask"><circle cx="512" cy="512" r="512" /></clipPath></defs><g clip-path="url(#mask)"><rect x="0" y="0" width="1024" height="1024" fill="#F7F6F4" /><circle cx="512" cy="512" r="493" fill="none" stroke="#DDD9D0" stroke-width="20.48" /><g transform="translate(211.0957 188.8711) scale(0.7585)"><g class="pyroswift-mark">
+    <polygon points="21,75 420,239 381,21 588,265 572,371 657,355 695,377 704,398 740,421 669,437 569,551 368,609 199,804 285,629 41,742 367,498 292,349" fill="#14161B" />
+    <polygon id="F01" data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="#34373E" stroke="#34373E" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F02" data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F03" data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="#555962" stroke="#555962" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F04" data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="#4F535C" stroke="#4F535C" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F05" data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F06" data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="#214FDF" stroke="#214FDF" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F07" data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="#34373E" stroke="#34373E" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F08" data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="#4C5059" stroke="#4C5059" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F09" data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="#2C2F36" stroke="#2C2F36" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F10" data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="#262930" stroke="#262930" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F11" data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="#1A1C21" stroke="#1A1C21" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F12" data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="url(#ignition-beak)" stroke="url(#ignition-beak)" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F13" data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F14" data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="url(#ignition-keel)" stroke="url(#ignition-keel)" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F15" data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="#34373E" stroke="#34373E" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F16" data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="#214FDF" stroke="#214FDF" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F17" data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F18" data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="#214FDF" stroke="#214FDF" stroke-width="0.65" stroke-linejoin="round" />
+  </g></g></g>
+</svg>

@@ -1,30 +1,45 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg"><img src="assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg" width="480" alt="PyroSwift Studio"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg"><img src="assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg" width="460" alt="PyroSwift Studio"></picture></p>
 
-# Form. Systems. Worlds.
+# PyroSwift Studio Brand Visual Identity (v2.2.0)
 
-**PyroSwift Studio Brand Visual Identity System (v2.1.0).** Matte neutral surfaces, faceted geometry, and a single warm ember edge across design, tech, and gaming.
+Official brand book, vector and raster marks, social upload masters, and W3C DTCG 2025.10 design tokens for PyroSwift Studio across Design, Tech, and Gaming.
 
-<img src="assets/plates/plate_01_bento_system_overview.svg" alt="PyroSwift Studio system overview showing the Design fold, Tech edge, and Gaming threshold studies." width="100%">
+<img src="assets/artwork/study-dual-thermal.jpg" alt="Matte obsidian and basalt architectural planes with a recessed ember edge and a separate cobalt precision seam" width="100%">
 
-[**Interactive brand gallery**](docs/index.html) · [Production specification](docs/specification.md) · [PDF manual](docs/PyroSwift_Brand_Identity_Manual.pdf) · [Optical proof (1x PNG)](assets/proofs/optical-proof-1x.png)
+- [**Interactive Brand Book**](docs/index.html) (open locally in any browser; works offline)
+- [**PDF Brand Book**](docs/PyroSwift_Brand_Identity_Manual.pdf) (10-page landscape manual)
+- [**Production Specification**](docs/specification.md) · [**Design Direction (`DESIGN.md`)**](DESIGN.md) · [**1× Optical Proof**](assets/proofs/optical-proof-1x.png)
 
-## Asset selection by size
+## Unified Dual-Temperature System
 
-Pick the optical master built for the target size instead of scaling one SVG across every slot.
+Starting in v2.2.0, PyroSwift uses one faceted swift silhouette and two governed thermal color registers over matte neutral surfaces (Alabaster `#F7F6F4` on light layouts; Obsidian `#08090C` to `#1A1D24` on dark layouts):
 
-| Context | Source |
-|---|---|
-| 16 to 31 px icon | [Light micro](assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg) / [Dark micro](assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg) / [Adaptive favicon](assets/logos/symbols/pyroswift_favicon_adaptive_light-dark.svg) |
-| 32 px and up, or narrow header | [Positive symbol](assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg) / [Dark symbol](assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg) |
-| 160 px+ nav and compact lockups | [Nav](assets/logos/lockups/pyroswift_lockup_horizontal-nav_positive_RGB.svg) / [Dark nav](assets/logos/lockups/pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg) / [Compact vertical](assets/logos/lockups/pyroswift_lockup_vertical-compact_positive_RGB.svg) |
-| 240 px+ full lockups | [Horizontal](assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg) / [Dark horizontal](assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg) / [Gallery](assets/logos/lockups/pyroswift_lockup_vertical-gallery_positive_RGB.svg) |
-| Social profiles | [Circle upload](assets/social/avatars/pyroswift_avatar_xcom_upload_master_1024.png) / [GitHub Org](assets/social/avatars/pyroswift_avatar_github_org_upload_master_1024.png) / [Borderless app](assets/social/avatars/pyroswift_avatar_app_steam_borderless_master_1024.png) |
-| Social banners | [X header PNG](assets/social/banners/pyroswift_banner_xcom_header_1500x500.png) / [OpenGraph PNG](assets/social/banners/pyroswift_banner_github_opengraph_1280x640.png) |
-| Single-ink production | [Knockout stencil](assets/logos/symbols/pyroswift_symbol_stencil_1color_knockout.svg) |
+| Register | Hex tokens (light / dark) | Ownership |
+| --- | --- | --- |
+| **Ember (primary)** | `#EF4F24` mark · `#B8320E` light text (`5.55:1`) · `#FF5E2B` dark accent & CTA fill (`6.53:1` with `#08090C` ink) | Master brand mark, primary CTAs, keyboard focus indicators, navigation routes, everyday touchpoints |
+| **Cobalt Flame (secondary)** | `#214FDF` light edge (`5.99:1`) · `#163EAA` light text (`8.44:1`) · `#75A7FF` dark edge (`7.73:1`) · `#9BC5FF` dark text (`10.47:1`) | Research editions, engineering calibration highlights, telemetry markers, bounded world anomalies |
 
-Master SVG lockups and social banners use outlined Space Grotesk paths, so they render cleanly without loading external fonts. Browse [all logos](assets/logos/), [all social masters](assets/social/), [editorial studies](assets/artwork/), and [production rules](assets/production-rules.json).
+Keep at least 80% of a routine layout neutral, roughly 15% structural graphite or slate, and at most 5% combined thermal signal. Let one temperature lead per surface unless the composition deliberately contrasts an Ember route against a Cobalt research event. Semantic status colors (`success`, `info`, `warning`, `destructive`) always ship with text labels and shapes so Cobalt Flame is never confused with system `info`.
 
-## Design tokens
+## Choose the Right Asset
+
+Master SVGs outline all typography so consumers have zero runtime font dependency. Pick by rendered size and register rather than scaling one file down:
+
+| Use case | Ember master (primary) | Cobalt Thermal Seam (R&D secondary) |
+| --- | --- | --- |
+| 16–31 px icon | [Light micro](assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg) · [Dark micro](assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg) · [Adaptive favicon](assets/logos/symbols/pyroswift_favicon_adaptive_light-dark.svg) | [Light micro](assets/logos/symbols/pyroswift_symbol_cobalt-seam_micro_16px-32px_RGB.svg) · [Dark micro](assets/logos/symbols/pyroswift_symbol_cobalt-seam_micro_16px-32px_darkvoid_RGB.svg) |
+| 32 px+ standalone | [Positive](assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg) · [Darkvoid](assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg) | [Positive](assets/logos/symbols/pyroswift_symbol_cobalt-seam_positive_RGB.svg) · [Darkvoid](assets/logos/symbols/pyroswift_symbol_cobalt-seam_darkvoid_RGB.svg) |
+| 160 px+ nav / compact | [Positive nav](assets/logos/lockups/pyroswift_lockup_horizontal-nav_positive_RGB.svg) · [Dark nav](assets/logos/lockups/pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg) · [Compact vertical](assets/logos/lockups/pyroswift_lockup_vertical-compact_positive_RGB.svg) | [Positive nav](assets/logos/lockups/pyroswift_lockup_cobalt-seam_horizontal-nav_positive_RGB.svg) · [Dark nav](assets/logos/lockups/pyroswift_lockup_cobalt-seam_horizontal-nav_darkvoid_RGB.svg) |
+| 240 px+ full lockup | [Positive horizontal](assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg) · [Dark horizontal](assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg) · [Gallery vertical](assets/logos/lockups/pyroswift_lockup_vertical-gallery_positive_RGB.svg) | [Positive horizontal](assets/logos/lockups/pyroswift_lockup_cobalt-seam_horizontal_positive_RGB.svg) · [Dark horizontal](assets/logos/lockups/pyroswift_lockup_cobalt-seam_horizontal_darkvoid_RGB.svg) |
+| Social profiles | [Circle upload](assets/social/avatars/pyroswift_avatar_xcom_upload_master_1024.png) · [GitHub Org](assets/social/avatars/pyroswift_avatar_github_org_upload_master_1024.png) · [App / Steam](assets/social/avatars/pyroswift_avatar_app_steam_borderless_master_1024.png) | Use Ember masters for studio-wide social profiles |
+| Social banners | [X header (1500×500)](assets/social/banners/pyroswift_banner_xcom_header_1500x500.png) · [OpenGraph (1280×640)](assets/social/banners/pyroswift_banner_github_opengraph_1280x640.png) | Reserved for primary studio presence |
+| Single ink | [Knockout stencil](assets/logos/symbols/pyroswift_symbol_stencil_1color_knockout.svg) (verify tolerance on physical sample) | Same single-ink stencil |
+
+Browse [all logos](assets/logos/), [all social masters](assets/social/), [editorial artwork](assets/artwork/), and [production rules](assets/production-rules.json).
+
+## Use the Design Tokens
+
+Install from GitHub and import the CSS custom properties:
 
 ```sh
 npm install github:PyroSwift-Studio/brand-visual-identity
@@ -34,25 +49,38 @@ npm install github:PyroSwift-Studio/brand-visual-identity
 @import "@pyroswift/brand-visual-identity/tokens.css";
 ```
 
+Set the vertical polarity on the document root (`design`, `tech`, or `gaming`):
+
 ```html
 <html lang="en" data-vertical="tech">
 ```
 
-Set `data-vertical` to `design`, `tech`, or `gaming`. Pull semantic roles (`--ps-surface-canvas`, `--ps-surface-elevated`, `--ps-text-primary`, `--ps-text-secondary`, `--ps-text-accent`, and `--ps-signal-ember`) rather than binding raw accent swatches directly to text.
+Prefer semantic variables over raw hex values:
 
-Files: [Source JSON](tokens/pyroswift.tokens.json) · [Resolver](tokens/pyroswift.resolver.json) · [Derived primitives](tokens/pyroswift.primitives.json) · [CSS](tokens/pyroswift-tokens.css).
+- Surfaces: `--ps-surface-canvas`, `--ps-surface-elevated`
+- Text: `--ps-text-primary`, `--ps-text-secondary`, `--ps-text-accent` (Ember), `--ps-text-cobalt` (Cobalt)
+- Borders: `--ps-border-hairline` (dividers), `--ps-border-control` (3:1+ interactive boundaries)
+- Signals: `--ps-signal-ember`, `--ps-signal-cobalt`
 
-## Verification and rebuilds
+Token sources: [pyroswift.tokens.json](tokens/pyroswift.tokens.json) · [pyroswift.resolver.json](tokens/pyroswift.resolver.json) · [pyroswift.primitives.json](tokens/pyroswift.primitives.json) · [pyroswift-tokens.css](tokens/pyroswift-tokens.css).
+
+## Verify and Rebuild
 
 ```sh
 npm run validate
 npm run resolve
 ```
 
-The zero-dependency validator checks all three resolved polarity modes, 21 CSS role bindings, 18 normal-text contrast pairs (all 4.5:1 or higher on sRGB), broken-alias rejection controls, and asset integrity. On light surfaces, white text on brand ember `#EF4F24` measures 3.61:1 and on radiant ember `#FF5E2B` measures 3.05:1; pair radiant ember buttons with dark ink `#08090C` (6.53:1), and use `#B8320E` for accent text on alabaster. Display-P3 art accents sit alongside the sRGB text baseline.
+`npm run validate` runs with zero external npm dependencies and checks all 3 resolved modes, 30 CSS role comparisons, 24 normal-text sRGB pairs (`>= 4.5:1`), 18 non-text border and signal pairs (`>= 3.0:1`), 4 negative alias controls, outlined SVG lockups, and PNG headers.
 
-To rebuild artwork and docs from source, run `python3 scripts/build-art.py` followed by `python3 scripts/build-docs.py`. The scripts require Python 3, Pillow, fontTools, ReportLab, either `resvg-py` or Inkscape, and local Space Grotesk, Inter, and JetBrains Mono TTF files via `PYRO_FONT_DIR`. See [proofs](assets/proofs/), [logo-off study](assets/proofs/logo-off.svg), and [all six plates](assets/plates/).
+To rebuild the HTML Brand Book and PDF Brand Book locally (requires Node.js and Google Chrome or Chromium):
+
+```sh
+node scripts/build-brand-book.mjs
+```
+
+Desktop proofs and sRGB contrast checks cover digital baselines only. Physical press/etch/embroidery samples, live platform avatar crops, Display-P3 hardware calibration, and unfamiliar-viewer research remain separate acceptance gates. See [experiments/blue-combustion/DESIGN-DECISION.md](experiments/blue-combustion/DESIGN-DECISION.md) for the historical blue-combustion study that led to v2.2.0.
 
 ## License
 
-Design tokens and build scripts are licensed under MIT ([LICENSE](LICENSE)). Brand marks, editorial artwork, and guidelines remain reserved.
+Tokens and validation tooling are MIT-licensed under [LICENSE](LICENSE). PyroSwift marks, artwork, and brand book content remain separately reserved; usage does not imply endorsement.

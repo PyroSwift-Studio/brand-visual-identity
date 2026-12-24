@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 825" width="760" height="825">
+  <!-- Single-ink stencil silhouette with deliberate negative-space crease slits preserving origami depth -->
+  <g fill="#0F0F13">
+    <polygon points="381,21 588,265 566,356 452,246 426,232"/>
+    <polygon points="21,75 436,262 564,458 370,484 294,344"/>
+    <polygon points="538,382 657,355 704,398 740,421 669,437 572,542 374,598 378,504 584,478"/>
+    <polygon points="360,512 308,588 41,742"/>
+    <polygon points="364,612 199,804 292,626 322,598"/>
+  </g>
+</svg>
