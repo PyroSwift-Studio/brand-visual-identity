@@ -1,0 +1,43 @@
+{
+  "version": "2025.10",
+  "description": "W3C DTCG 2025.10 Resolver Configuration for PyroSwift Studio Multi-Vertical Polarities",
+  "sets": {
+    "primitives": {
+      "sources": [
+        {
+          "$ref": "./pyroswift.tokens.json#/primitive"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "vertical": {
+      "default": "design-alabaster",
+      "contexts": {
+        "design-alabaster": [
+          {
+            "$ref": "./pyroswift.tokens.json#/semantic/design-alabaster"
+          }
+        ],
+        "tech-obsidian": [
+          {
+            "$ref": "./pyroswift.tokens.json#/semantic/tech-obsidian"
+          }
+        ],
+        "gaming-void": [
+          {
+            "$ref": "./pyroswift.tokens.json#/semantic/gaming-void"
+          }
+        ]
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/primitives"
+    },
+    {
+      "$ref": "#/modifiers/vertical"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <rect width="1200" height="420" fill="#0B0D11"/>
+  <defs>
+    <pattern id="swiss80" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="url(#swiss80)"/>
+  <!-- Angular Origami Aerodynamic Planes using authentic 24.7 deg and 157.2 deg vectors -->
+  <polygon points="0,420 520,180 740,265 260,420" fill="#14171F" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <polygon points="520,180 1080,0 1200,0 1200,115 740,265" fill="#1D212B" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <polygon points="260,420 740,265 768,284 345,420" fill="#EF4F24"/>
+  <polygon points="740,265 1200,115 1200,131 768,284" fill="#FF5E2B"/>
+  <!-- Wireframe telemetry overlay -->
+  <polyline points="80,360 520,180 960,42" fill="none" stroke="rgba(239,79,36,0.45)" stroke-width="1.5" stroke-dasharray="6,6"/>
+  <circle cx="520" cy="180" r="4" fill="#FF5E2B"/>
+  <circle cx="740" cy="265" r="4" fill="#F7F6F4"/>
+  <text x="532" y="170" fill="#9DA5B4" font-family="'JetBrains Mono', monospace" font-size="12">NODE [520, 180] // +24.7°</text>
+  <text x="40" y="52" fill="#F7F6F4" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="3">SECONDARY GRAPHIC DNA // FACETED AERODYNAMICS (85% OBSIDIAN / 10% SLATE / 5% EMBER EDGE)</text>
+</svg>

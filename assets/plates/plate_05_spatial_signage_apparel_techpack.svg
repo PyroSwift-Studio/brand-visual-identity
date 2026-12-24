@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#F7F6F4"/>
+  <text x="56" y="56" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" letter-spacing="3">SCENARIO 04 // SPATIAL ARCHITECTURE &amp; APPAREL MATERIALITY SPECIFICATION</text>
+
+  <!-- Left: Studio Lobby Concrete & Alabaster Plaster Wall Elevation -->
+  <rect x="56" y="88" width="760" height="756" fill="#EAE7E0" stroke="#D5D1C8" stroke-width="1.5"/>
+  <!-- Architectural Concrete Joint Lines -->
+  <line x1="56" y1="340" x2="816" y2="340" stroke="#D5D1C8" stroke-width="1"/>
+  <line x1="56" y1="592" x2="816" y2="592" stroke="#D5D1C8" stroke-width="1"/>
+  <line x1="436" y1="88" x2="436" y2="844" stroke="#D5D1C8" stroke-width="1"/>
+  <text x="84" y="128" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="2">ELEVATION A-01 // RECEPTION FEATURE WALL (6MM LASER-CUT OBSIDIAN STEEL + 2400K UNDERSIDE HALO)</text>
+
+  <!-- Subtle 2400K Warm Ember Recessed Halo Under Lower Wing/Tail -->
+  <ellipse cx="436" cy="455" rx="145" ry="95" fill="#EF4F24" opacity="0.16"/>
+  <g transform="translate(300, 210) scale(0.36)"><g class="pyroswift-mark">
+    <polygon data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="#34373E" stroke="#34373E" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="#555962" stroke="#555962" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="#4F535C" stroke="#4F535C" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="#34373E" stroke="#34373E" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="#4C5059" stroke="#4C5059" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="#2C2F36" stroke="#2C2F36" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="#262930" stroke="#262930" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="#1A1C21" stroke="#1A1C21" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="#34373E" stroke="#34373E" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.5" stroke-linejoin="miter" />
+  </g>
+</g>
+  <text x="436" y="572" text-anchor="middle" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="500" letter-spacing="14">PYROSWIFT</text>
+
+  <!-- Dimension Callouts -->
+  <line x1="180" y1="670" x2="692" y2="670" stroke="#0F0F13" stroke-width="1"/>
+  <text x="436" y="694" text-anchor="middle" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">1,400 mm LOCKUP SPAN · 18 mm WALL STANDOFF OFFSET</text>
+  <text x="436" y="720" text-anchor="middle" fill="#B8320E" font-family="'JetBrains Mono', monospace" font-size="12">RECESSED 2400K LED CHANNEL BEHIND VENTRAL FACETS ONLY (MAX 120 NIT)</text>
+
+  <!-- Right: Studio Heavyweight Technical Apparel & Embroidery Proof -->
+  <rect x="852" y="88" width="692" height="756" fill="#FFFFFF" stroke="#E2DFD9" stroke-width="1.5"/>
+  <text x="884" y="128" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="2">APPAREL // 480GSM ARCHITECTURAL STUDIO SHELL &amp; EMBROIDERY SPEC</text>
+
+  <!-- Minimalist Garment Chest Panel Diagram -->
+  <rect x="884" y="164" width="628" height="410" fill="#14161B"/>
+  <line x1="1198" y1="164" x2="1198" y2="574" stroke="#262A34" stroke-width="2"/>
+  <!-- Left Chest Tonal Raised Silicone Swift Crest -->
+  <g transform="translate(1265, 255) scale(0.12)"><g class="pyroswift-mark">
+    <polygon data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="#414652" stroke="#414652" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="#1A1D24" stroke="#1A1D24" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="#6B7280" stroke="#6B7280" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="#626875" stroke="#626875" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="#1E222A" stroke="#1E222A" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="#434854" stroke="#434854" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="#606673" stroke="#606673" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="#383D47" stroke="#383D47" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="#323741" stroke="#323741" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="#282C35" stroke="#282C35" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="#1E222A" stroke="#1E222A" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="#434854" stroke="#434854" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="#1E222A" stroke="#1E222A" stroke-width="0.5" stroke-linejoin="miter" />
+    <polygon data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.5" stroke-linejoin="miter" />
+  </g>
+</g>
+  <text x="1312" y="382" text-anchor="middle" fill="#9DA5B4" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="2">LEFT CHEST · 42mm</text>
+  <!-- Bottom Hem Woven Pyro-Ember Coordinate Tab -->
+  <rect x="936" y="546" width="96" height="28" fill="#EF4F24"/>
+  <text x="984" y="564" text-anchor="middle" fill="#08090C" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">PS // +24.7°</text>
+
+  <!-- Physical Production Guardrail Spec Box -->
+  <rect x="884" y="606" width="628" height="206" fill="#F7F6F4" stroke="#E2DFD9"/>
+  <line x1="884" y1="812" x2="1512" y2="812" stroke="#EF4F24" stroke-width="3"/>
+  <text x="912" y="644" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700">Physical Fabrication Thresholds</text>
+  <text x="912" y="676" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12">• Raised Matte Silicone Transfer (≥ 35mm): Full 18-facet dark-calibrated vector mesh.</text>
+  <text x="912" y="704" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12">• Woven / Embroidered Crest (20–34mm): Use 5-facet micro-icon (min thread stroke ≥ 1.3mm).</text>
+  <text x="912" y="732" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12">• Micro Embroidery (&lt; 20mm): Solid 1-color silhouette only; never stitch 4-tone gradients.</text>
+  <text x="912" y="760" fill="#B8320E" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">• Woven Hem Label: Pantone 1655 C high-density satin weave with #08090C obsidian type.</text>
+</svg>

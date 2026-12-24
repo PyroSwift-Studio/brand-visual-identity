@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500">
+  <rect width="1500" height="500" fill="#090B0F"/>
+  <defs>
+    <pattern id="xgrid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1500" height="500" fill="url(#xgrid)"/>
+  <!-- Faceted Aerodynamic Planes sweeping rightwards (clear of bottom-left X.com avatar zone!) -->
+  <polygon points="390,500 1040,180 1500,340 1500,500" fill="#12151D"/>
+  <polygon points="1040,180 1430,0 1500,0 1500,180" fill="#1A1E29"/>
+  <line x1="390" y1="500" x2="1040" y2="180" stroke="#FF5E2B" stroke-width="3"/>
+  <line x1="1040" y1="180" x2="1430" y2="0" stroke="#EF4F24" stroke-width="2"/>
+  <g transform="translate(1155, 62) scale(0.42)" opacity="0.28"><g class="pyroswift-mark">
+    <polygon data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
+    <polygon data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+</g>
+  <!-- Typography positioned safely right of X=440 avatar clearance boundary -->
+  <text x="460" y="198" fill="#FF5E2B" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" letter-spacing="5">THERMAL PRECISION // MULTIDISCIPLINARY STUDIO</text>
+  <text x="456" y="274" fill="#F7F6F4" font-family="'Space Grotesk', sans-serif" font-size="64" font-weight="700" letter-spacing="14">PYROSWIFT</text>
+  <text x="460" y="332" fill="#9DA5B4" font-family="'JetBrains Mono', monospace" font-size="16" letter-spacing="6">DESIGN   ·   TECH   ·   GAMING</text>
+  <line x1="460" y1="364" x2="940" y2="364" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="460" y="396" fill="#9DA5B4" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="3">VECTOR [+24.7°]   //   PYROSWIFT.STUDIO</text>
+</svg>

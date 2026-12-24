@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1320" width="1200" height="1320">
+  <g transform="translate(220, 60)">
+    <polygon points="21,75 420,239 381,21 588,265 572,371 657,355 695,377 704,398 740,421 669,437 569,551 368,609 199,804 285,629 41,742 367,498 292,349" fill="#2E3442" />
+    <polygon data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="#525A6B" stroke="#525A6B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="#262B37" stroke="#262B37" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="#7E879B" stroke="#7E879B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="#70798C" stroke="#70798C" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="#2E3442" stroke="#2E3442" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="#555E70" stroke="#555E70" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="#747D90" stroke="#747D90" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="#444B5A" stroke="#444B5A" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="#3D4453" stroke="#3D4453" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="#333946" stroke="#333946" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="#2E3442" stroke="#2E3442" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="#525A6B" stroke="#525A6B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="#2E3442" stroke="#2E3442" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="#FF5E2B" stroke="#FF5E2B" stroke-width="0.65" stroke-linejoin="round" />
+  </g>
+  <text x="608" y="1162" text-anchor="middle" fill="#F7F6F4" font-family="'Space Grotesk', 'Plus Jakarta Sans', Arial, sans-serif" font-size="64" font-weight="500" letter-spacing="18">PYROSWIFT</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    .dorsal-hi { fill: #34373E; }
+    .dorsal-core { fill: #0F0F13; }
+    .ember { fill: #EF4F24; }
+    @media (prefers-color-scheme: dark) {
+      .dorsal-hi { fill: #7E879B; }
+      .dorsal-core { fill: #3D4453; }
+      .ember { fill: #FF5E2B; }
+    }
+  </style>
+  <polygon class="dorsal-hi" points="32,3 49,21 36,24"/>
+  <polygon class="dorsal-core" points="3,7 36,22 30,41"/>
+  <polygon class="ember" points="3,7 30,41 24,31"/>
+  <polygon class="dorsal-core" points="36,22 55,28 62,33 48,43 30,41"/>
+  <polygon class="dorsal-hi" points="5,58 30,41 26,47"/>
+  <polygon class="ember" points="5,58 30,41 48,43 62,33 49,47 32,51 17,62 24,49"/>
+</svg>

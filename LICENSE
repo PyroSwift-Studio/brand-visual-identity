@@ -1,0 +1,45 @@
+# PyroSwift Studio Brand Visual Identity — Dual-Scope License
+
+## 1. Brand Marks, Guidelines & Visual Assets (`assets/`, `docs/`)
+
+Copyright (c) 2026 PyroSwift Studio. All rights reserved.
+
+The PyroSwift Studio name, `PYROSWIFT` wordmark, faceted origami swift emblem,
+division lockups, social avatars, banners, visual plates, and brand guidelines
+are proprietary trademarks and copyrighted works of PyroSwift Studio.
+
+You **may** use the unmodified official brand assets strictly to refer to
+PyroSwift Studio, its products, or authorized partnerships in accordance with
+[docs/specification.md](docs/specification.md).
+
+You **may not**:
+- Alter, recolor, distort, or create derivative marks from the PyroSwift emblem
+  or lockups outside the rules in the Brand Visual Identity Specification.
+- Use PyroSwift Studio marks to imply endorsement, sponsorship, or affiliation
+  without prior written permission.
+- Redistribute or sell the brand marks or visual plates as standalone stock
+  assets.
+
+---
+
+## 2. Design Tokens & Tooling (`tokens/`, `scripts/`, `package.json`) — MIT License
+
+Copyright (c) 2026 PyroSwift Studio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the design token definitions and validation scripts in this repository
+(the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

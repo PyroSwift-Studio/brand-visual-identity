@@ -1,0 +1,89 @@
+/* ==========================================================================
+   PyroSwift Studio — Multi-Vertical Design System CSS Tokens (v2.0 Audited)
+   W3C DTCG 2025.10 · Dual WCAG 2.2 + APCA Verified · Display-P3 Enhanced
+   ========================================================================== */
+
+:root,
+[data-vertical="design"] {
+  --ps-alabaster-50: #FFFFFF;
+  --ps-alabaster-100: #F7F6F4;
+  --ps-alabaster-200: #ECEAE4;
+  --ps-alabaster-300: #DDD9D0;
+
+  --ps-obsidian-950: #08090C;
+  --ps-obsidian-900: #0F0F13;
+  --ps-obsidian-850: #111317;
+  --ps-obsidian-800: #13161E;
+  --ps-obsidian-750: #1A1D24;
+  --ps-obsidian-650: #2E3442;
+  --ps-obsidian-600: #33373E;
+  --ps-obsidian-500: #4A4E57;
+  --ps-obsidian-250: #BAC2D0; /* APCA Lc -68.8 verified for 12px dark-mode mono */
+
+  --ps-ember-300: #FF8D61; /* High-APCA CTA hover (Lc +59.4) */
+  --ps-ember-400: #FF5E2B;
+  --ps-ember-500: #EF4F24;
+  --ps-ember-700: #B8320E;
+
+  /* Orthogonal UI Semantic States (Hue-Separated from Pyro Ember CTA) */
+  --ps-status-success: #1F9D6B;
+  --ps-status-info: #28B5E1;
+  --ps-status-warning: #E5A91A;
+  --ps-status-destructive: #E12D53;
+
+  --ps-font-display: 'Space Grotesk', 'Plus Jakarta Sans', Arial, 'Noto Sans CJK SC', sans-serif;
+  --ps-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', sans-serif;
+  --ps-font-mono: 'JetBrains Mono', 'Roboto Mono', Consolas, monospace;
+
+  --ps-radius-arch: 0px;
+  --ps-radius-panel: 2px;
+  --ps-radius-control: 4px;
+  --ps-unit: 8px;
+
+  --ps-ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ps-ease-snap: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Semantic Active Defaults: Mode 01 DESIGN */
+  --ps-surface-canvas: var(--ps-alabaster-100);
+  --ps-surface-elevated: var(--ps-alabaster-50);
+  --ps-text-primary: var(--ps-obsidian-900);
+  --ps-text-secondary: var(--ps-obsidian-500);
+  --ps-text-accent: var(--ps-ember-700);
+  --ps-border-hairline: var(--ps-alabaster-300);
+  --ps-signal-ember: var(--ps-ember-500);
+}
+
+@supports (color: color(display-p3 1 1 1)) {
+  :root {
+    --ps-ember-700: color(display-p3 0.6651 0.2394 0.1258);
+    --ps-ember-500: color(display-p3 0.8671 0.3563 0.2105);
+    --ps-ember-400: color(display-p3 0.9272 0.4120 0.2406);
+  }
+}
+
+[data-vertical="tech"] {
+  --ps-surface-canvas: var(--ps-obsidian-850);
+  --ps-surface-elevated: var(--ps-obsidian-750);
+  --ps-text-primary: var(--ps-alabaster-100);
+  --ps-text-secondary: var(--ps-obsidian-250);
+  --ps-text-accent: var(--ps-ember-400);
+  --ps-border-hairline: rgba(255, 255, 255, 0.10);
+  --ps-signal-ember: var(--ps-ember-400);
+}
+
+[data-vertical="gaming"] {
+  --ps-surface-canvas: var(--ps-obsidian-950);
+  --ps-surface-elevated: var(--ps-obsidian-800);
+  --ps-text-primary: var(--ps-alabaster-100);
+  --ps-text-secondary: var(--ps-obsidian-250);
+  --ps-text-accent: var(--ps-ember-400);
+  --ps-border-hairline: rgba(255, 94, 43, 0.24);
+  --ps-signal-ember: var(--ps-ember-400);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

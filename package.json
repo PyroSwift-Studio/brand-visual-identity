@@ -1,0 +1,45 @@
+{
+  "name": "@pyroswift/brand-visual-identity",
+  "version": "2.0.0",
+  "description": "Official PyroSwift Studio Brand Visual Identity System — W3C DTCG 2025.10 design tokens, canonical vector/raster logos, social assets, and multi-vertical guidelines.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PyroSwift-Studio/brand-visual-identity.git"
+  },
+  "homepage": "https://github.com/PyroSwift-Studio/brand-visual-identity#readme",
+  "bugs": {
+    "url": "https://github.com/PyroSwift-Studio/brand-visual-identity/issues"
+  },
+  "keywords": [
+    "pyroswift",
+    "brand-identity",
+    "design-system",
+    "design-tokens",
+    "dtcg",
+    "css-variables",
+    "svg",
+    "visual-identity"
+  ],
+  "exports": {
+    "./tokens.json": "./tokens/pyroswift.tokens.json",
+    "./resolver.json": "./tokens/pyroswift.resolver.json",
+    "./tokens.css": "./tokens/pyroswift-tokens.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "tokens/",
+    "assets/",
+    "docs/specification.md",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,21 @@
+# Normalize line endings for all text files
+* text=auto eol=lf
+
+# Explicit text assets
+*.md text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.svg text eol=lf
+*.html text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf
+
+# Binary brand assets
+*.png binary
+*.jpg binary
+*.webp binary
+*.pdf binary
+
+# Keep GitHub language breakdown focused on source tokens & scripts
+docs/index.html linguist-generated=true
+assets/** linguist-vendored=true
