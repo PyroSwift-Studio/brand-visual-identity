@@ -167,6 +167,7 @@ const interactiveHtml = `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PyroSwift Studio Brand Book v${esc(version)}</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logos/symbols/pyroswift_favicon_adaptive_light-dark.svg">
   <style>
 ${tokensCss}
 
