@@ -4,6 +4,15 @@ All notable changes to the **PyroSwift Studio Brand Visual Identity System** are
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] — Production identity refinement
+
+- Retained canonical master swift silhouette and ember; outlined horizontal, navigation, compact, gallery and division lockups.
+- Defined visible-bound avatar geometry in one rule record; distinct micro avatar and dark micro symbol, upload-ready social crops.
+- Replaced repeated brand-first specimens with original content-first vector art, logo-off study and real-pixel optical proofs.
+- Preserved primitive namespace in selected resolver sources; checked three modes, CSS parity, text contrast and failures.
+- Rebuilt Markdown/PDF/HTML from the production record; removed stale v1 claims and ambiguous licensing from the kit social card.
+- Explicitly deferred press/device/platform and viewer approval; blue-fire exploration remains separate.
+
 ## [2.0.0] - 2026-12-24
 
 ### Added

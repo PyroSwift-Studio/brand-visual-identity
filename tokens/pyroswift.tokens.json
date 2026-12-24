@@ -1,6 +1,6 @@
 {
-  "$schema": "https://www.designtokens.org/tr/2025.10/format/",
-  "$description": "PyroSwift Studio Brand Visual Identity Design Tokens \u2014 Strict W3C DTCG 2025.10 Format & Color Module Compliance (v2.0 Audited).",
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "PyroSwift Studio · v2.1 production tokens (sRGB base; three semantic polarities).",
   "primitive": {
     "color": {
       "alabaster": {

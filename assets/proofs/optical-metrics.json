@@ -1,0 +1,71 @@
+{
+  "version": "2.1.0",
+  "wordmark": {
+    "pyroswift_lockup_horizontal_positive_RGB.svg": {
+      "width": 1460,
+      "height": 470,
+      "wordInkHeight": 107.609,
+      "minWidthPx": 240,
+      "inkAtMinimumPx": 17.689
+    },
+    "pyroswift_lockup_horizontal-nav_positive_RGB.svg": {
+      "width": 900,
+      "height": 224,
+      "wordInkHeight": 80.665,
+      "minWidthPx": 160,
+      "inkAtMinimumPx": 14.34
+    },
+    "pyroswift_lockup_vertical-compact_positive_RGB.svg": {
+      "width": 720,
+      "height": 800,
+      "wordInkHeight": 71.56,
+      "minWidthPx": 160,
+      "inkAtMinimumPx": 15.902
+    },
+    "pyroswift_lockup_vertical-gallery_positive_RGB.svg": {
+      "width": 1100,
+      "height": 1240,
+      "wordInkHeight": 54.722,
+      "minWidthPx": 240,
+      "inkAtMinimumPx": 11.939
+    },
+    "pyroswift_lockup_horizontal_darkvoid_RGB.svg": {
+      "width": 1460,
+      "height": 470,
+      "wordInkHeight": 107.609,
+      "minWidthPx": 240,
+      "inkAtMinimumPx": 17.689
+    },
+    "pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg": {
+      "width": 900,
+      "height": 224,
+      "wordInkHeight": 80.665,
+      "minWidthPx": 160,
+      "inkAtMinimumPx": 14.34
+    },
+    "pyroswift_lockup_vertical-compact_darkvoid_RGB.svg": {
+      "width": 720,
+      "height": 800,
+      "wordInkHeight": 71.56,
+      "minWidthPx": 160,
+      "inkAtMinimumPx": 15.902
+    },
+    "pyroswift_lockup_vertical-gallery_darkvoid_RGB.svg": {
+      "width": 1100,
+      "height": 1240,
+      "wordInkHeight": 54.722,
+      "minWidthPx": 240,
+      "inkAtMinimumPx": 11.939
+    }
+  },
+  "fontInputs": {
+    "SpaceGrotesk_400Regular.ttf": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725",
+    "SpaceGrotesk_700Bold.ttf": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9"
+  },
+  "basis": [
+    21,
+    21,
+    740,
+    804
+  ]
+}

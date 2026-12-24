@@ -1,0 +1,94 @@
+{
+  "version": "2.1.0",
+  "identity": "Thermal Precision \u2014 fold, edge, reveal",
+  "symbolVisibleBounds": [
+    21,
+    21,
+    740,
+    804
+  ],
+  "optical": {
+    "micro": {
+      "minPx": 16,
+      "maxPx": 31,
+      "planes": 6,
+      "light": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
+      "dark": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg"
+    },
+    "standalone": {
+      "minPx": 32,
+      "minPrintMm": 8
+    },
+    "nav": {
+      "minWidthPx": 160,
+      "minPrintMm": 38
+    },
+    "horizontal": {
+      "minWidthPx": 240,
+      "minPrintMm": 55
+    },
+    "verticalCompact": {
+      "minWidthPx": 160,
+      "minPrintMm": 38
+    },
+    "verticalGallery": {
+      "minWidthPx": 240,
+      "minPrintMm": 55
+    }
+  },
+  "avatar": {
+    "basis": "visible polygon bounds, exclusive of seam stroke; canvas fractions",
+    "circle": {
+      "visibleHeight": 0.58,
+      "offsetX": -0.012,
+      "offsetY": -0.01,
+      "safeRadius": 0.38,
+      "ringWidth": 0.02
+    },
+    "github": {
+      "visibleHeight": 0.66,
+      "offsetX": -0.01,
+      "offsetY": -0.01,
+      "safeBox": 0.72,
+      "optical": "six-plane micro / 59\u00d759 visible grid"
+    },
+    "app": {
+      "visibleHeight": 0.68,
+      "offsetX": -0.01,
+      "offsetY": -0.01,
+      "safeBox": 0.75
+    }
+  },
+  "surface": {
+    "canvas": 0.8,
+    "structure": 0.15,
+    "accentMax": 0.05
+  },
+  "xHeader": {
+    "width": 1500,
+    "height": 500,
+    "titleSafeRect": [
+      440,
+      70,
+      1020,
+      430
+    ]
+  },
+  "practice": {
+    "design": {
+      "audience": "Readers and makers",
+      "promise": "Complex form, made intelligible.",
+      "proof": "An editorial study of a single fold."
+    },
+    "tech": {
+      "audience": "Builders and operators",
+      "promise": "Complex systems, made inspectable.",
+      "proof": "A semantic token resolved to its visible surface."
+    },
+    "gaming": {
+      "audience": "Players and worldbuilders",
+      "promise": "Complex worlds, made discoverable.",
+      "proof": "A navigable threshold shown as an original scene concept."
+    }
+  }
+}

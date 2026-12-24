@@ -1,0 +1,398 @@
+{
+  "primitive": {
+    "color": {
+      "alabaster": {
+        "50": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "hex": "#FFFFFF"
+          },
+          "$description": "Pure gallery card elevation"
+        },
+        "100": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.968627,
+              0.964706,
+              0.956863
+            ],
+            "hex": "#F7F6F4"
+          },
+          "$description": "Reference Logo Warm Alabaster Canvas (oklch 97.3% 0.003 84.6)"
+        },
+        "200": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.92549,
+              0.917647,
+              0.894118
+            ],
+            "hex": "#ECEAE4"
+          },
+          "$description": "600gsm cotton secondary surface"
+        },
+        "300": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.866667,
+              0.85098,
+              0.815686
+            ],
+            "hex": "#DDD9D0"
+          },
+          "$description": "1px warm stone hairline"
+        }
+      },
+      "obsidian": {
+        "950": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.031373,
+              0.035294,
+              0.047059
+            ],
+            "hex": "#08090C"
+          },
+          "$description": "Gaming Deep Void anti-halation canvas"
+        },
+        "900": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.058824,
+              0.058824,
+              0.07451
+            ],
+            "hex": "#0F0F13"
+          },
+          "$description": "Reference Mark Obsidian Core & light-mode primary ink (WCAG 17.71:1, Lc +100.2)"
+        },
+        "850": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.066667,
+              0.07451,
+              0.090196
+            ],
+            "hex": "#111317"
+          },
+          "$description": "Tech Engineering Slate primary canvas"
+        },
+        "800": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.07451,
+              0.086275,
+              0.117647
+            ],
+            "hex": "#13161E"
+          },
+          "$description": "Gaming HUD elevated module"
+        },
+        "750": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.101961,
+              0.113725,
+              0.141176
+            ],
+            "hex": "#1A1D24"
+          },
+          "$description": "Tech UI elevated panel"
+        },
+        "650": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.180392,
+              0.203922,
+              0.258824
+            ],
+            "hex": "#2E3442"
+          },
+          "$description": "Dark-Void Calibrated Mark shadow facet (prevents OLED silhouette collapse)"
+        },
+        "600": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.2,
+              0.215686,
+              0.243137
+            ],
+            "hex": "#33373E"
+          },
+          "$description": "Reference Mark Dorsal Slate facet (Pantone 432 C)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.290196,
+              0.305882,
+              0.341176
+            ],
+            "hex": "#4A4E57"
+          },
+          "$description": "Light-mode secondary ink (WCAG 7.72:1, Lc +83.5)"
+        },
+        "250": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.729412,
+              0.760784,
+              0.815686
+            ],
+            "hex": "#BAC2D0"
+          },
+          "$description": "APCA-audited dark-mode secondary & 12px mono ink (WCAG 10.37:1, APCA Lc -68.8)"
+        }
+      },
+      "ember": {
+        "300": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              0.552941,
+              0.380392
+            ],
+            "hex": "#FF8D61"
+          },
+          "$description": "High-APCA dark-mode CTA hover/active fill (WCAG 8.76:1, Lc +59.4 with #08090C ink)"
+        },
+        "400": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              0.368627,
+              0.168627
+            ],
+            "hex": "#FF5E2B"
+          },
+          "$description": "Radiant Pyro Ember (Pantone Orange 021 C; Display-P3 0.927 0.412 0.241)"
+        },
+        "500": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.937255,
+              0.309804,
+              0.141176
+            ],
+            "hex": "#EF4F24"
+          },
+          "$description": "Canonical Ventral Pyro Ember (Pantone 1655 C / 1655 U; Display-P3 0.867 0.356 0.211)"
+        },
+        "700": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.721569,
+              0.196078,
+              0.054902
+            ],
+            "hex": "#B8320E"
+          },
+          "$description": "OKLCH 35deg Burnt Mineral Ember for accessible light-mode text (WCAG 5.55:1, Lc +73.3)"
+        }
+      },
+      "status": {
+        "success": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.121569,
+              0.615686,
+              0.419608
+            ],
+            "hex": "#1F9D6B"
+          },
+          "$description": "Orthogonal emerald build/nominal state"
+        },
+        "info": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.156863,
+              0.709804,
+              0.882353
+            ],
+            "hex": "#28B5E1"
+          },
+          "$description": "Orthogonal telemetry cyan"
+        },
+        "warning": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.898039,
+              0.662745,
+              0.101961
+            ],
+            "hex": "#E5A91A"
+          },
+          "$description": "Distinct solar gold warning (hue-separated from Pyro Ember CTA)"
+        },
+        "destructive": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.882353,
+              0.176471,
+              0.32549
+            ],
+            "hex": "#E12D53"
+          },
+          "$description": "Distinct crimson-rose error/destructive (hue-separated from Pyro Ember CTA)"
+        }
+      }
+    },
+    "typography": {
+      "family": {
+        "display": {
+          "$type": "fontFamily",
+          "$value": [
+            "Space Grotesk",
+            "Plus Jakarta Sans",
+            "Arial",
+            "Noto Sans CJK SC",
+            "sans-serif"
+          ]
+        },
+        "body": {
+          "$type": "fontFamily",
+          "$value": [
+            "Inter",
+            "-apple-system",
+            "BlinkMacSystemFont",
+            "Segoe UI",
+            "Noto Sans CJK SC",
+            "sans-serif"
+          ]
+        },
+        "mono": {
+          "$type": "fontFamily",
+          "$value": [
+            "JetBrains Mono",
+            "Roboto Mono",
+            "Consolas",
+            "monospace"
+          ]
+        }
+      }
+    },
+    "dimension": {
+      "unit": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        }
+      },
+      "radius": {
+        "architectural": {
+          "$type": "dimension",
+          "$value": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        "panel": {
+          "$type": "dimension",
+          "$value": {
+            "value": 2,
+            "unit": "px"
+          }
+        },
+        "control": {
+          "$type": "dimension",
+          "$value": {
+            "value": 4,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "motion": {
+      "easing": {
+        "aerodynamicGlide": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.16,
+            1.0,
+            0.3,
+            1.0
+          ]
+        },
+        "origamiSnap": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.2,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "duration": {
+        "micro": {
+          "$type": "duration",
+          "$value": {
+            "value": 180,
+            "unit": "ms"
+          }
+        },
+        "panel": {
+          "$type": "duration",
+          "$value": {
+            "value": 360,
+            "unit": "ms"
+          }
+        },
+        "hero": {
+          "$type": "duration",
+          "$value": {
+            "value": 620,
+            "unit": "ms"
+          }
+        }
+      }
+    }
+  }
+}
