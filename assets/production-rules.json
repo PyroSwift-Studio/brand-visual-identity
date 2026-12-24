@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "identity": "Thermal Precision \u2014 fold, edge, reveal",
+  "identity": "Thermal Precision: fold, edge, reveal",
   "symbolVisibleBounds": [
     21,
     21,
@@ -11,7 +11,7 @@
     "micro": {
       "minPx": 16,
       "maxPx": 31,
-      "planes": 6,
+      "planes": 7,
       "light": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
       "dark": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg"
     },
@@ -49,8 +49,7 @@
       "visibleHeight": 0.66,
       "offsetX": -0.01,
       "offsetY": -0.01,
-      "safeBox": 0.72,
-      "optical": "six-plane micro / 59\u00d759 visible grid"
+      "safeBox": 0.72
     },
     "app": {
       "visibleHeight": 0.68,
@@ -68,27 +67,27 @@
     "width": 1500,
     "height": 500,
     "titleSafeRect": [
-      440,
+      240,
       70,
-      1020,
+      1260,
       430
     ]
   },
   "practice": {
     "design": {
       "audience": "Readers and makers",
-      "promise": "Complex form, made intelligible.",
-      "proof": "An editorial study of a single fold."
+      "promise": "Complex form, made clear.",
+      "proof": "A folded matte aluminum study resting on honed alabaster with one exposed ember edge."
     },
     "tech": {
       "audience": "Builders and operators",
       "promise": "Complex systems, made inspectable.",
-      "proof": "A semantic token resolved to its visible surface."
+      "proof": "Precision-machined obsidian plates paired with verified semantic design tokens."
     },
     "gaming": {
       "audience": "Players and worldbuilders",
-      "promise": "Complex worlds, made discoverable.",
-      "proof": "A navigable threshold shown as an original scene concept."
+      "promise": "Complex worlds, made navigable.",
+      "proof": "A dark basalt threshold where a single inlaid seam traces the route ahead."
     }
   }
 }
