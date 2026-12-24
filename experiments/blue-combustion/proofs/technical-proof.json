@@ -1,0 +1,909 @@
+{
+  "baseline_main": "7ca10e4f72a7010f1fce5782067fd8bbdaa8878e",
+  "source_version": "2.1.0",
+  "geometry_checks": [
+    {
+      "variant": "warm",
+      "tone": "light",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg",
+      "source_sha256": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550",
+      "sha256": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550"
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg",
+      "source_sha256": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550",
+      "sha256": "fc1ade59a0d3255946a77e25d1237c64bffab8c4778ee861490094262fe8bf07"
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg",
+      "source_sha256": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550",
+      "sha256": "bc601c0a00e8d74940bc5d99824dfaa7be85adaf0c1ba204c0be97ae68c68d93"
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg",
+      "source_sha256": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550",
+      "sha256": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550"
+    },
+    {
+      "variant": "warm",
+      "tone": "light",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
+      "source_sha256": "20176b51f75bfc9c132c7bd4b65c38975542002851b7176be1a138cb8742791c",
+      "sha256": "20176b51f75bfc9c132c7bd4b65c38975542002851b7176be1a138cb8742791c"
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 2,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
+      "source_sha256": "20176b51f75bfc9c132c7bd4b65c38975542002851b7176be1a138cb8742791c",
+      "sha256": "d9a36046dba78058d0522813a2d79aa9bccc9fff59da5eae3ff00cd29516df3a"
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 2,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
+      "source_sha256": "20176b51f75bfc9c132c7bd4b65c38975542002851b7176be1a138cb8742791c",
+      "sha256": "75218011441746558a1cb02718aad587c52561b17eac7e65d629b80f67daeceb"
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
+      "source_sha256": "20176b51f75bfc9c132c7bd4b65c38975542002851b7176be1a138cb8742791c",
+      "sha256": "20176b51f75bfc9c132c7bd4b65c38975542002851b7176be1a138cb8742791c"
+    },
+    {
+      "variant": "warm",
+      "tone": "light",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_positive_RGB.svg",
+      "source_sha256": "6d01077c79a826ed94d9a7fa4ef7dd7721e33d7e942f8c2b4c02900653369c7f",
+      "sha256": "6d01077c79a826ed94d9a7fa4ef7dd7721e33d7e942f8c2b4c02900653369c7f"
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_positive_RGB.svg",
+      "source_sha256": "6d01077c79a826ed94d9a7fa4ef7dd7721e33d7e942f8c2b4c02900653369c7f",
+      "sha256": "8fe6781b8c435820f49554b6f72805d29d554f70c94b53786eb31063504878a8"
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_positive_RGB.svg",
+      "source_sha256": "6d01077c79a826ed94d9a7fa4ef7dd7721e33d7e942f8c2b4c02900653369c7f",
+      "sha256": "03c1906cad2a1418b73a45aeb128eb488d1186902baf5c1d537aa13b16cdb3e9"
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_positive_RGB.svg",
+      "source_sha256": "6d01077c79a826ed94d9a7fa4ef7dd7721e33d7e942f8c2b4c02900653369c7f",
+      "sha256": "6d01077c79a826ed94d9a7fa4ef7dd7721e33d7e942f8c2b4c02900653369c7f"
+    },
+    {
+      "variant": "warm",
+      "tone": "light",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg",
+      "source_sha256": "4197a2c225d37416085ba9ea2bb735e51af07722128ac3d7dfc352d6a750b7db",
+      "sha256": "4197a2c225d37416085ba9ea2bb735e51af07722128ac3d7dfc352d6a750b7db"
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg",
+      "source_sha256": "4197a2c225d37416085ba9ea2bb735e51af07722128ac3d7dfc352d6a750b7db",
+      "sha256": "3aa0d5cca7e280d59d66d11fc75ca071c0f2290dd9b33686711ab34e5ffb7b90"
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg",
+      "source_sha256": "4197a2c225d37416085ba9ea2bb735e51af07722128ac3d7dfc352d6a750b7db",
+      "sha256": "c18f30be2f140f2793422477da28f17513ba43b242be0e697cdc4bd1c0691599"
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_positive_RGB.svg",
+      "source_sha256": "4197a2c225d37416085ba9ea2bb735e51af07722128ac3d7dfc352d6a750b7db",
+      "sha256": "4197a2c225d37416085ba9ea2bb735e51af07722128ac3d7dfc352d6a750b7db"
+    },
+    {
+      "variant": "warm",
+      "tone": "light",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_alabaster_design.svg",
+      "source_sha256": "b94bc074c99cbe5dd00771b5810221acbe524c8f2bc3365e8e946c923c3687c0",
+      "sha256": "b94bc074c99cbe5dd00771b5810221acbe524c8f2bc3365e8e946c923c3687c0"
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_alabaster_design.svg",
+      "source_sha256": "b94bc074c99cbe5dd00771b5810221acbe524c8f2bc3365e8e946c923c3687c0",
+      "sha256": "a7e8d3c03149dd50e67605df144035b605b7a636ceade6629436a046cd412149"
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_alabaster_design.svg",
+      "source_sha256": "b94bc074c99cbe5dd00771b5810221acbe524c8f2bc3365e8e946c923c3687c0",
+      "sha256": "490e83a112e978e7901c39ade81bc92387e4823616a356aff6d4f9c5a187d38c"
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_alabaster_design.svg",
+      "source_sha256": "b94bc074c99cbe5dd00771b5810221acbe524c8f2bc3365e8e946c923c3687c0",
+      "sha256": "b94bc074c99cbe5dd00771b5810221acbe524c8f2bc3365e8e946c923c3687c0"
+    },
+    {
+      "variant": "warm",
+      "tone": "light",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_linkedin_square_alabaster_1024.svg",
+      "source_sha256": "09831cefbebb4e7e98c64e8f71359f05882c6a0ac6d77ff847ea5a0bcfc619d1",
+      "sha256": "09831cefbebb4e7e98c64e8f71359f05882c6a0ac6d77ff847ea5a0bcfc619d1"
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/social/avatars/pyroswift_avatar_linkedin_square_alabaster_1024.svg",
+      "source_sha256": "09831cefbebb4e7e98c64e8f71359f05882c6a0ac6d77ff847ea5a0bcfc619d1",
+      "sha256": "7b1e83aad54548218b87517f007903430ef84c8e54471fbc81ae4445e0e188be"
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/social/avatars/pyroswift_avatar_linkedin_square_alabaster_1024.svg",
+      "source_sha256": "09831cefbebb4e7e98c64e8f71359f05882c6a0ac6d77ff847ea5a0bcfc619d1",
+      "sha256": "14c9a36c5985067c02304e076c6b65ee934d56b652caae005cb32230276ee469"
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_linkedin_square_alabaster_1024.svg",
+      "source_sha256": "09831cefbebb4e7e98c64e8f71359f05882c6a0ac6d77ff847ea5a0bcfc619d1",
+      "sha256": "09831cefbebb4e7e98c64e8f71359f05882c6a0ac6d77ff847ea5a0bcfc619d1"
+    },
+    {
+      "variant": "warm",
+      "tone": "dark",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg",
+      "source_sha256": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f",
+      "sha256": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f"
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg",
+      "source_sha256": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f",
+      "sha256": "0a82c6cd0b607e990dd96139df430ae61b7fdee10b4fb97c099278e4be296820"
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg",
+      "source_sha256": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f",
+      "sha256": "e3365bc63327b28b20295da6aa5bc726195c835186284f44edb77ee02678e323"
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "asset": "symbol",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg",
+      "source_sha256": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f",
+      "sha256": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f"
+    },
+    {
+      "variant": "warm",
+      "tone": "dark",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg",
+      "source_sha256": "077010e7c447abdc943fb4a5b0a3ccf3287d35593c2cc708bda0fc0184b26a1f",
+      "sha256": "077010e7c447abdc943fb4a5b0a3ccf3287d35593c2cc708bda0fc0184b26a1f"
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 2,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg",
+      "source_sha256": "077010e7c447abdc943fb4a5b0a3ccf3287d35593c2cc708bda0fc0184b26a1f",
+      "sha256": "66c6e4f340ccaf24e7e7f09bbda20f1f26d5646df1b2c94bca2388eadf060162"
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 2,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg",
+      "source_sha256": "077010e7c447abdc943fb4a5b0a3ccf3287d35593c2cc708bda0fc0184b26a1f",
+      "sha256": "265452cff9a490b19032e206f2a0dacf7e90a4d2e0db5c24ec18edba3abe1bb3"
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "asset": "micro",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg",
+      "source_sha256": "077010e7c447abdc943fb4a5b0a3ccf3287d35593c2cc708bda0fc0184b26a1f",
+      "sha256": "077010e7c447abdc943fb4a5b0a3ccf3287d35593c2cc708bda0fc0184b26a1f"
+    },
+    {
+      "variant": "warm",
+      "tone": "dark",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg",
+      "source_sha256": "8eb8457e53b0b051023f2a588a648c7b22d8cb64e3710cd591dde96256980df2",
+      "sha256": "8eb8457e53b0b051023f2a588a648c7b22d8cb64e3710cd591dde96256980df2"
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg",
+      "source_sha256": "8eb8457e53b0b051023f2a588a648c7b22d8cb64e3710cd591dde96256980df2",
+      "sha256": "92f9e04ebf02e5970b90ce986ecb2307bb7c7468fd00c7036e227a1ca4e2f2b9"
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg",
+      "source_sha256": "8eb8457e53b0b051023f2a588a648c7b22d8cb64e3710cd591dde96256980df2",
+      "sha256": "8f056ba652e2aa5e283baf4d6329735a11548d1a0664932d38a8f9758543c68d"
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "asset": "nav",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal-nav_darkvoid_RGB.svg",
+      "source_sha256": "8eb8457e53b0b051023f2a588a648c7b22d8cb64e3710cd591dde96256980df2",
+      "sha256": "8eb8457e53b0b051023f2a588a648c7b22d8cb64e3710cd591dde96256980df2"
+    },
+    {
+      "variant": "warm",
+      "tone": "dark",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg",
+      "source_sha256": "31792da06937810ea17d2a3804bb8c3bbdb346c47d88f5477d8ce5bc6763ea42",
+      "sha256": "31792da06937810ea17d2a3804bb8c3bbdb346c47d88f5477d8ce5bc6763ea42"
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg",
+      "source_sha256": "31792da06937810ea17d2a3804bb8c3bbdb346c47d88f5477d8ce5bc6763ea42",
+      "sha256": "b8399445f41fce0eaa9e246da35923bd6d55791e70abc8ffaf5c007f5ef81da3"
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg",
+      "source_sha256": "31792da06937810ea17d2a3804bb8c3bbdb346c47d88f5477d8ce5bc6763ea42",
+      "sha256": "33b24b6c097c907488b104d7e1fbb7407db2725538ac6ccea18da21d512dc1e8"
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "asset": "horizontal",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/logos/lockups/pyroswift_lockup_horizontal_darkvoid_RGB.svg",
+      "source_sha256": "31792da06937810ea17d2a3804bb8c3bbdb346c47d88f5477d8ce5bc6763ea42",
+      "sha256": "31792da06937810ea17d2a3804bb8c3bbdb346c47d88f5477d8ce5bc6763ea42"
+    },
+    {
+      "variant": "warm",
+      "tone": "dark",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_obsidian_primary.svg",
+      "source_sha256": "cdc812ae07a60f5594416dc5f08f52718cd088244fa166b6085fed2603bcc812",
+      "sha256": "cdc812ae07a60f5594416dc5f08f52718cd088244fa166b6085fed2603bcc812"
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_obsidian_primary.svg",
+      "source_sha256": "cdc812ae07a60f5594416dc5f08f52718cd088244fa166b6085fed2603bcc812",
+      "sha256": "63bddee9b051cf738b89dd70dccfa10b9c4b6c56c38372dbac5075e333188d2e"
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 5,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_obsidian_primary.svg",
+      "source_sha256": "cdc812ae07a60f5594416dc5f08f52718cd088244fa166b6085fed2603bcc812",
+      "sha256": "05faeb0b52d63df52b67c293c94549fd580f7aae89ecad971e0fcc248d9b65da"
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "asset": "circle",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_xcom_circle_obsidian_primary.svg",
+      "source_sha256": "cdc812ae07a60f5594416dc5f08f52718cd088244fa166b6085fed2603bcc812",
+      "sha256": "cdc812ae07a60f5594416dc5f08f52718cd088244fa166b6085fed2603bcc812"
+    },
+    {
+      "variant": "warm",
+      "tone": "dark",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_github_org_rounded_slate.svg",
+      "source_sha256": "b991ef8959afc00eb3c87edb661f3484debb30e3d1f28a71b40740d4af83eb5f",
+      "sha256": "b991ef8959afc00eb3c87edb661f3484debb30e3d1f28a71b40740d4af83eb5f"
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 2,
+      "source": "assets/social/avatars/pyroswift_avatar_github_org_rounded_slate.svg",
+      "source_sha256": "b991ef8959afc00eb3c87edb661f3484debb30e3d1f28a71b40740d4af83eb5f",
+      "sha256": "b91af619a27705ed9f135cd8ceed5db82508e9fc043ca752ec72334481528207"
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 2,
+      "source": "assets/social/avatars/pyroswift_avatar_github_org_rounded_slate.svg",
+      "source_sha256": "b991ef8959afc00eb3c87edb661f3484debb30e3d1f28a71b40740d4af83eb5f",
+      "sha256": "679c8ca51fd417e578681333c64503c328320a91c66a9e0bc3060d2ed8f38762"
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "asset": "square",
+      "same_geometry": true,
+      "changed_ember_polygons": 0,
+      "source": "assets/social/avatars/pyroswift_avatar_github_org_rounded_slate.svg",
+      "source_sha256": "b991ef8959afc00eb3c87edb661f3484debb30e3d1f28a71b40740d4af83eb5f",
+      "sha256": "b991ef8959afc00eb3c87edb661f3484debb30e3d1f28a71b40740d4af83eb5f"
+    }
+  ],
+  "pixel_mask_checks": [
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "px": 16,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "px": 16,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "px": 16,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "px": 20,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "px": 20,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "px": 20,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "px": 24,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "px": 24,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "px": 24,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "px": 32,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "px": 32,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "px": 32,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "px": 48,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "px": 48,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "px": 48,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "light",
+      "px": 64,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "light",
+      "px": 64,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "light",
+      "px": 64,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "px": 16,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "px": 16,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "px": 16,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "px": 20,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "px": 20,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "px": 20,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "px": 24,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "px": 24,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "px": 24,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "px": 32,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "px": 32,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "px": 32,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "px": 48,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "px": 48,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "px": 48,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "ignition",
+      "tone": "dark",
+      "px": 64,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "seam",
+      "tone": "dark",
+      "px": 64,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    },
+    {
+      "variant": "dual",
+      "tone": "dark",
+      "px": 64,
+      "edge_alpha_diff_pixels": 0,
+      "opaque_mask_diff_pixels": 0,
+      "same_visible_bounds": true
+    }
+  ],
+  "contrast": [
+    {
+      "pair": "Blue label / light",
+      "foreground": "#163EAA",
+      "background": "#F7F6F4",
+      "ratio": 8.4404,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Conditional experimental label only"
+    },
+    {
+      "pair": "Blue label / dark",
+      "foreground": "#9BC5FF",
+      "background": "#111317",
+      "ratio": 10.4699,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Conditional experimental label only"
+    },
+    {
+      "pair": "Blue label / dark panel",
+      "foreground": "#9BC5FF",
+      "background": "#1A1D24",
+      "ratio": 9.4963,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Conditional experimental label only"
+    },
+    {
+      "pair": "Blue line / light",
+      "foreground": "#214FDF",
+      "background": "#F7F6F4",
+      "ratio": 5.9852,
+      "criterion": 3,
+      "pass": true,
+      "note": "Decorative line, measured non-text visibility"
+    },
+    {
+      "pair": "Blue line / dark",
+      "foreground": "#75A7FF",
+      "background": "#111317",
+      "ratio": 7.7282,
+      "criterion": 3,
+      "pass": true,
+      "note": "Decorative line, measured non-text visibility"
+    },
+    {
+      "pair": "Blue filled badge / light",
+      "foreground": "#FFFFFF",
+      "background": "#214FDF",
+      "ratio": 6.4643,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Not approved; color study"
+    },
+    {
+      "pair": "Blue filled badge / dark",
+      "foreground": "#08090C",
+      "background": "#75A7FF",
+      "ratio": 8.2751,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Not approved; color study"
+    },
+    {
+      "pair": "Current focus/link / light",
+      "foreground": "#B8320E",
+      "background": "#F7F6F4",
+      "ratio": 5.5542,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Existing brand role remains"
+    },
+    {
+      "pair": "Current focus/link / dark",
+      "foreground": "#FF5E2B",
+      "background": "#111317",
+      "ratio": 6.099,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Existing brand role remains"
+    },
+    {
+      "pair": "Current dark CTA",
+      "foreground": "#08090C",
+      "background": "#FF5E2B",
+      "ratio": 6.5307,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Existing brand role remains"
+    },
+    {
+      "pair": "White-hot core / paper",
+      "foreground": "#F5F3E9",
+      "background": "#F7F6F4",
+      "ratio": 1.0299,
+      "criterion": 3,
+      "pass": false,
+      "note": "Decorative art only; expect fail"
+    },
+    {
+      "pair": "Raw info cyan / light",
+      "foreground": "#28B5E1",
+      "background": "#F7F6F4",
+      "ratio": 2.2127,
+      "criterion": 4.5,
+      "pass": false,
+      "note": "Swatch not approved text; use label"
+    },
+    {
+      "pair": "Raw info cyan / dark",
+      "foreground": "#28B5E1",
+      "background": "#111317",
+      "ratio": 7.7806,
+      "criterion": 4.5,
+      "pass": true,
+      "note": "Current semantic info; verify actual UI"
+    },
+    {
+      "pair": "Raw success green / light",
+      "foreground": "#1F9D6B",
+      "background": "#F7F6F4",
+      "ratio": 3.1909,
+      "criterion": 4.5,
+      "pass": false,
+      "note": "Swatch not approved text; use label"
+    }
+  ],
+  "limitations": [
+    "Desktop raster and sRGB only",
+    "No device, press, viewer, APCA or P3 hardware qualification",
+    "Dual assets byte-identical to warm; blue is outside mark"
+  ]
+}

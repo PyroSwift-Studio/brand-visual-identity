@@ -1,0 +1,15 @@
+pair,foreground,background,ratio,criterion,pass,note
+Blue label / light,#163EAA,#F7F6F4,8.4404,4.5,True,Conditional experimental label only
+Blue label / dark,#9BC5FF,#111317,10.4699,4.5,True,Conditional experimental label only
+Blue label / dark panel,#9BC5FF,#1A1D24,9.4963,4.5,True,Conditional experimental label only
+Blue line / light,#214FDF,#F7F6F4,5.9852,3,True,"Decorative line, measured non-text visibility"
+Blue line / dark,#75A7FF,#111317,7.7282,3,True,"Decorative line, measured non-text visibility"
+Blue filled badge / light,#FFFFFF,#214FDF,6.4643,4.5,True,Not approved; color study
+Blue filled badge / dark,#08090C,#75A7FF,8.2751,4.5,True,Not approved; color study
+Current focus/link / light,#B8320E,#F7F6F4,5.5542,4.5,True,Existing brand role remains
+Current focus/link / dark,#FF5E2B,#111317,6.099,4.5,True,Existing brand role remains
+Current dark CTA,#08090C,#FF5E2B,6.5307,4.5,True,Existing brand role remains
+White-hot core / paper,#F5F3E9,#F7F6F4,1.0299,3,False,Decorative art only; expect fail
+Raw info cyan / light,#28B5E1,#F7F6F4,2.2127,4.5,False,Swatch not approved text; use label
+Raw info cyan / dark,#28B5E1,#111317,7.7806,4.5,True,Current semantic info; verify actual UI
+Raw success green / light,#1F9D6B,#F7F6F4,3.1909,4.5,False,Swatch not approved text; use label

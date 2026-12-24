@@ -1,0 +1,6 @@
+participant,order,unprompted_associations,family_match,context_match,roles_correct,beak_tail_at_16_24_64,preferred,reasons
+P1,W-I-S-D,,,,,,,
+P2,I-D-W-S,,,,,,,
+P3,S-W-D-I,,,,,,,
+P4,D-S-I-W,,,,,,,
+P5,S-I-W-D,,,,,,,
