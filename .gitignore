@@ -34,3 +34,4 @@ anti-slop/
 *.tmp.html
 *.bak
 .cache/
+_site/
