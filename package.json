@@ -1,7 +1,7 @@
 {
   "name": "@pyroswift/brand-visual-identity",
-  "version": "2.0.0",
-  "description": "Official PyroSwift Studio Brand Visual Identity System — W3C DTCG 2025.10 design tokens, canonical vector/raster logos, social assets, and multi-vertical guidelines.",
+  "version": "2.1.0",
+  "description": "Official PyroSwift Studio Brand Visual Identity System \u2014 W3C DTCG 2025.10 design tokens, canonical vector/raster logos, social assets, and multi-vertical guidelines.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
@@ -37,7 +37,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs && node scripts/resolve-tokens.mjs",
+    "resolve": "node scripts/resolve-tokens.mjs --print"
   },
   "engines": {
     "node": ">=18.0.0"

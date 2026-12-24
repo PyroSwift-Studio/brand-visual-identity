@@ -1,11 +1,10 @@
 {
-  "version": "2025.10",
   "description": "W3C DTCG 2025.10 Resolver Configuration for PyroSwift Studio Multi-Vertical Polarities",
   "sets": {
     "primitives": {
       "sources": [
         {
-          "$ref": "./pyroswift.tokens.json#/primitive"
+          "$ref": "./pyroswift.primitives.json"
         }
       ]
     }
@@ -39,5 +38,6 @@
     {
       "$ref": "#/modifiers/vertical"
     }
-  ]
+  ],
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json"
 }

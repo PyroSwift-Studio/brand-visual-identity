@@ -1,109 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
-  <rect width="1440" height="960" fill="#F7F6F4"/>
-  <!-- Fine 40px architectural grid -->
-  <defs>
-    <pattern id="grid40" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2DFD9" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1440" height="960" fill="url(#grid40)"/>
-  <!-- Outer 1X Clear-Space Exclusion Frame (1X = 82px Swift Head Height) -->
-  <rect x="138" y="48" width="884" height="864" fill="none" stroke="#B8320E" stroke-width="1.5" stroke-dasharray="8,6"/>
-  <rect x="220" y="130" width="720" height="700" fill="none" stroke="#9DA5B4" stroke-width="1" stroke-dasharray="4,4"/>
-
-  <!-- Flight Vector Axis (24.7 deg) & Primary Wing Sweep Axis (157.2 deg) -->
-  <line x1="160" y1="885" x2="1040" y2="480" stroke="#EF4F24" stroke-width="1.8" stroke-dasharray="10,6"/>
-  <line x1="180" y1="125" x2="820" y2="394" stroke="#33373E" stroke-width="1.4" stroke-dasharray="6,6"/>
-
-  <!-- Optical Mass Centroid vs Geometric BBox Center -->
-  <line x1="580" y1="70" x2="580" y2="890" stroke="#4A4E57" stroke-width="1" stroke-dasharray="3,4"/>
-  <line x1="607" y1="220" x2="607" y2="760" stroke="#EF4F24" stroke-width="1.4"/>
-  <circle cx="607" cy="495" r="8" fill="none" stroke="#EF4F24" stroke-width="2"/>
-
-  <!-- Translated 18-facet wireframe mark -->
-  <g transform="translate(200, 75) scale(0.95)">
-    <polygon id="F01" data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F02" data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F03" data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F04" data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F05" data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F06" data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F07" data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F08" data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F09" data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F10" data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F11" data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F12" data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F13" data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F14" data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F15" data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F16" data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F17" data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="rgba(52,55,62,0.06)" stroke="#6B7280" stroke-width="2.2" stroke-linejoin="round" />
-    <polygon id="F18" data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="rgba(239,79,36,0.14)" stroke="#EF4F24" stroke-width="2.2" stroke-linejoin="round" />
-    <circle cx="21" cy="75" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="381" cy="21" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="420" cy="239" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="446" cy="254" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="588" cy="265" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="483" cy="310" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="426" cy="276" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="314" cy="336" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="292" cy="349" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="526" cy="382" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="572" cy="371" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="657" cy="355" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="695" cy="377" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="704" cy="398" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="617" cy="412" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="684" cy="413" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="740" cy="421" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="669" cy="437" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="578" cy="472" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="367" cy="498" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="558" cy="526" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="569" cy="551" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="310" cy="591" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="368" cy="609" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="333" cy="615" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="285" cy="629" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="41" cy="742" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-    <circle cx="199" cy="804" r="4.5" fill="#0F0F13" stroke="#EF4F24" stroke-width="2"/>
-  </g>
-
-  <!-- Right-side Engineering Telemetry Legend -->
-  <rect x="1060" y="48" width="332" height="864" fill="#FFFFFF" stroke="#E2DFD9" stroke-width="1.5"/>
-  <text x="1088" y="96" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700">MARK GEOMETRY SPEC</text>
-  <text x="1088" y="122" fill="#B8320E" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">EMPIRICAL VECTOR TOPOLOGY</text>
-  <line x1="1088" y1="142" x2="1364" y2="142" stroke="#E2DFD9" stroke-width="1"/>
-
-  <text x="1088" y="178" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="12">PLANAR FACETS</text>
-  <text x="1088" y="206" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700">18 Polygons / 27 Nodes</text>
-
-  <text x="1088" y="254" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="12">FORWARD FLIGHT AXIS</text>
-  <text x="1088" y="282" fill="#B8320E" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700">+24.7° Ascent Vector</text>
-
-  <text x="1088" y="330" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="12">PRIMARY WING SWEEP</text>
-  <text x="1088" y="358" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700">157.2° Leading Ridge</text>
-
-  <text x="1088" y="406" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="12">WORDMARK LOCK RATIO</text>
-  <text x="1088" y="434" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700">W_text = 0.75 × W_mark</text>
-
-  <text x="1088" y="482" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="12">VERTICAL GALLERY GAP</text>
-  <text x="1088" y="510" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700">4.25 × Cap-Height (X)</text>
-
-  <text x="1088" y="558" fill="#4A4E57" font-family="'JetBrains Mono', monospace" font-size="12">OPTICAL MASS OFFSET</text>
-  <text x="1088" y="586" fill="#0F0F13" font-family="'Space Grotesk', sans-serif" font-size="19" font-weight="700">+3.8% Right Torso Mass</text>
-  <text x="1088" y="610" fill="#4A4E57" font-family="'Inter', sans-serif" font-size="12">Counterbalanced by primary left</text>
-  <text x="1088" y="628" fill="#4A4E57" font-family="'Inter', sans-serif" font-size="12">wing &amp; forked tail sweep. Never</text>
-  <text x="1088" y="646" fill="#4A4E57" font-family="'Inter', sans-serif" font-size="12">shift mark centroid manually.</text>
-
-  <line x1="1088" y1="674" x2="1364" y2="674" stroke="#E2DFD9" stroke-width="1"/>
-  <text x="1088" y="704" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SURFACE LUMINANCE PLANES</text>
-  <rect x="1088" y="720" width="18" height="18" fill="#0F0F13"/><text x="1116" y="734" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12">#0F0F13 Obsidian Core (48%)</text>
-  <rect x="1088" y="748" width="18" height="18" fill="#34373E"/><text x="1116" y="762" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12">#34373E Dorsal Slate (31%)</text>
-  <rect x="1088" y="776" width="18" height="18" fill="#555962"/><text x="1116" y="790" fill="#0F0F13" font-family="'JetBrains Mono', monospace" font-size="12">#555962 Specular Ridge (12%)</text>
-  <rect x="1088" y="804" width="18" height="18" fill="#EF4F24"/><text x="1116" y="818" fill="#B8320E" font-family="'JetBrains Mono', monospace" font-size="12">#EF4F24 Ventral Ember (9%)</text>
-
-  <text x="138" y="38" fill="#B8320E" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">MIN EXCLUSION ZONE = 1.0 × HEAD HEIGHT (H_h)</text>
-  <text x="835" y="472" fill="#B8320E" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">+24.7° FLIGHT VECTOR</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>PyroSwift construction reference</title><desc>Canonical polygon coordinate bounds and current clearspace rule, not an invented mass-centroid measurement.</desc>
+<rect x="0" y="0" width="1600" height="900" fill="#F7F6F4"/><text x="60" y="64" fill="#0F0F13" font-family="JetBrains Mono, monospace" font-size="22" font-weight="600" letter-spacing="2" text-anchor="start">MARK / CONSTRUCTION REFERENCE</text><path d="M60 88L1540 88" fill="none" stroke="#DDD9D0" stroke-width="1"/><path d="M100 120L100 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M154 120L154 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M208 120L208 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M262 120L262 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M316 120L316 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M370 120L370 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M424 120L424 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M478 120L478 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M532 120L532 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M586 120L586 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M640 120L640 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M694 120L694 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M748 120L748 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M802 120L802 800" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 120L820 120" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 174L820 174" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 228L820 228" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 282L820 282" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 336L820 336" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 390L820 390" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 444L820 444" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 498L820 498" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 552L820 552" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 606L820 606" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 660L820 660" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 714L820 714" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><path d="M100 768L820 768" fill="none" stroke="#DDD9D0" stroke-width="0.7"/><g transform="translate(111.3716 127.3716) scale(0.7918)"><g class="pyroswift-mark">
+    <polygon points="21,75 420,239 381,21 588,265 572,371 657,355 695,377 704,398 740,421 669,437 569,551 368,609 199,804 285,629 41,742 367,498 292,349" fill="#14161B" />
+    <polygon id="F01" data-role="Rear Wing Dorsal Plane" points="381,21 588,265 483,310 446,254 420,239" fill="#34373E" stroke="#34373E" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F02" data-role="Rear Wing Shadow Pocket" points="483,310 588,265 572,371 526,382" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F03" data-role="Primary Wing Specular Ridge" points="21,75 420,239 446,254 426,276" fill="#555962" stroke="#555962" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F04" data-role="Shoulder Chamfer Bevel" points="446,254 483,310 526,382 578,472 426,276" fill="#4F535C" stroke="#4F535C" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F05" data-role="Primary Wing Obsidian Core" points="21,75 426,276 367,498 314,336" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F06" data-role="Primary Wing Ember Bevel" points="21,75 314,336 367,498 292,349" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F07" data-role="Central Torso Saddle" points="426,276 578,472 367,498" fill="#34373E" stroke="#34373E" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F08" data-role="Dorsal Neck Specular Plane" points="526,382 572,371 657,355 617,412" fill="#4C5059" stroke="#4C5059" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F09" data-role="Lateral Neck Slate Plane" points="526,382 617,412 578,472" fill="#2C2F36" stroke="#2C2F36" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F10" data-role="Head Crown Facet" points="657,355 695,377 704,398 617,412" fill="#262930" stroke="#262930" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F11" data-role="Upper Beak Obsidian Tip" points="704,398 740,421 684,413 617,412" fill="#1A1C21" stroke="#1A1C21" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F12" data-role="Lower Beak Ember Wedge" points="684,413 740,421 669,437" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F13" data-role="Throat and Breast Core" points="367,498 578,472 617,412 684,413 669,437 558,526 368,609 333,615 310,591" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F14" data-role="Ventral Belly Ember Keel" points="669,437 569,551 368,609 558,526" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F15" data-role="Upper Tail Dorsal Slate" points="367,498 310,591 41,742" fill="#34373E" stroke="#34373E" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F16" data-role="Upper Tail Ember Underside" points="41,742 310,591 285,629" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F17" data-role="Lower Tail Obsidian Spine" points="285,629 310,591 333,615 199,804" fill="#0E0F13" stroke="#0E0F13" stroke-width="0.65" stroke-linejoin="round" />
+    <polygon id="F18" data-role="Lower Tail Ember Trailing" points="199,804 333,615 368,609" fill="#EF4F24" stroke="#EF4F24" stroke-width="0.65" stroke-linejoin="round" />
+  </g></g><rect x="128" y="144" width="569.3231" height="620" fill="none" stroke="#B8320E" stroke-width="1.4"/><text x="128" y="809" fill="#4A4E57" font-family="JetBrains Mono, monospace" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Bounds: (21,21) → (740,804), seam stroke excluded.</text><text x="880" y="178" fill="#0F0F13" font-family="Space Grotesk, Arial, sans-serif" font-size="46" font-weight="600" letter-spacing="0" text-anchor="start">Canonical silhouette.</text><text x="880" y="252" fill="#0F0F13" font-family="JetBrains Mono, monospace" font-size="30" font-weight="600" letter-spacing="0" text-anchor="start">760 × 825</text><text x="880" y="291" fill="#4A4E57" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="0" text-anchor="start">source grid</text><path d="M880 327L1520 327" fill="none" stroke="#DDD9D0" stroke-width="1"/><text x="880" y="380" fill="#0F0F13" font-family="Space Grotesk, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="0" text-anchor="start">18 facets / unchanged from v2.0</text><text x="880" y="439" fill="#4A4E57" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0" text-anchor="start">Ventral ember; matte neutral planes.</text><text x="880" y="520" fill="#0F0F13" font-family="Space Grotesk, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="0" text-anchor="start">No universal centroid adjustment.</text><text x="880" y="557" fill="#4A4E57" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start">Choose the optical master for its actual size;</text><text x="880" y="590" fill="#4A4E57" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="0" text-anchor="start">see measured wordmark and avatar rules.</text><path d="M880 657L1520 657" fill="none" stroke="#DDD9D0" stroke-width="1"/><text x="880" y="705" fill="#4A4E57" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0" text-anchor="start">Lockup clear space: ≥ 0.5× visible capital height.</text><text x="880" y="752" fill="#4A4E57" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0" text-anchor="start">Solitary mark: ≥ 8% visible mark height.</text>
 </svg>

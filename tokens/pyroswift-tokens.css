@@ -1,6 +1,6 @@
 /* ==========================================================================
-   PyroSwift Studio — Multi-Vertical Design System CSS Tokens (v2.0 Audited)
-   W3C DTCG 2025.10 · Dual WCAG 2.2 + APCA Verified · Display-P3 Enhanced
+   PyroSwift Studio — Multi-Vertical Design System CSS Tokens (v2.1 Production)
+   W3C DTCG 2025.10 · sRGB role checks · optional Display-P3 (separate measurement required)
    ========================================================================== */
 
 :root,
@@ -18,9 +18,9 @@
   --ps-obsidian-650: #2E3442;
   --ps-obsidian-600: #33373E;
   --ps-obsidian-500: #4A4E57;
-  --ps-obsidian-250: #BAC2D0; /* APCA Lc -68.8 verified for 12px dark-mode mono */
+  --ps-obsidian-250: #BAC2D0; /* Dark secondary; use tested type sizes and states */
 
-  --ps-ember-300: #FF8D61; /* High-APCA CTA hover (Lc +59.4) */
+  --ps-ember-300: #FF8D61; /* CTA hover */
   --ps-ember-400: #FF5E2B;
   --ps-ember-500: #EF4F24;
   --ps-ember-700: #B8320E;
@@ -53,11 +53,12 @@
   --ps-signal-ember: var(--ps-ember-500);
 }
 
-@supports (color: color(display-p3 1 1 1)) {
-  :root {
-    --ps-ember-700: color(display-p3 0.6651 0.2394 0.1258);
-    --ps-ember-500: color(display-p3 0.8671 0.3563 0.2105);
-    --ps-ember-400: color(display-p3 0.9272 0.4120 0.2406);
+/* Optional wide-gamut art accents: never override measured semantic text/signal roles. */
+@media (color-gamut: p3) {
+  @supports (color: color(display-p3 1 1 1)) {
+    :root {
+      --ps-art-ember: color(display-p3 0.8671 0.3563 0.2105);
+    }
   }
 }
 

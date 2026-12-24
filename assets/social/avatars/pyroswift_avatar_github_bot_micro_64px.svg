@@ -1,11 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="10" fill="#111317" stroke="#2A303D" stroke-width="1.5"/>
-  <rect x="0" y="61" width="64" height="3" fill="#FF5E2B"/>
-  <g transform="translate(8, 7) scale(0.76)">
-    <polygon points="32,3 49,21 36,24" fill="#434854"/>
-    <polygon points="3,7 36,22 30,41" fill="#1E222A"/>
-    <polygon points="3,7 30,41 24,31" fill="#FF5E2B"/>
-    <polygon points="36,22 55,28 62,33 48,43 30,41" fill="#323741"/>
-    <polygon points="5,58 30,41 48,43 62,33 49,47 32,51 17,62 24,49" fill="#FF5E2B"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img"><title>PyroSwift bot micro badge</title><desc>PyroSwift bot micro badge</desc>
+<rect x="0" y="0" width="64" height="64" fill="#111317" rx="6"/><g transform="translate(6 6) scale(0.8125)"><polygon points="32,3 49,21 36,24" fill="#7E879B"/><polygon points="3,7 36,22 30,41" fill="#3D4453"/><polygon points="3,7 30,41 24,31" fill="#FF5E2B"/><polygon points="36,22 55,28 62,33 48,43 30,41" fill="#525A6B"/><polygon points="5,58 30,41 26,47" fill="#7E879B"/><polygon points="5,58 30,41 48,43 62,33 49,47 32,51 17,62 24,49" fill="#FF5E2B"/></g>
 </svg>

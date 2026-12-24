@@ -200,6 +200,31 @@ for (const required of ["README.md", "CHANGELOG.md", "LICENSE", "docs/specificat
   }
 }
 
+// Release consistency: machine-readable rules, producer documentation and outlined distribution masters.
+const rules = JSON.parse(readFileSync(join(ROOT, "assets/production-rules.json"), "utf8"));
+const optical = JSON.parse(readFileSync(join(ROOT, "assets/proofs/optical-metrics.json"), "utf8"));
+for (const [label, version] of [["production rules",rules.version],["optical receipt",optical.version]]) {
+  if (version !== pkg.version) fail(`Version mismatch: ${label}`);
+}
+for (const doc of ["README.md","docs/specification.md","docs/index.html"]) {
+  if (!readFileSync(join(ROOT,doc),"utf8").includes(pkg.version)) fail(`Stale release version: ${doc}`);
+}
+const minima = {"horizontal":rules.optical.horizontal.minWidthPx,"horizontal-nav":rules.optical.nav.minWidthPx,"vertical-compact":rules.optical.verticalCompact.minWidthPx,"vertical-gallery":rules.optical.verticalGallery.minWidthPx};
+for (const [layout,min] of Object.entries(minima)) {
+  for (const tone of ["positive","darkvoid"]) {
+    const filename = `pyroswift_lockup_${layout}_${tone}_RGB.svg`;
+    const art = readFileSync(join(ROOT,"assets/logos/lockups",filename),"utf8");
+    const metric = optical.wordmark[filename];
+    if (/<text[\s>]/.test(art)) fail(`Unoutlined wordmark: ${filename}`);
+    if (!metric || metric.minWidthPx !== min || metric.inkAtMinimumPx < 8) fail(`Invalid optical floor: ${filename}`);
+  }
+}
+for (const name of ["pyroswift_banner_github_opengraph_1280x640","pyroswift_banner_xcom_header_1500x500"]) {
+  const f=join(ROOT,"assets/social/banners",name);
+  if (!existsSync(f+".png")) fail(`Missing banner upload: ${name}`);
+  if (/<text[\s>]/.test(readFileSync(f+".svg","utf8"))) fail(`Unoutlined banner: ${name}`);
+}
+
 if (errors.length > 0) {
   console.error("Brand Visual Identity validation FAILED:");
   for (const e of errors) console.error(`  - ${e}`);
