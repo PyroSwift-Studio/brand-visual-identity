@@ -234,6 +234,62 @@ for (const name of ["pyroswift_banner_github_opengraph_1280x640","pyroswift_bann
   if (/<text[\s>]/.test(readFileSync(f+".svg","utf8"))) fail(`Unoutlined banner: ${name}`);
 }
 
+// Guardrail: no em dashes in production docs, tokens, or production SVGs.
+const emDashTargets = [
+  "README.md",
+  "DESIGN.md",
+  "CHANGELOG.md",
+  "docs/specification.md",
+  "docs/index.html",
+  "package.json",
+  "assets/production-rules.json",
+  "tokens/pyroswift.tokens.json",
+  "tokens/pyroswift.primitives.json",
+  "tokens/pyroswift-tokens.css",
+];
+for (const rel of emDashTargets) {
+  const abs = join(ROOT, rel);
+  if (existsSync(abs) && readFileSync(abs, "utf8").includes("\u2014")) {
+    fail(`Em dash found in production file: ${rel}`);
+  }
+}
+for (const file of allFiles) {
+  const rel = file.replace(ROOT + "/", "");
+  if (rel.startsWith("assets/") && rel.endsWith(".svg")) {
+    if (readFileSync(file, "utf8").includes("\u2014")) {
+      fail(`Em dash found in production SVG: ${rel}`);
+    }
+  }
+  if (rel.startsWith("experiments/") && rel.endsWith(".html") && statSync(file).size > 1024 * 1024) {
+    fail(`Oversized standalone HTML in experiments/ (>1 MB): ${rel}`);
+  }
+}
+
+// Guardrail: docs/index.html media sizing, hero priority, local links, and size budget.
+const indexAbs = join(ROOT, "docs/index.html");
+if (existsSync(indexAbs)) {
+  const indexHtml = readFileSync(indexAbs, "utf8");
+  if (statSync(indexAbs).size > 512 * 1024) {
+    fail(`docs/index.html exceeds 512 KB budget (${statSync(indexAbs).size} bytes)`);
+  }
+  if (!indexHtml.includes('fetchpriority="high"')) {
+    fail('docs/index.html is missing fetchpriority="high" on its hero image');
+  }
+  for (const tag of indexHtml.matchAll(/<img\b[^>]*>/g)) {
+    if (!/\bwidth=/.test(tag[0]) || !/\bheight=/.test(tag[0])) {
+      fail(`docs/index.html has unsized <img>: ${tag[0].slice(0, 80)}`);
+    }
+  }
+  for (const match of indexHtml.matchAll(/\b(?:src|href)="([^"]+)"/g)) {
+    const target = match[1];
+    if (/^(?:#|https?:|mailto:|data:)/.test(target)) continue;
+    const resolved = resolve(dirname(indexAbs), target.split("#")[0].split("?")[0]);
+    if (!existsSync(resolved)) {
+      fail(`docs/index.html broken relative link: ${target}`);
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error("Brand Visual Identity validation FAILED:");
   for (const e of errors) console.error(`  - ${e}`);
