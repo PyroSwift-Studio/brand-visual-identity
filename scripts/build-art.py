@@ -62,7 +62,7 @@ def micro_blocks(dark=False):
        polygon([(5,58),(30,41),(26,47)],a),polygon([(5,58),(30,41),(48,43),(62,33),(49,47),(32,51),(17,62),(24,49)],c)])
 for dark in [False,True]:
     name='pyroswift_symbol_micro_16px-32px'+('_darkvoid' if dark else '')+'_RGB.svg'
-    write(L/'symbols'/name,svg(64,64,micro_blocks(dark),'PyroSwift micro mark — '+('dark' if dark else 'light'),'Six-plane optical reduction; 16–31 CSS pixels.'))
+    write(L/'symbols'/name,svg(64,64,micro_blocks(dark),'PyroSwift micro mark: '+('dark' if dark else 'light'),'Six-plane optical reduction; 16–31 CSS pixels.'))
 adaptive='<style>.light{display:inline}.dark{display:none}@media(prefers-color-scheme:dark){.light{display:none}.dark{display:inline}}</style><g class="light">'+micro_blocks(False)+'</g><g class="dark">'+micro_blocks(True)+'</g>'
 write(L/'symbols'/'pyroswift_favicon_adaptive_light-dark.svg',svg(64,64,adaptive,'PyroSwift adaptive micro favicon'))
 
@@ -78,7 +78,7 @@ for dark in [False,True]:
         # align vertical centered; word positions fixed.
         content=placed_mark(mx,my,mh,dark)+word
         name=f'pyroswift_lockup_{layout}_{tone}_RGB.svg'
-        write(L/'lockups'/name,svg(w,h,content,'PyroSwift Studio — '+layout+' '+tone,'Outlined wordmark; the studio swift retains its canonical silhouette.'))
+        write(L/'lockups'/name,svg(w,h,content,'PyroSwift Studio: '+layout+' '+tone,'Outlined wordmark; the studio swift retains its canonical silhouette.'))
         metrics[name]={'width':w,'height':h,'wordInkHeight':round(cap,3),'minWidthPx':minw,'inkAtMinimumPx':round(cap*minw/w,3)}
     for div,label in [('design','DESIGN'),('tech','TECH'),('gaming','GAMING')]:
         if dark!=(div!='design'):continue
@@ -122,7 +122,7 @@ word,_=outline('PYROSWIFT',452,266,565,LIGHT,'reg',.12)
 header=rect(0,0,1500,500,VOID)+polygon([(1034,0),(1500,0),(1500,500),(1220,500),(1068,215)],'#161A23')+polygon([(1034,0),(1500,0),(1396,170),(1068,215)],'#202632')+line(1068,460,1500,330,HOT,4)+centered_mark(1283,257,216,True)+word
 for s,x,y,w,c in [('STUDIO / FORM · SYSTEMS · WORLDS',454,159,437,SILVER),('DESIGN     TECH     GAMING',454,329,314,SILVER)]:
     g,_=outline(s.replace('·','/'),x,y,w,c,'reg',.08);header+=g
-write(S/'banners'/'pyroswift_banner_xcom_header_1500x500.svg',svg(1500,500,header,'PyroSwift Studio — profile banner','Clear wordmark with isolated seam and three practices.'))
+write(S/'banners'/'pyroswift_banner_xcom_header_1500x500.svg',svg(1500,500,header,'PyroSwift Studio: profile banner','Clear wordmark with isolated seam and three practices.'))
 og=rect(0,0,1280,640,TECH)+polygon([(904,0),(1280,0),(1280,640),(1060,640),(904,386)],'#1A1D24')+line(904,539,1280,461,HOT,4)+centered_mark(1080,307,286,True)
 for s,x,y,w,c,face,tr in [('PYROSWIFT',88,165,430,LIGHT,'reg',.12),('FORM.',88,295,275,LIGHT,'bold',0),('SYSTEMS.',88,389,436,LIGHT,'bold',0),('WORLDS.',88,483,430,LIGHT,'bold',0),('BRAND VISUAL IDENTITY / V2.1',90,566,368,SILVER,'reg',.06)]:
     g,_=outline(s,x,y,w,c,face,tr);og+=g
@@ -237,29 +237,29 @@ for i,(key,scene,word,caption) in enumerate([
  ('GAMING',game_scene(),'Reveal','Make worlds discoverable.')]):
     x=72+i*494;p1+=group(x,329,.58,scene)+text(x,715,f'0{i+1} / {key}',16,MUTED,'mono',600,2)+text(x,765,word,42,INK,'display',700)+text(x,799,caption,20,MUTED,'body')
 p1+=plate_footer()
-write(P/'plate_01_bento_system_overview.svg',svg(1600,900,p1,'PyroSwift Studio — One gesture. Three jobs.','Three distinct, original content-first vector applications at equal scale.'))
+write(P/'plate_01_bento_system_overview.svg',svg(1600,900,p1,'PyroSwift Studio: One gesture. Three jobs.','Three distinct, original content-first vector applications at equal scale.'))
 p2=rect(0,0,1600,900,LIGHT)+plate_title('01','DESIGN','FORM / EDITORIAL STUDY')
 p2+=group(742,134,.965,design_scene())+text(72,177,'FIELD NOTE / 01',17,ACCENT,'mono',600,2)+text(72,293,'A fold is',76,INK,'display',700)+text(72,374,'a decision.',76,INK,'display',700)
 p2+=text(72,454,'Two planes. One deliberate seam.',28,INK,'body',500)+text(72,492,'An architectural study of structure,',25,MUTED,'body')+text(72,527,'orientation and exposed material.',25,MUTED,'body')
 p2+=line(72,597,616,597,LINE,1)+text(72,637,'01',18,MUTED,'mono')+text(116,637,'Leading face / matte graphite',23,INK)+text(72,679,'02',18,MUTED,'mono')+text(116,679,'Return face / quiet shadow',23,INK)+text(72,721,'03',18,ACCENT,'mono')+text(116,721,'Cut edge / exposed ember',23,INK)
 p2+=text(742,742,'A / CONCEPT SECTION',18,MUTED,'mono',600,1)+text(1512,742,'Original vector study, not a fabricator\'s photograph.',17,MUTED,'body',400,0,'end')
 p2+=plate_footer()
-write(P/'plate_02_design_stationery_monograph.svg',svg(1600,900,p2,'PyroSwift Design — A fold is a decision','Original architectural vector study and editorial page composition.'))
+write(P/'plate_02_design_stationery_monograph.svg',svg(1600,900,p2,'PyroSwift Design: A fold is a decision','Original architectural vector study and editorial page composition.'))
 p3=rect(0,0,1600,900,TECH)+plate_title('02','TECH','SYSTEMS / TOKEN INSPECTOR',True)
 p3+=text(72,193,'Trust what',66,LIGHT,'display',700)+text(72,267,'resolves.',66,LIGHT,'display',700)+text(72,336,'A token is not a promise.',25,SILVER,'body')+text(72,374,'It is a value you can inspect.',25,SILVER,'body')
 p3+=line(72,446,560,446,'#353D49')+text(72,488,'03 MODES',22,LIGHT,'mono',600)+text(72,528,'21 CSS ROLE CHECKS',22,LIGHT,'mono',600)+text(72,568,'18 TEXT PAIRS',22,LIGHT,'mono',600)+text(72,641,'Run the shipped check',21,SILVER,'body')+text(72,680,'npm run validate',20,HOT,'mono',600)
 p3+=group(680,132,1.04,tech_scene())+text(680,789,'Example uses the actual Design token; interface is a specimen.',18,SILVER,'body')+plate_footer(True)
-write(P/'plate_03_tech_mesh_telemetry_workbench.svg',svg(1600,900,p3,'PyroSwift Tech — Trust what resolves','A specimen interface explaining real token resolution; counters refer to deterministic validator checks, not performance claims.'))
+write(P/'plate_03_tech_mesh_telemetry_workbench.svg',svg(1600,900,p3,'PyroSwift Tech: Trust what resolves','A specimen interface explaining real token resolution; counters refer to deterministic validator checks, not performance claims.'))
 p4=rect(0,0,1600,900,VOID)+plate_title('03','GAMING','WORLDS / ENVIRONMENT STUDY',True)
 p4+=group(650,119,1.08,game_scene())+text(72,201,'The',83,LIGHT,'display',700)+text(72,292,'threshold.',83,LIGHT,'display',700)+text(72,369,'Read the world,',29,LIGHT,'body',500)+text(72,411,'not the interface.',29,LIGHT,'body',500)+line(72,482,558,482,'#353D49')
 p4+=text(72,528,'ORIENT',17,HOT,'mono',600,2)+text(72,566,'Distant light sets the destination.',23,SILVER,'body')+text(72,620,'REVEAL',17,HOT,'mono',600,2)+text(72,659,'A single seam identifies the route.',23,SILVER,'body')+text(650,793,'Original scene concept / no gameplay or renderer claim',18,SILVER,'body')+plate_footer(True)
-write(P/'plate_04_gaming_void_hud_hardware.svg',svg(1600,900,p4,'PyroSwift Gaming — The threshold','An original vector environment concept, not in-game footage.'))
+write(P/'plate_04_gaming_void_hud_hardware.svg',svg(1600,900,p4,'PyroSwift Gaming: The threshold','An original vector environment concept, not in-game footage.'))
 # Physical direction: preserve negative-space stencil; practical decision before material claims.
 p5=rect(0,0,1600,900,LIGHT)+plate_title('04','MATERIAL','MONOCHROME / PHYSICAL PROOF')
 p5+=rect(72,142,700,575,'#E1DDD4')+group(231,173,.48,inside(L/'symbols'/'pyroswift_symbol_stencil_1color_knockout.svg'))+text(102,680,'ONE INK / NO SHADING',17,MUTED,'mono',500,2)
 p5+=rect(804,142,724,575,TECH)+centered_mark(1166,423,345,True)+text(834,680,'DISPLAY / TONAL SEPARATION',17,SILVER,'mono',500,2)
 p5+=text(72,768,'Monochrome is the manufacturing fallback; do not force colour facets into an etch.',25,INK,'body')+plate_footer(False,'PRESS / ETCH / EMBROIDERY TESTS PENDING')
-write(P/'plate_05_spatial_signage_apparel_techpack.svg',svg(1600,900,p5,'PyroSwift — Monochrome and material proof','Single ink stencil comparison. Physical samples have not been tested.'))
+write(P/'plate_05_spatial_signage_apparel_techpack.svg',svg(1600,900,p5,'PyroSwift: Monochrome and material proof','Single ink stencil comparison. Physical samples have not been tested.'))
 import base64
 def image_href(p,x,y,w,h):
     data=base64.b64encode(p.read_bytes()).decode()
@@ -269,7 +269,7 @@ for x,stem,label,note in [(72,'pyroswift_avatar_xcom_circle_obsidian_primary','C
     p6+=rect(x,142,464,350,WHITE)+image_href(S/'avatars'/(stem+'.png'),x+68,155,328,328)+text(x,526,label,17,MUTED,'mono',600,2)+text(x,560,note,22,INK,'body')
 p6+=image_href(S/'banners'/'pyroswift_banner_xcom_header_1500x500.png',72,596,682,227)+image_href(S/'banners'/'pyroswift_banner_github_opengraph_1280x640.png',787,596,454,227)
 p6+=text(1270,644,'TITLE ZONE',15,MUTED,'mono',600)+text(1270,677,'Free from the',20,INK)+text(1270,706,'ember seam.',20,INK)+text(1270,751,'No baked app',20,INK)+text(1270,779,'outer border.',20,INK)+plate_footer(False,'SEE OPTICAL PROOF FOR REAL PIXEL SIZES')
-write(P/'plate_06_social_avatars_digital_presence.svg',svg(1600,900,p6,'PyroSwift — Presence','Shows exact generated social masters; platform UI masks are not asserted as live verified.'))
+write(P/'plate_06_social_avatars_digital_presence.svg',svg(1600,900,p6,'PyroSwift: Presence','Shows exact generated social masters; platform UI masks are not asserted as live verified.'))
 
 # Real-size proof artifact (not magnified). Pixel dimensions are one-to-one in the PNG.
 reg=ImageFont.truetype(str(BODY),18); small=ImageFont.truetype(str(BODY),14); titlef=ImageFont.truetype(str(BOLD),38)
@@ -320,6 +320,6 @@ narrow.save(proof/'social-crop-study.png',optimize=True)
 # Logo-off strip showing the distinct roles without names or marks (original vector work).
 off=rect(0,0,1600,620,LIGHT)
 for i,art in enumerate([design_scene(),tech_scene(),game_scene()]):off+=group(22+i*526,89,.65,art)
-off+=text(22,52,'Fold / edge / reveal — logo-off proof',31,INK,'display',600)+text(22,549,'Three content types, no division labels. Formative unfamiliar-viewer test pending.',21,MUTED,'body')
+off+=text(22,52,'Fold / edge / reveal: logo-off proof',31,INK,'display',600)+text(22,549,'Three content types, no division labels. Formative unfamiliar-viewer test pending.',21,MUTED,'body')
 write(proof/'logo-off.svg',svg(1600,620,off,'Logo-off proof','Three independent concept applications without brand marks or division labels.'))
 print(f'Build {V}: production masters, six original content-first plates, proof sheets.')

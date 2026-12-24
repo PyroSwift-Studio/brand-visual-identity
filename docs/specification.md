@@ -1,90 +1,108 @@
-# PyroSwift Studio — Brand Visual Identity System
-**Release 2.1.0 · Thermal Precision**
+# PyroSwift Studio Brand Visual Identity Specification
 
-[Portable manual](PyroSwift_Brand_Identity_Manual.pdf) · [Interactive gallery and downloads](index.html) · [Machine-readable production rules](../assets/production-rules.json)
+**Release 2.2.0 · Dual-Temperature Precision**
 
-## 01 / One gesture, three jobs
+[PDF Brand Book](PyroSwift_Brand_Identity_Manual.pdf) · [Interactive Brand Book](index.html) · [Design Direction](../DESIGN.md) · [Production Rules JSON](../assets/production-rules.json)
 
-PyroSwift makes complex things intelligible: **form, systems, worlds**. The swift's long wing, forked tail and single warm exposed edge are the master anchor. Identity is a behavior, not a logo repeated on every surface.
+## 1. Brand Architecture
 
-| Practice | Audience | Promise | Proof |
+PyroSwift Studio works across three practices: Design, Tech, and Gaming. All three share one 18-facet swift silhouette, matte architectural neutrals, and a dual-temperature thermal color system built from **Ember** (primary ignition) and **Cobalt Flame** (peak-heat precision).
+
+| Practice | Audience | Focus | Visual proof |
 | --- | --- | --- | --- |
-| Design | Readers and makers | Complex form, made intelligible. | An editorial study of a single fold. |
-| Tech | Builders and operators | Complex systems, made inspectable. | A semantic token resolved to its visible surface. |
-| Gaming | Players and worldbuilders | Complex worlds, made discoverable. | A navigable threshold shown as an original scene concept. |
+| Design | Readers and makers | Make complex form intelligible. | A folded anthracite sculpture on warm alabaster with a single recessed thermal seam. |
+| Tech | Builders and operators | Make complex systems inspectable. | Machined obsidian planes meeting along a calibrated cobalt seam. |
+| Gaming | Players and worldbuilders | Make complex worlds discoverable. | An ember walkway guiding the traveler toward a contained cobalt chamber. |
 
-**Fixed:** exact master silhouette, matte neutral surfaces, one ember family, orthogonal text hierarchy, calm space. **Flexible:** image scale, medium, surface polarity, information density, timing. The diagonal is a fold in print, a selected event in a tool, a path in a world. Nothing requires three separate logos.
+### Fixed vs. flexible rules
 
-### Composition
+Keep these constant across every touchpoint: the canonical swift silhouette, matte neutral grounds, the Ember and Cobalt Flame color tokens, orthogonal text grids, and generous breathing room. Adjust image scale, light or dark surface polarity, information density, and transition timing to fit each medium.
 
-Use the 8 px spacing unit as a starting point; half-units are allowed for dense UI. Keep the typographic grid orthogonal; structure can run on a nominal +25° rising diagonal. Set a baseline 80% calm surface / 15% structure / at most 5% ember for routine pages, not a pixel-count claim. Content may occupy the canvas; branding does not need its own giant tile. Use 0/2/4 px corner profiles for identity artwork; actual platform controls, accessibility and touch target needs take precedence. No generic RGB glow, faux telemetry metrics, or orange wash as the default.
+### Composition and proportion
 
-## 02 / Optical masters
+- Base spacing unit: `8 px` (`4 px` half-units for compact UI controls).
+- Corner radii: `0 px` for frames and editorial imagery, `2 px` for elevated panels, `4 px` for interactive controls. Platform accessibility and 44 px touch targets take precedence over rigid corners.
+- Surface proportion on routine pages: at least `80%` neutral canvas, roughly `15%` structural graphite or slate, and at most `5%` combined thermal color.
+- Temperature lead rule: let one temperature lead per surface. Pair Ember and Cobalt on the same screen only when their contrast separates two clear roles (for example, an Ember primary route paired with a Cobalt research highlight). Avoid background grids, ambient glow halos, and full-surface color washes.
 
-The canonical [positive](../assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg) and [darkvoid](../assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg) mark geometry remains unchanged from v2.0. The source polygon bounds are (21,21) to (740,804), excluding seam strokes, in the 760×825 grid. The dark master lifts the dorsal planes to maintain silhouette on low-light surfaces, not to invert the bird white. The six-plane micro drawing is an optical simplification, not a scaled 18-facet mesh.
+## 2. Marks and Optical Floors
 
-- Below 16 CSS pixels: do not guarantee recognition; prefer the browser/platform's icon treatment.
-- 16–31 CSS px: use the explicit light or dark micro variant, or adaptive favicon (test the actual consumer).
-- 32 CSS px and up, or 8 mm print and up: standalone mark. Use the mono/stencil only when the medium calls for single ink. Physical apex tolerance must be established with a press, etch or stitch sample, not a desktop render.
-- Under the lockup width floor, omit the wordmark instead of squeezing it. The nav-only optical cut has heavier strokes and tighter tracking; gallery keeps its quiet vertical gap.
+The canonical [positive](../assets/logos/symbols/pyroswift_symbol_standalone_positive_RGB.svg) and [darkvoid](../assets/logos/symbols/pyroswift_symbol_standalone_darkvoid_RGB.svg) swift geometry is unchanged from v2.0. Visible polygon bounds run from `(21, 21)` to `(740, 804)` inside the `760 × 825` source grid (excluding `0.65 px` seam strokes). On dark surfaces, the dorsal planes lift into cool slate so the bird silhouette stays legible without inverting the mark to flat white.
 
-| Approved lockup | Minimum asset width (CSS px) | Calculated wordmark ink height at minimum |
+### Primary vs. secondary mark
+
+- **Ember Master (default):** Use across studio websites, product headers, social profiles, banners, and co-branding lockups.
+- **Cobalt Thermal Seam (approved secondary mark):** Promoted from the issue #2 study into `assets/logos/` (`pyroswift_symbol_cobalt-seam_*` and `pyroswift_lockup_cobalt-seam_*`). It keeps the exact 18-facet silhouette while shifting only the ventral belly keel to flat Cobalt (`#214FDF` on light, `#75A7FF` on dark) and turning remaining warm bevels neutral. Reserve it for R&D monographs, engineering benchmarks, and precision tool editions. Never place Ember and Cobalt marks side by side as competing headers.
+- **Single-ink fallback:** Use the [knockout stencil](../assets/logos/symbols/pyroswift_symbol_stencil_1color_knockout.svg) or solid silhouette whenever physical printing, etching, or embroidery allows one ink. Establish physical apex tolerances on an actual press or stitch sample rather than a desktop render.
+
+### Size thresholds
+
+- **Under 16 CSS px:** Do not force the swift mark; defer to platform icon fallbacks.
+- **16–31 CSS px:** Use the 6-plane optical micro cut (Ember light/dark, Cobalt light/dark, or adaptive favicon).
+- **32 CSS px+ (or 8 mm+ print):** Use the 18-facet standalone symbol.
+- **Below 160 CSS px width:** Drop the wordmark and show the standalone symbol instead of shrinking type below legible ink height.
+
+| Approved lockup | Minimum width (CSS px) | Wordmark ink height at minimum |
 | --- | ---: | ---: |
-| Navigation | 160 px | 14.34 px |
-| Full horizontal | 240 px | 17.69 px |
-| Compact vertical | 160 px | 15.90 px |
-| Gallery vertical | 240 px | 11.94 px |
+| Horizontal nav (Ember and Cobalt) | 160 px | 14.34 px |
+| Full horizontal (Ember and Cobalt) | 240 px | 17.69 px |
+| Compact vertical (Ember) | 160 px | 15.90 px |
+| Gallery vertical (Ember) | 240 px | 11.94 px |
 
-Master SVG lockups and social headers use outlined Space Grotesk artwork; no client font load is required. The geometry and source typography are rebuildable via `scripts/build-art.py` (font files hashed in the optical metric receipt). Editable application type remains Space Grotesk / Inter / JetBrains Mono. The exported lockups include SVG titles and descriptions; use a meaningful equivalent alt in their embedding context. Clear space: reserve at least 0.5× the visible wordmark capital height outside the art for lockups (1× on editorial/physical layouts); for a solitary symbol, preserve at least 8% of visible mark height as the external minimum. Do not count internal SVG padding as permission to crowd other elements.
+All master SVG lockups and social headers use outlined Space Grotesk paths with zero client font dependency. Clear space: keep at least `0.5×` visible wordmark cap height outside lockups (`1×` on editorial and print layouts), and at least `8%` of visible mark height around standalone symbols. Do not count internal SVG padding as permission to crowd neighboring elements.
 
-Proofs: [actual pixel optical sheet](../assets/proofs/optical-proof-1x.png), [gallery and stencil](../assets/proofs/gallery-stencil-proof-1x.png), [measurement receipt](../assets/proofs/optical-metrics.json). View PNGs at 100%; pixels are 1:1. These are desktop raster/vector observations, not approval on every physical device or size.
+Reference proofs: [1× optical proof](../assets/proofs/optical-proof-1x.png), [gallery and stencil proof](../assets/proofs/gallery-stencil-proof-1x.png), [Cobalt 1× icon proof](../experiments/blue-combustion/proofs/01-icons-1x.png), and [optical metrics receipt](../assets/proofs/optical-metrics.json). View 1× PNGs at 100% zoom.
 
-## 03 / Surface and readable signals
+## 3. Dual-Temperature Color and Accessibility
 
-sRGB is the measured baseline. The seven semantic roles in each mode are resolved before use. Functional text and controls are not logos; preserve accessible contrast for their true foreground, fill, state and size. The minimum below covers primary, secondary and accent text on both canvas and panel.
+All contrast figures below are computed on opaque sRGB values using the WCAG 2.x relative luminance formula and enforced automatically by `npm run validate`.
 
-| Mode | Canvas / panel | Primary / secondary ink | Accent text | Minimum ratio |
-| --- | --- | --- | --- | ---: |
-| design-alabaster | #F7F6F4 / #FFFFFF | #0F0F13 / #4A4E57 | #B8320E | 5.55:1 |
-| tech-obsidian | #111317 / #1A1D24 | #F7F6F4 / #BAC2D0 | #FF5E2B | 5.53:1 |
-| gaming-void | #08090C / #13161E | #F7F6F4 / #BAC2D0 | #FF5E2B | 5.93:1 |
+| Mode | Canvas / panel | Primary / secondary ink | Ember text (`>=4.5:1`) | Cobalt text (`>=4.5:1`) | Control border (`>=3.0:1`) |
+| --- | --- | --- | --- | --- | --- |
+| `design-alabaster` | `#F7F6F4` / `#FFFFFF` | `#0F0F13` / `#4A4E57` | `#B8320E` (5.55:1) | `#163EAA` (8.44:1) | `#8A8479` (3.44:1) |
+| `tech-obsidian` | `#111317` / `#1A1D24` | `#F7F6F4` / `#BAC2D0` | `#FF5E2B` (5.53:1) | `#9BC5FF` (9.50:1) | `#6D7688` (3.69:1) |
+| `gaming-void` | `#08090C` / `#13161E` | `#F7F6F4` / `#BAC2D0` | `#FF5E2B` (5.93:1) | `#9BC5FF` (10.18:1) | `#6D7688` (3.96:1) |
 
-Brand ember #EF4F24 on white gives 3.61:1; radiant #FF5E2B on white gives 3.05:1. Neither is suitable for normal white text. Use dark #08090C on #FF5E2B (6.53:1); its hover #FF8D61 gives 8.76:1. On light surfaces use accessible #B8320E ink, including visible focus indicators; reserve bright ember for decorative edges or independently tested fills. Status colors communicate through labels/shape as well as hue; never infer that a raw status swatch is a compliant text color. Test focus, disabled, hover, selected and error states for the actual product. Decorative hairlines are not the only control boundary.
+### Practical color guardrails
 
-Display-P3 is an optional art-only accent, separate from the tested semantic sRGB roles. APCA is supplementary guidance, not WCAG certification; no P3 hardware, APCA-font pairing, full UI, or assistive technology certification is claimed. See [WCAG text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Logotypes have a specific text-contrast exemption; design for legibility anyway.
+- **Primary CTAs:** White text on `#EF4F24` measures `3.61:1` and on `#FF5E2B` measures `3.05:1`, both below AA for normal text. On dark surfaces, set `#08090C` ink on `#FF5E2B` (`6.53:1`) with `#FF8D61` hover (`8.76:1`). On light surfaces, use `#B8320E` for accessible accent text and focus rings (`5.55:1` on canvas, `5.99:1` on white) or solid `#0F0F13` buttons with `#F7F6F4` text.
+- **Cobalt edges and labels:** Use `--ps-signal-cobalt` (`#214FDF` light at `5.99:1`, `#75A7FF` dark at `7.73:1`) for non-text precision seams and active research indicators. Use `--ps-text-cobalt` (`#163EAA` light at `8.44:1`, `#9BC5FF` dark at `10.47:1`) for research labels and technical callouts.
+- **Status color separation:** Keep `success` (`#1F9D6B`), `info` (`#28B5E1`), `warning` (`#E5A91A`), and `destructive` (`#E12D53`) paired with explicit text labels and icons. Never use raw status fills as small text on light paper (`#28B5E1` on `#F7F6F4` is `2.21:1`; `#1F9D6B` is `3.19:1`).
+- **Control boundaries:** Use `--ps-border-control` (`#8A8479` light, `#6D7688` dark) on buttons, inputs, and interactive cards so every control edge passes WCAG 1.4.11 (`>= 3.0:1`). Reserve `--ps-border-hairline` strictly for non-interactive section dividers.
+- **Wide gamut:** Display-P3 art accents (`--ps-art-ember`) are progressive visual enhancements and never override tested sRGB semantic tokens.
 
-### Typography + motion
+## 4. Typography and Motion
 
-- Space Grotesk: display and identity; regular airy gallery or bold quiet nav. Use prominent high contrast headlines, not all-uppercase long prose. Inter: editorial and UI, typical body 16px / 1.6 with 60–68ch reading measure; set mobile sizes by measured hierarchy. JetBrains Mono: meaningful IDs, numbers and captions, not decorative pseudo-code; tabular figures for comparable numbers. Localized content may use an appropriate script fallback; don't force Latin tracking onto CJK.
-- Use animate-on-purpose motion, e.g. a trace reveals selection or a route is exposed. Baseline easing/durations are in tokens; reduced motion removes nonessential animation. No automatic moving siren, parallax, or hidden content behind a hover-only action.
-- Art direction: show real content before the brand. Make print, UI and narrative world surfaces tangible through their medium; use a single exposed edge as a recurring relationship, not a decoration everywhere.
+- **Space Grotesk (display):** Mirrors the angular geometry of the swift mark. Use bold for compact headings and regular for large editorial display. Avoid long uppercase prose.
+- **Inter (body and UI):** Default body at `16 px / 1.6` with a `60–68 ch` reading measure. Use native script fallbacks (`Noto Sans CJK SC`) for localized copy without applying Latin tracking to CJK characters.
+- **JetBrains Mono (technical specs):** Reserved for token names, hex values, dimensions, and tabular numbers. Avoid wide-tracked decorative uppercase headers.
+- **Motion (`MOTION 1`):** Restrict motion to purposeful state feedback (`180 ms` micro snap, `360 ms` panel glide, `620 ms` hero). Disable non-essential transitions under `prefers-reduced-motion: reduce`. No looping pulses or hover-only content.
 
-## 04 / Avatar and banner production
+## 5. Social Avatars and Banners
 
-All avatar measurements refer to the visible polygon bounds in a square canvas (not its SVG viewBox), excluding seam strokes. Offsets are from centered visible bounds; positive X right, positive Y down. The GitHub dark masters use the six-plane optical cut for PR lists; app and editorial avatars retain the full mark. Use prepared opaque upload master where the platform applies its own mask, and the pre-masked art only for editorial preview.
+Avatar sizing is measured against visible polygon bounds (excluding seam strokes), with positive X right and positive Y down from canvas center. Upload opaque master PNGs where platforms apply their own masks; use pre-masked SVGs for editorial previews only.
 
-| Crop | Visible height | X, Y compensation | Boundary |
-| --- | ---: | --- | --- |
-| Circular | 58% | -1.2%, -1% | r = 38% of canvas; 2% ring |
-| GitHub | 66% | -1%, -1% | 72% square; dark micro optical |
-| App / Steam | 68% | -1%, -1% | 75% square; no baked border |
+| Format | Visible mark height | Center offset (X, Y) | Safe zone and notes |
+| --- | ---: | ---: | --- |
+| Circular (X / Discord / YouTube) | 58% | -1.2%, -1% | `r = 38%` of canvas; `2%` anti-bleed ring |
+| GitHub Org | 66% | -1%, -1% | `72%` square; dark 6-plane micro cut for PR list clarity |
+| App / Steam | 68% | -1%, -1% | `75%` square; no baked outer border |
 
-Use separate micro bot asset; do not put a wordmark inside a square avatar. The ember launch circle is a temporary campaign exception, not the everyday palette; revert when campaign completes. X header is 1500×500: keep the type in x=440–1020, y=70–430; the ember seam belongs beyond that title zone and away from the mark. See [crop proof](../assets/proofs/social-crop-study.png) for whole and center 1120×500 comparison. Platform chrome/resampling can change; actual platform upload inspection remains pending. The 1280×640 OpenGraph card identifies the brand kit, not an SDK or the license of unrelated software. PNGs are available for upload; SVG is the source-accurate artwork.
+Keep wordmarks out of square avatars and use the separate `64 px` micro bot icon for automated accounts. The ember launch circle is a temporary campaign asset; return to obsidian or alabaster masters afterward. On the `1500 × 500` X header, keep typography inside `x = 440–1020`, `y = 70–430` so the ember seam stays clear of the title zone. See [social crop study](../assets/proofs/social-crop-study.png).
 
-## 05 / Applications
+## 6. Tokens, Validation, and Release Gates
 
-[System overview](../assets/plates/plate_01_bento_system_overview.svg) · [Editorial study](../assets/plates/plate_02_design_stationery_monograph.svg) · [Actual token inspector specimen](../assets/plates/plate_03_tech_mesh_telemetry_workbench.svg) · [Original world concept](../assets/plates/plate_04_gaming_void_hud_hardware.svg) · [One-ink proof](../assets/plates/plate_05_spatial_signage_apparel_techpack.svg) · [Social masters](../assets/plates/plate_06_social_avatars_digital_presence.svg).
+[pyroswift.tokens.json](../tokens/pyroswift.tokens.json) holds the canonical DTCG 2025.10 source under `primitive.*` and `semantic.*`. [pyroswift.primitives.json](../tokens/pyroswift.primitives.json) exports the wrapped primitive tree, [pyroswift.resolver.json](../tokens/pyroswift.resolver.json) selects primitives plus one vertical mode, and [pyroswift-tokens.css](../tokens/pyroswift-tokens.css) mirrors every resolved sRGB value.
 
-The content-first artwork is original editable vector concept work. The token inspector displays a real resolved semantic value but is not a shipped SDK UI; the scene is not game footage; the material study is not a press sample. Use [logo-off plate](../assets/proofs/logo-off.svg) to compare whether the family is apparent without name and mark. Formative study pending: ask five unfamiliar viewers to group these and describe the content type without division labels; retain misses and notes. Do not claim user-study approval until completed.
+Running `npm run validate` verifies:
+- JSON schema structure, valid aliases, and rejection of missing aliases, cycles, and type mismatches.
+- Exact parity between resolved DTCG values and CSS custom properties across all 30 semantic roles (10 per mode).
+- 24 normal-text sRGB contrast pairs (`>= 4.5:1`) and 18 non-text control/signal pairs (`>= 3.0:1`).
+- Version parity across `package.json`, `assets/production-rules.json`, `assets/proofs/optical-metrics.json`, `README.md`, `docs/specification.md`, and `docs/index.html`.
+- Outlined vector paths (zero live `<text>` nodes) across all Ember and Cobalt lockups and social banners.
 
-## 06 / Resolver, provenance and release gates
+Rebuild the interactive HTML Brand Book and print PDF locally with `node scripts/build-brand-book.mjs` (Node.js + Google Chrome/Chromium). Physical print/etch/embroidery tests, live platform upload checks, Display-P3 hardware calibration, assistive-technology testing, and unfamiliar-viewer research (`experiments/blue-combustion/FORMATIVE-TEST-BLANK.csv`) remain open acceptance gates outside desktop validation.
 
-[Source tokens](../tokens/pyroswift.tokens.json) retain the `primitive.*` addresses. [Derived primitive source](../tokens/pyroswift.primitives.json) preserves that wrapper; [resolver](../tokens/pyroswift.resolver.json) selects its source followed by one semantic mode. [CSS](../tokens/pyroswift-tokens.css) preserves the same sRGB channel values. This follows [DTCG 2025.10 Resolver, ordering and aliases](https://www.designtokens.org/tr/2025.10/resolver/#aliases); DTCG is a published Community Group report, not a W3C Recommendation.
+## License
 
-`npm run validate` checks source/asset structure, resolves all three modes in resolver order, validates types/unresolved+cycle failures, compares all 21 resolved semantic values to CSS and verifies 18 text pairs (six per mode). `npm run resolve` emits the resolved role table. This is a tested kit resolver, not a certification of every external importer.
-
-`assets/production-rules.json` is the release record for measured optical thresholds, avatar geometry, safe zone, surface proportion and practice roles. The Markdown specification, portable PDF, HTML and captions are generated or synchronized from that record. The geometry source masters remain authoritative. `scripts/build-art.py` regenerates artwork and exact-size proofs; `scripts/build-docs.py` rebuilds this guide, the portal and PDF. Both require Inkscape, Python/Pillow, fontTools (art), ReportLab (manual) and locally available Space Grotesk regular/bold plus Inter regular. Set PYRO_FONT_DIR or individual PYRO_DISPLAY_REG, PYRO_DISPLAY_BOLD, PYRO_BODY_REG paths when fonts differ; match the input hashes to regenerate the same outlined art. No network at viewing time. The PDF is a visual review manual, not a tagged accessibility PDF; use the responsive HTML for a readable alternative.
-
-Release checklist: run validation; inspect 1× proof sheets, dark/light and social crops; verify release version and asset links; inspect PDF pages; review text copy/license scope. Separate pending acceptance: actual physical print/etch/stitch, platform upload crops, P3 hardware/APCA typography, device/keyboard/screen reader checks and the formative logo-off review. Do not silently promote speculative imagery or a profile color experiment to the official brand.
-
-**License**: [LICENSE](../LICENSE) remains unchanged. MIT applies to the specifically licensed tokens/tooling; marks, guidelines and artwork are separately reserved. No logo use implies endorsement. Blue combustion is a separate experimental direction, not part of this release.
+Tokens and scripts are MIT-licensed under [LICENSE](../LICENSE). Marks, editorial artwork, and brand book layouts remain separately reserved.

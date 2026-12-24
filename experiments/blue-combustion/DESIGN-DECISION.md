@@ -1,28 +1,36 @@
-# PyroSwift — Blue combustion
-**Exploration for issue #2 / v2.1 production baseline (7ca10e4f).** No approval, no production changes.
+# PyroSwift Blue Combustion Study and Convergence Decision
 
-## Director decision
-Choose **03 Dual-flame context** for an initially limited research/campaign treatment. A blue flame is clearly fire when the surrounding neutral material and concentrated hot-white core tell the story. Ember is still the stable signal for the owner, routes, actions and product focus. Blue should be reserved for a named research event or study; no unlabelled blue action, focus, link, information or success state. The blue thermal seam (02) is the strongest alternate mark if an explicitly separate identity variant is later commissioned; its precision is convincing but removing warm ignition trades away recognition and can look like commodity tech. Blue ignition (01) has a stronger physical temperature cue at exhibition size, but the hotspot can disappear on alabaster and blue reads as cold/electric in small marks. Micro ignition is intentionally flat, not a miniature gradient.
+Exploration for issue #2 (baseline `7ca10e4f`), converged into the v2.2.0 unified dual-temperature identity.
 
-## Invariants and evidence
-- All alternate master geometry and outlined paths are identical to the original v2.1 counterpart. Dual assets are byte-identical to warm files. The true mono solid uses the canonical compound perimeter; the original single-ink stencil is unchanged.
-- 16, 20, 24px use the native six-plane optical reduction; 32, 48, 64px use the master fitted into exact square target. The 120px nav is an explicit rejected case; 160px nav and 240px horizontal retain production minimums. Circle and square crop source geometry stays the same at 20/36/64px. See the three 1× PNGs (not scaled PDF thumbnails). Tiny colour detail is limited; no claim every viewer resolves the beak or individual tail facets at 16px.
-- The white-hot ignition hotspot is intentionally limited to the large beak/keel facets, not raw text or an outer glow. For thermal seam, one belly facet becomes a flat cobalt edge and the other ember planes turn neutral. For dual, all brand files remain ember; the contextual blue accent is outside the mark.
-- Contrast is computed by the standard WCAG 2.x relative luminance formula on opaque sRGB values; it covers the listed pairs only. The light/dark blue text suggestions are separate *hypothetical* conditional labels. Normal CTA, links/focus and semantic information/success retain production roles, reinforced by explicit labels and different UI shapes. Pale core on alabaster fails as a functional color. Raw info/success swatches are not automatically allowed as small text. APCA, P3 hardware, complete product accessibility, optical device rendering, press/etch/stitch, user research and actual platform chrome remain pending.
-- Three AI-generated original context scenes are art direction only, not manufacturing photographs, thermal physics tests or running game footage. The surrounding editorial, UI, and game annotation specimens are authored layouts. No third-party brand assets.
+## Final Decision
 
-## Comparative judgment (director, not a viewer score)
-| Direction | Warmth / fire cue | Velocity / craft | Logo-off ownership | Role clarity and risk |
-| --- | --- | --- | --- | --- |
-| Warm baseline | Immediate ember/fire association | Stressed trailing bevel emphasizes flight | Established studio grammar and material | Existing action/brand role; low change risk |
-| Blue ignition | White-hot core gives the most recognizable blue combustion cue at editorial scale | Strong energetic edge, gradient becomes solid in micro | Neutral material supports family; blue can read as electric or ice away from context | Reserve large display; light core contrast fails as any functional mark/text |
-| Thermal seam | Cobalt rather than obvious fire | Highest restraint, fine manufactured seam; on dark 32px the hue is subtle | Form still recognizable; low chroma may become generic precision tech | One decorative role; no new system color, no global hue substitution |
-| Dual context | Orange retains heat/identity; contained blue flame communicates different heat | Distinct sequential reveal, strongest in a visible real scene | Highest continuity because logo is literally unchanged | Best when research is named and time-bounded; never confuse it with info/focus/success |
+Adopt **both Ember and Cobalt Flame** within a single brand system rather than running two competing identities or leaving blue trapped in an experiment folder:
 
-Actual mask result: all 48 vector comparisons retained geometry, all 12 dual counterparts were byte-identical to warm, and all 36 native 16/20/24/32/48/64px comparisons (ignition, seam, dual × light/dark) matched the original alpha mask, 128-threshold contour and visible bounds exactly. This establishes raster silhouette invariance, not human recognition. At 16px the forked tail and beak simplify to a few pixels; at 32px the dark seam can be nearly monochrome. The three source scenes are 1376×768 px original AI-generated concept images.
+1. **Master mark stays Ember (00 / 03 Dual Context):** The canonical Ember swift remains the primary studio mark, owning brand attribution, primary calls to action, keyboard focus rings, and navigation routes.
+2. **Promote Cobalt Thermal Seam (02) as the approved secondary mark:** Its single flat ventral cobalt facet preserves silhouette clarity and restraint without collapsing into a gradient blur at small sizes. Promoted into `assets/logos/` for R&D editions, precision tooling specimens, and special studies.
+3. **Retire Blue Ignition (01) from production marks:** Its white-hot core (`#F5F3E9`) measures 1.03:1 on Alabaster (`#F7F6F4`) and loses its temperature cue at 16 to 32px, where it simplifies to flat blue.
+4. **Promote Cobalt Flame tokens into production (`tokens/`):** Added `primitive.color.cobalt.300` through `700` plus semantic `text.cobalt` and `signal.cobalt` roles across all three modes, verified by `npm run validate`.
 
-## Formative test — not performed
-Recruit five unfamiliar participants only after permission. Use an unbranded order and neutral prompt: present same-size warm/ignition/seam/dual in counterbalanced order, then logo-off scenes. Ask (1) What is the shape/temperature? (2) Which feel related? (3) Which suggests design, precision tooling or a game? (4) In the UI which is action, info, success and research? (5) Compare 16/24/64px; describe any tail/beak loss. Do not mention blue fire before responses. Record unprompted associations, legibility errors, brand misattribution and reason for preference. Aim for at least 4/5 participants correctly distinguishing research vs operational controls and matching the underlying identity; this is a proposed formative threshold, not a statistical certification. If blue reads icy/neon or the brand is misattributed, revise or reject. Digital print check is not a press proof: request spot/CMYK drawdown and single-ink/etch sample after design direction selection.
+## Verification Record
 
-## Handoff
-This portfolio is standalone; choose either limited-use context, separate reviewed alternate, or reject. Keep issue #2 open until review and actual approvals. No experimental PR or change to production tokens, assets, avatars or social banners without owner direction. Source SVGs and prompts are in the archive; review plates embed original generated images. Build with Python 3, Pillow, ReportLab and Inkscape from this directory inside the baseline repository. See proofs/technical-proof.json and contrast-srgb.csv.
+- **Geometry invariance:** All 48 vector comparisons retain identical polygon coordinates and outlined wordmark paths from the v2.1 baseline. All 12 dual counterparts match warm sources byte for byte.
+- **Raster silhouette invariance:** All 36 native 16, 20, 24, 32, 48, and 64px comparisons matched the baseline alpha mask, 128-threshold contour, and visible bounds. At 16px, fine tail and beak facets simplify to a few pixels, so 16 to 31px uses the 6-plane micro cut. The 120px horizontal nav remains rejected; 160px nav and 240px full horizontal floors hold.
+- **Measured sRGB contrast:** On Alabaster (`#F7F6F4`), Cobalt text `#163EAA` measures 8.44:1 and Cobalt edge `#214FDF` measures 5.99:1. On Obsidian (`#111317`), Cobalt text `#9BC5FF` measures 10.47:1 and Cobalt edge `#75A7FF` measures 7.73:1. White-hot core `#F5F3E9` on Alabaster measures 1.03:1 and is restricted to photographic artwork.
+- **Concept imagery:** `sources/precision-seam.jpg` and `sources/world-dual.jpg` are retained from the initial study; `sources/editorial-ignition.jpg` was regenerated in v2.2.0 to replace the awkward candle-like flame with a clean architectural fold seam. All three scenes are art-direction concept images, not physical fabrication photos or live gameplay captures.
+
+## Hypothesis Comparison
+
+| Direction | Temperature cue | Craft at small sizes | Role in v2.2.0 |
+| --- | --- | --- | --- |
+| 00 Ember baseline | Immediate fire association | Strong trailing bevels across all sizes | Retained as master mark and primary action signal |
+| 01 Blue ignition | Strong heat cue at large editorial scale | Pale core disappears on light ground; reads flat at 16 to 32px | Archived in study; not promoted to production |
+| 02 Thermal seam | Restrained cobalt edge on neutral graphite | Crisp single facet; high legibility in light and dark | Promoted as approved secondary mark for R&D and precision editions |
+| 03 Dual-flame context | Ember route paired with bounded Cobalt event | Zero logo dilution; clear functional separation | Adopted as the governing dual-temperature system rule |
+
+## Pending Physical and Viewer Checks
+
+Desktop proofs and sRGB contrast checks do not replace physical press, etch, or embroidery samples, live social platform upload tests, Display-P3 hardware checks, or unfamiliar-viewer testing. The blank five-participant formative test sheet remains in [FORMATIVE-TEST-BLANK.csv](FORMATIVE-TEST-BLANK.csv) for when viewer sessions are scheduled.
+
+## Archive Notes
+
+The standalone 10.1 MB `PyroSwift-Blue-Combustion.html` bundle from the initial draft was removed during the v2.2.0 convergence because the interactive Brand Book in `docs/index.html` and the PDF Brand Book in `docs/PyroSwift_Brand_Identity_Manual.pdf` now document the unified Ember + Cobalt system directly. Technical proof receipts remain in [proofs/technical-proof.json](proofs/technical-proof.json), [proofs/contrast-srgb.csv](proofs/contrast-srgb.csv), and the 1× PNG sheets in [proofs/](proofs/).

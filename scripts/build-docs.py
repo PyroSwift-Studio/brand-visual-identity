@@ -40,7 +40,7 @@ def getrow(name,kind):
 opt_rows='\n'.join([getrow('Navigation','horizontal-nav'),getrow('Full horizontal','horizontal'),getrow('Compact vertical','vertical-compact'),getrow('Gallery vertical','vertical-gallery')])
 avrows='\n'.join(f"| {label} | {pct(q['visibleHeight'])} | {signed(q['offsetX'])}, {signed(q['offsetY'])} | {safe} |" for label,q,safe in [('Circular',av['circle'],'r = 38% of canvas; 2% ring'),('GitHub',av['github'],'72% square; dark micro optical'),('App / Steam',av['app'],'75% square; no baked border')])
 colorrows='\n'.join(f"| {name} | {q['surface.canvas']} / {q['surface.elevated']} | {q['text.primary']} / {q['text.secondary']} | {q['text.accent']} | {min(ratio(q[f],q[b]) for f in ['text.primary','text.secondary','text.accent'] for b in ['surface.canvas','surface.elevated']):.2f}:1 |" for name,q in colors.items())
-s='''# PyroSwift Studio — Brand Visual Identity System
+s='''# PyroSwift Studio: Brand Visual Identity System
 **Release __V__ · Thermal Precision**
 
 [Portable manual](PyroSwift_Brand_Identity_Manual.pdf) · [Interactive gallery and downloads](index.html) · [Machine-readable production rules](../assets/production-rules.json)
@@ -168,7 +168,7 @@ for n,env,default in [('Display','PYRO_DISPLAY_REG','space-grotesk/SpaceGrotesk_
     pdfmetrics.registerFont(TTFont(n,os.environ.get(env,str(FONTDIR/default))))
 W,H=landscape(A4); LIGHT='#F7F6F4'; INK='#0F0F13'; MUTED='#4A4E57'; TECH='#111317'; SILVER='#BAC2D0'; EMBER='#B8320E'; HOT='#FF5E2B'
 c=canvas.Canvas(str(D/'PyroSwift_Brand_Identity_Manual.pdf'),pagesize=(W,H),invariant=1)
-c.setTitle('PyroSwift Studio — Brand Visual Identity Standards Manual v'+v);c.setAuthor('PyroSwift Studio')
+c.setTitle('PyroSwift Studio: Brand Visual Identity Standards Manual v'+v);c.setAuthor('PyroSwift Studio')
 def fill(v):c.setFillColor(HexColor(v))
 def box(x,y,w,h,col):fill(col);c.rect(x,H-y-h,w,h,stroke=0,fill=1)
 def ln(x1,y1,x2,y2,col='#DDD9D0',width=1):c.setStrokeColor(HexColor(col));c.setLineWidth(width);c.line(x1,H-y1,x2,H-y2)

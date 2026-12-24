@@ -1,6 +1,6 @@
 /* ==========================================================================
-   PyroSwift Studio — Multi-Vertical Design System CSS Tokens (v2.1 Production)
-   W3C DTCG 2025.10 · sRGB role checks · optional Display-P3 (separate measurement required)
+   PyroSwift Studio: Multi-Vertical Dual-Temperature CSS Tokens (v2.2.0)
+   W3C DTCG 2025.10 · sRGB role checks · optional Display-P3 art accents
    ========================================================================== */
 
 :root,
@@ -9,6 +9,7 @@
   --ps-alabaster-100: #F7F6F4;
   --ps-alabaster-200: #ECEAE4;
   --ps-alabaster-300: #DDD9D0;
+  --ps-alabaster-400: #8A8479;
 
   --ps-obsidian-950: #08090C;
   --ps-obsidian-900: #0F0F13;
@@ -18,14 +19,22 @@
   --ps-obsidian-650: #2E3442;
   --ps-obsidian-600: #33373E;
   --ps-obsidian-500: #4A4E57;
-  --ps-obsidian-250: #BAC2D0; /* Dark secondary; use tested type sizes and states */
+  --ps-obsidian-400: #6D7688;
+  --ps-obsidian-250: #BAC2D0;
 
-  --ps-ember-300: #FF8D61; /* CTA hover */
+  /* Primary Thermal Register: Ember */
+  --ps-ember-300: #FF8D61;
   --ps-ember-400: #FF5E2B;
   --ps-ember-500: #EF4F24;
   --ps-ember-700: #B8320E;
 
-  /* Orthogonal UI Semantic States (Hue-Separated from Pyro Ember CTA) */
+  /* Secondary Thermal Register: Cobalt Flame */
+  --ps-cobalt-300: #9BC5FF;
+  --ps-cobalt-400: #75A7FF;
+  --ps-cobalt-500: #214FDF;
+  --ps-cobalt-700: #163EAA;
+
+  /* Orthogonal UI Semantic States (always paired with icon and text label) */
   --ps-status-success: #1F9D6B;
   --ps-status-info: #28B5E1;
   --ps-status-warning: #E5A91A;
@@ -49,11 +58,14 @@
   --ps-text-primary: var(--ps-obsidian-900);
   --ps-text-secondary: var(--ps-obsidian-500);
   --ps-text-accent: var(--ps-ember-700);
+  --ps-text-cobalt: var(--ps-cobalt-700);
   --ps-border-hairline: var(--ps-alabaster-300);
+  --ps-border-control: var(--ps-alabaster-400);
   --ps-signal-ember: var(--ps-ember-500);
+  --ps-signal-cobalt: var(--ps-cobalt-500);
 }
 
-/* Optional wide-gamut art accents: never override measured semantic text/signal roles. */
+/* Optional wide-gamut art accents; never override measured semantic text/signal roles. */
 @media (color-gamut: p3) {
   @supports (color: color(display-p3 1 1 1)) {
     :root {
@@ -68,8 +80,11 @@
   --ps-text-primary: var(--ps-alabaster-100);
   --ps-text-secondary: var(--ps-obsidian-250);
   --ps-text-accent: var(--ps-ember-400);
+  --ps-text-cobalt: var(--ps-cobalt-300);
   --ps-border-hairline: rgba(255, 255, 255, 0.10);
+  --ps-border-control: var(--ps-obsidian-400);
   --ps-signal-ember: var(--ps-ember-400);
+  --ps-signal-cobalt: var(--ps-cobalt-400);
 }
 
 [data-vertical="gaming"] {
@@ -78,8 +93,11 @@
   --ps-text-primary: var(--ps-alabaster-100);
   --ps-text-secondary: var(--ps-obsidian-250);
   --ps-text-accent: var(--ps-ember-400);
+  --ps-text-cobalt: var(--ps-cobalt-300);
   --ps-border-hairline: rgba(255, 94, 43, 0.24);
+  --ps-border-control: var(--ps-obsidian-400);
   --ps-signal-ember: var(--ps-ember-400);
+  --ps-signal-cobalt: var(--ps-cobalt-400);
 }
 
 @media (prefers-reduced-motion: reduce) {

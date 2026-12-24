@@ -1,19 +1,35 @@
 {
-  "version": "2.1.0",
-  "identity": "Thermal Precision \u2014 fold, edge, reveal",
+  "version": "2.2.0",
+  "identity": "Dual-Temperature Precision: Ember and Cobalt Flame",
   "symbolVisibleBounds": [
     21,
     21,
     740,
     804
   ],
+  "dualTemperature": {
+    "primary": {
+      "name": "Ember",
+      "role": "Master brand mark, primary actions, focus rings, navigation routes, everyday studio touchpoints",
+      "tokens": ["ember.300", "ember.400", "ember.500", "ember.700"]
+    },
+    "secondary": {
+      "name": "Cobalt Flame",
+      "role": "Research editions, precision engineering highlights, telemetry calibration, bounded world anomalies",
+      "tokens": ["cobalt.300", "cobalt.400", "cobalt.500", "cobalt.700"],
+      "secondaryMark": "Cobalt Thermal Seam (single flat ventral facet)"
+    },
+    "proportion": "At least 80% neutral canvas, 15% structural graphite or slate, at most 5% combined thermal signal; one temperature leads per surface unless intentionally contrasting route (Ember) with anomaly or peak-heat core (Cobalt)."
+  },
   "optical": {
     "micro": {
       "minPx": 16,
       "maxPx": 31,
       "planes": 6,
       "light": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
-      "dark": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg"
+      "dark": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg",
+      "cobaltLight": "assets/logos/symbols/pyroswift_symbol_cobalt-seam_micro_16px-32px_RGB.svg",
+      "cobaltDark": "assets/logos/symbols/pyroswift_symbol_cobalt-seam_micro_16px-32px_darkvoid_RGB.svg"
     },
     "standalone": {
       "minPx": 32,
@@ -50,7 +66,7 @@
       "offsetX": -0.01,
       "offsetY": -0.01,
       "safeBox": 0.72,
-      "optical": "six-plane micro / 59\u00d759 visible grid"
+      "optical": "six-plane micro / 59x59 visible grid"
     },
     "app": {
       "visibleHeight": 0.68,
@@ -78,17 +94,17 @@
     "design": {
       "audience": "Readers and makers",
       "promise": "Complex form, made intelligible.",
-      "proof": "An editorial study of a single fold."
+      "proof": "A folded graphite sculpture on warm alabaster with a single recessed thermal edge."
     },
     "tech": {
       "audience": "Builders and operators",
       "promise": "Complex systems, made inspectable.",
-      "proof": "A semantic token resolved to its visible surface."
+      "proof": "Machined obsidian planes meeting along a calibrated cobalt thermal seam."
     },
     "gaming": {
       "audience": "Players and worldbuilders",
       "promise": "Complex worlds, made discoverable.",
-      "proof": "A navigable threshold shown as an original scene concept."
+      "proof": "An ember walkway guiding the traveler toward a contained cobalt flame chamber."
     }
   }
 }

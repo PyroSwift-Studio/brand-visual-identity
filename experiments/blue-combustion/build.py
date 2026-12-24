@@ -65,7 +65,7 @@ for tone in tones:
      if 'stroke' in p.attrib:p.set('stroke',value)
      changed+=1
     title=root.find(tag('title'))
-    if title is not None:title.text=f'PyroSwift EXPERIMENT — {v} {tone} {kind}; not approved'
+    if title is not None:title.text=f'PyroSwift EXPERIMENT: {v} {tone} {kind}; not approved'
     # Original circle ember launch is not used; only original folder variants.
     assert geo(base)==geo(root),(v,tone,kind)
     dest.write_bytes(ET.tostring(root,encoding='utf-8',xml_declaration=True))
@@ -206,7 +206,7 @@ plates=[]
 def save(n,title,b,dark=False):
  name=f'{n:02d}-{re.sub("[^a-z0-9]+","-",title.lower()).strip("-")}.svg'
  p=P/name;p.write_text(f'<svg xmlns="{NS}" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>{esc(title)}</title>{b}</svg>\n');plates.append((p,title))
-# 01 — cover. Original image is used as a concept photograph, never as logo geometry.
+# 01: cover. Original image is used as a concept photograph, never as logo geometry.
 b=start(1,'THE TEMPERATURE OF PRECISION',True)+IMG(S/'world-dual.jpg',741,112,795,600,True)+R(64,112,644,600,VOID)
 b+=T(64,178,'ART DIRECTION / 03 HYPOTHESES',18,SILVER,'mono',500,2)+lines(64,308,['Blue','is fire.'],105,116,PAPER,'display',700)
 b+=lines(68,557,['Heat without the spectacle.','Form without a second master brand.'],28,39,SILVER)
@@ -311,7 +311,7 @@ with ThreadPoolExecutor(max_workers=4) as pool:images=list(pool.map(render_plate
 # Landscape PDF art portfolio, not a manufacturing press file.
 pdf=HERE/'PyroSwift-Blue-Combustion-Art-Direction.pdf'
 c=canvas.Canvas(str(pdf),pagesize=(960,540),invariant=1)
-c.setTitle('PyroSwift Studio — Blue Combustion / Art-direction study'); c.setAuthor('PyroSwift Studio')
+c.setTitle('PyroSwift Studio: Blue Combustion / Art-direction study'); c.setAuthor('PyroSwift Studio')
 for p in images:c.drawImage(str(p),0,0,960,540);c.showPage()
 c.save()
 # Contact sheet for fast review, visually independent from the 1x proof sheets.
@@ -322,7 +322,7 @@ for i,p in enumerate(images):
  sheet.paste(im,(x,y));d.text((x,y+220),f'{i+1:02d}  {plates[i][1]}',font=ImageFont.truetype(str(FONT),15),fill=SILVER)
 sheet.save(HERE/'PyroSwift-Blue-Contact-Sheet.png',optimize=True)
 # Decision and study plan. Estimates are not participant outcomes.
-notes='''# PyroSwift — Blue combustion
+notes='''# PyroSwift: Blue combustion
 **Exploration for issue #2 / v2.1 production baseline (7ca10e4f).** No approval, no production changes.
 
 ## Director decision
@@ -345,7 +345,7 @@ Choose **03 Dual-flame context** for an initially limited research/campaign trea
 
 Actual mask result: all 48 vector comparisons retained geometry, all 12 dual counterparts were byte-identical to warm, and all 36 native 16/20/24/32/48/64px comparisons (ignition, seam, dual × light/dark) matched the original alpha mask, 128-threshold contour and visible bounds exactly. This establishes raster silhouette invariance, not human recognition. At 16px the forked tail and beak simplify to a few pixels; at 32px the dark seam can be nearly monochrome. The three source scenes are 1376×768 px original AI-generated concept images.
 
-## Formative test — not performed
+## Formative test: not performed
 Recruit five unfamiliar participants only after permission. Use an unbranded order and neutral prompt: present same-size warm/ignition/seam/dual in counterbalanced order, then logo-off scenes. Ask (1) What is the shape/temperature? (2) Which feel related? (3) Which suggests design, precision tooling or a game? (4) In the UI which is action, info, success and research? (5) Compare 16/24/64px; describe any tail/beak loss. Do not mention blue fire before responses. Record unprompted associations, legibility errors, brand misattribution and reason for preference. Aim for at least 4/5 participants correctly distinguishing research vs operational controls and matching the underlying identity; this is a proposed formative threshold, not a statistical certification. If blue reads icy/neon or the brand is misattributed, revise or reject. Digital print check is not a press proof: request spot/CMYK drawdown and single-ink/etch sample after design direction selection.
 
 ## Handoff
@@ -361,7 +361,7 @@ cards=[]
 for i,(p,title) in enumerate(zip(images,[x[1] for x in plates]),1):
  cards.append(f'<figure id="plate-{i:02d}"><img width="1800" height="1013" loading="lazy" src="{data(p,"image/jpeg")}" alt="{esc(title)}"><figcaption><span>{i:02d} / {esc(title)}</span><a href="{data(p,"image/jpeg")}" download="{esc(p.name)}">View full image ↘</a></figcaption></figure>')
 proofs=[]
-for p,label in [(Q/'01-icons-1x.png','Icons — true 1×'),(Q/'02-lockups-1x.png','Lockups — true 1×'),(Q/'03-social-1x.png','Social masks — true 1×')]:
+for p,label in [(Q/'01-icons-1x.png','Icons: true 1×'),(Q/'02-lockups-1x.png','Lockups: true 1×'),(Q/'03-social-1x.png','Social masks: true 1×')]:
  proofs.append(f'<a class="pill" href="{data(p,"image/png")}" download="{p.name}">{esc(label)} ↓</a>')
 rows=''.join(f'<tr><td>{esc(c["pair"])}</td><td><span class="sw" style="background:{c["foreground"]}"></span>{c["foreground"]}</td><td>{c["background"]}</td><td>{c["ratio"]:.2f}:1</td><td>{"Pass" if c["pass"] else "Art/raw only"}</td><td>{esc(c["note"])}</td></tr>' for c in contrasts)
 page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PyroSwift / Blue Combustion</title><style>

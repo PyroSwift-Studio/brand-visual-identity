@@ -1,11 +1,21 @@
-# Experimental direction review — 03 Dual Flame Context
+# Direction Review: Convergence to Dual-Temperature Identity (v2.2.0)
 
-**GO for a separate experimental review PR. NO-GO for replacing the official Ember identity.**
+**Outcome: Approved for convergence into the unified v2.2.0 brand system.**
 
-The studio owner authorized submission of this independent blue-and-orange exploration. The art-direction recommendation is 03 Dual Flame Context: retain the Ember master, with blue restricted to a clearly named, bounded research/campaign/world context. The blue study does not become a new action, link, focus, info or success token. 02 Thermal Seam remains a secondary candidate for a distinct future review, not a second production mark. This is a design judgment, not human-user study results.
+Following review of issue #2 and PR #4, PyroSwift Studio adopts both Ember and Cobalt Flame inside one visual system rather than keeping blue isolated as a separate experiment.
 
-The portfolio retains all three hypotheses and the warm control. The twelve Dual master files are byte-identical to their original warm sources; all 48 geometry comparisons and the 36 recorded actual-size alpha/contour comparisons passed. Baseline main: `7ca10e4f72a7010f1fce5782067fd8bbdaa8878e`. The source hashes were rechecked against this exact baseline. The current PR adds only `experiments/blue-combustion/` (the previously reviewed 93-file portfolio plus this direction record). No production tokens, logos, social/avatars, package, documents, website or CI configuration changes.
+## What Converged into Production
 
-Still pending: unfamiliar-viewer formative testing (blank five-person sheet included), actual platform crop and devices/assistive technology, physical print/etch/stitch sample and P3/APCA/device-specific evidence. The original concept images are synthetic studies, not thermal measurement, photographs of physical products, or gameplay.
+- **Ember remains primary:** Canonical master swift, primary CTAs, focus indicators, and routine brand touchpoints stay unchanged.
+- **Cobalt Flame becomes the governed secondary register:** Added `cobalt.300/400/500/700` primitives and semantic `text.cobalt` and `signal.cobalt` roles to `tokens/pyroswift.tokens.json`, `tokens/pyroswift.primitives.json`, and `tokens/pyroswift-tokens.css`.
+- **Cobalt Thermal Seam (Hypothesis 02) promoted as secondary mark:** Eight exact-geometry SVGs (light/dark standalone, micro, horizontal, and nav lockups) now live in `assets/logos/` for R&D publications and precision editions.
+- **Blue Ignition (Hypothesis 01) retired from production:** Retained here as historical exploration only; its pale core fails contrast on light surfaces.
+- **Unified Brand Book and README:** `DESIGN.md`, `README.md`, `docs/specification.md`, `docs/index.html`, and `docs/PyroSwift_Brand_Identity_Manual.pdf` now reflect v2.2.0.
 
-Refs #2. Keep #2 open. This record authorizes review of the experiment, not production rollout or merge.
+## Evidence and Remaining Gates
+
+- `npm run validate` verifies all 3 modes, 30 CSS role comparisons, 24 normal-text AA pairs (>=4.5:1), 18 non-text pairs (>=3.0:1), and outlined SVG lockups for both Ember and Cobalt Thermal Seam.
+- The 48 vector geometry checks and 36 native pixel mask proofs from baseline `7ca10e4f` remain preserved in `proofs/technical-proof.json`.
+- Physical print/etch/embroidery samples, live platform avatar uploads, P3 hardware verification, and unfamiliar-viewer testing (`FORMATIVE-TEST-BLANK.csv`) remain separate post-merge acceptance checks.
+
+Refs #2.

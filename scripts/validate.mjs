@@ -194,7 +194,7 @@ for (const file of allFiles) {
   }
 }
 
-for (const required of ["README.md", "CHANGELOG.md", "LICENSE", "docs/specification.md", "docs/index.html", "docs/PyroSwift_Brand_Identity_Manual.pdf"]) {
+for (const required of ["README.md", "CHANGELOG.md", "DESIGN.md", "LICENSE", "docs/specification.md", "docs/index.html", "docs/PyroSwift_Brand_Identity_Manual.pdf"]) {
   if (!existsSync(join(ROOT, required))) {
     fail(`Missing required repository file: ${required}`);
   }
@@ -217,6 +217,15 @@ for (const [layout,min] of Object.entries(minima)) {
     const metric = optical.wordmark[filename];
     if (/<text[\s>]/.test(art)) fail(`Unoutlined wordmark: ${filename}`);
     if (!metric || metric.minWidthPx !== min || metric.inkAtMinimumPx < 8) fail(`Invalid optical floor: ${filename}`);
+  }
+}
+for (const [layout, min] of [["horizontal", rules.optical.horizontal.minWidthPx], ["horizontal-nav", rules.optical.nav.minWidthPx]]) {
+  for (const tone of ["positive", "darkvoid"]) {
+    const filename = `pyroswift_lockup_cobalt-seam_${layout}_${tone}_RGB.svg`;
+    const art = readFileSync(join(ROOT, "assets/logos/lockups", filename), "utf8");
+    const metric = optical.wordmark[filename];
+    if (/<text[\s>]/.test(art)) fail(`Unoutlined Cobalt wordmark: ${filename}`);
+    if (!metric || metric.minWidthPx !== min || metric.inkAtMinimumPx < 8) fail(`Invalid Cobalt optical floor: ${filename}`);
   }
 }
 for (const name of ["pyroswift_banner_github_opengraph_1280x640","pyroswift_banner_xcom_header_1500x500"]) {

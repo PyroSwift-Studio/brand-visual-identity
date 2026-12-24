@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "wordmark": {
     "pyroswift_lockup_horizontal_positive_RGB.svg": {
       "width": 1460,
@@ -56,6 +56,34 @@
       "wordInkHeight": 54.722,
       "minWidthPx": 240,
       "inkAtMinimumPx": 11.939
+    },
+    "pyroswift_lockup_cobalt-seam_horizontal_positive_RGB.svg": {
+      "width": 1460,
+      "height": 470,
+      "wordInkHeight": 107.609,
+      "minWidthPx": 240,
+      "inkAtMinimumPx": 17.689
+    },
+    "pyroswift_lockup_cobalt-seam_horizontal_darkvoid_RGB.svg": {
+      "width": 1460,
+      "height": 470,
+      "wordInkHeight": 107.609,
+      "minWidthPx": 240,
+      "inkAtMinimumPx": 17.689
+    },
+    "pyroswift_lockup_cobalt-seam_horizontal-nav_positive_RGB.svg": {
+      "width": 900,
+      "height": 224,
+      "wordInkHeight": 80.665,
+      "minWidthPx": 160,
+      "inkAtMinimumPx": 14.34
+    },
+    "pyroswift_lockup_cobalt-seam_horizontal-nav_darkvoid_RGB.svg": {
+      "width": 900,
+      "height": 224,
+      "wordInkHeight": 80.665,
+      "minWidthPx": 160,
+      "inkAtMinimumPx": 14.34
     }
   },
   "fontInputs": {
