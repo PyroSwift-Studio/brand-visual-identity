@@ -1,0 +1,110 @@
+{
+  "version": "2.2.0",
+  "identity": "Dual-Temperature Precision: Ember and Cobalt Flame",
+  "symbolVisibleBounds": [
+    21,
+    21,
+    740,
+    804
+  ],
+  "dualTemperature": {
+    "primary": {
+      "name": "Ember",
+      "role": "Master brand mark, primary actions, focus rings, navigation routes, everyday studio touchpoints",
+      "tokens": ["ember.300", "ember.400", "ember.500", "ember.700"]
+    },
+    "secondary": {
+      "name": "Cobalt Flame",
+      "role": "Research editions, precision engineering highlights, telemetry calibration, bounded world anomalies",
+      "tokens": ["cobalt.300", "cobalt.400", "cobalt.500", "cobalt.700"],
+      "secondaryMark": "Cobalt Thermal Seam (single flat ventral facet)"
+    },
+    "proportion": "At least 80% neutral canvas, 15% structural graphite or slate, at most 5% combined thermal signal; one temperature leads per surface unless intentionally contrasting route (Ember) with anomaly or peak-heat core (Cobalt)."
+  },
+  "optical": {
+    "micro": {
+      "minPx": 16,
+      "maxPx": 31,
+      "planes": 6,
+      "light": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_RGB.svg",
+      "dark": "assets/logos/symbols/pyroswift_symbol_micro_16px-32px_darkvoid_RGB.svg",
+      "cobaltLight": "assets/logos/symbols/pyroswift_symbol_cobalt-seam_micro_16px-32px_RGB.svg",
+      "cobaltDark": "assets/logos/symbols/pyroswift_symbol_cobalt-seam_micro_16px-32px_darkvoid_RGB.svg"
+    },
+    "standalone": {
+      "minPx": 32,
+      "minPrintMm": 8
+    },
+    "nav": {
+      "minWidthPx": 160,
+      "minPrintMm": 38
+    },
+    "horizontal": {
+      "minWidthPx": 240,
+      "minPrintMm": 55
+    },
+    "verticalCompact": {
+      "minWidthPx": 160,
+      "minPrintMm": 38
+    },
+    "verticalGallery": {
+      "minWidthPx": 240,
+      "minPrintMm": 55
+    }
+  },
+  "avatar": {
+    "basis": "visible polygon bounds, exclusive of seam stroke; canvas fractions",
+    "circle": {
+      "visibleHeight": 0.58,
+      "offsetX": -0.012,
+      "offsetY": -0.01,
+      "safeRadius": 0.38,
+      "ringWidth": 0.02
+    },
+    "github": {
+      "visibleHeight": 0.66,
+      "offsetX": -0.01,
+      "offsetY": -0.01,
+      "safeBox": 0.72,
+      "optical": "six-plane micro / 59x59 visible grid"
+    },
+    "app": {
+      "visibleHeight": 0.68,
+      "offsetX": -0.01,
+      "offsetY": -0.01,
+      "safeBox": 0.75
+    }
+  },
+  "surface": {
+    "canvas": 0.8,
+    "structure": 0.15,
+    "accentMax": 0.05
+  },
+  "xHeader": {
+    "width": 1500,
+    "height": 500,
+    "titleSafeRect": [
+      440,
+      70,
+      1020,
+      430
+    ]
+  },
+  "practice": {
+    "design": {
+      "audience": "Readers and makers",
+      "promise": "Complex form, made intelligible.",
+      "proof": "A folded graphite sculpture on warm alabaster with a single recessed thermal edge."
+    },
+    "tech": {
+      "audience": "Builders and operators",
+      "promise": "Complex systems, made inspectable.",
+      "proof": "Machined obsidian planes meeting along a calibrated cobalt thermal seam."
+    },
+    "gaming": {
+      "audience": "Players and worldbuilders",
+      "promise": "Complex worlds, made discoverable.",
+      "proof": "An ember walkway guiding the traveler toward a contained cobalt flame chamber."
+    }
+  }
+}

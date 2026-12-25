@@ -1,0 +1,82 @@
+{
+  "status": "Unapproved design art reference",
+  "brand_revision": "7714ddb4ba3a5d9dd58caf752ebb0f7a75c92c41",
+  "selected_visual_references": [
+    {
+      "asset": "plates/01-files.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "66ab86962615d310a642d088ad42a455c73bfd0005747f949e90235de023b749"
+    },
+    {
+      "asset": "plates/02-processes.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "c19bd32fef9d0f3daefff4c760e3ceeb62c6308d6813fa345302549047136280"
+    },
+    {
+      "asset": "plates/03-performance.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "9427cb0a910d75561e065fc8ea6da9acee08359b57ffdc16e4986a09812c2c3d"
+    },
+    {
+      "asset": "plates/04-calculator.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "70d2806cf5c09bf96f74c9118b809c94633cde0c4aa87918bea87a73bf37779b"
+    },
+    {
+      "asset": "plates/05-agent-gui.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "a8d93384a3b553487f6a03263109f0b1be05c3d5e5f2136fec74e25c3fe7926b"
+    },
+    {
+      "asset": "plates/06-agent-tui.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "aa2fd0067943aaa7827c638f76a4c4add8f6cf32e9c62f33588e6f8785747499"
+    },
+    {
+      "asset": "plates/07-game-library.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "f7c6abe7324831d8cbcb2ac0920cf64eeb43c15f460fd60bcdec937cb473e5f0"
+    },
+    {
+      "asset": "plates/09-spreadsheet.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "5ec956515faf47932ec4b94d7002deffb5e58cd855e761563e6f0d51073beaeb"
+    },
+    {
+      "asset": "plates/10-disk.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "1798c6b4a35351115fea6e9109e3560755f4a6346ddd1dc51e7a293d5d444d15"
+    },
+    {
+      "asset": "plates/11-ide.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "4d241546e05dc0ac633451f2610930ec96b0cbc1a494cc6f39671a2fd571d02f"
+    },
+    {
+      "asset": "plates/13-personal-agent.jpg",
+      "width": 1376,
+      "height": 768,
+      "sha256": "282401347e1d2e1158b251886c0bfd38d41789e1147875017cdbed86a21d44dc"
+    },
+    {
+      "asset": "plates/14-wick.jpg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "02c92ed47d536d7f14126d8148e9f753a8aa761c9a5d3136aaecf511bb137774"
+    }
+  ],
+  "not_selected": [
+    "08-mail",
+    "12-calendar"
+  ]
+}

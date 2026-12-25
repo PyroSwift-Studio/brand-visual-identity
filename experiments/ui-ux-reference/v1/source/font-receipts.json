@@ -1,0 +1,42 @@
+[
+  {
+    "asset": "Inter-Regular.woff2",
+    "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+    "bytes": 111268,
+    "family": "Inter",
+    "style": "Regular",
+    "version": "Version 4.001;git-9221beed3"
+  },
+  {
+    "asset": "Inter-SemiBold.woff2",
+    "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301",
+    "bytes": 114812,
+    "family": "Inter SemiBold",
+    "style": "Regular",
+    "version": "Version 4.001;git-9221beed3"
+  },
+  {
+    "asset": "JetBrainsMono-Regular.woff2",
+    "sha256": "a9cb1cd82332b23a47e3a1239d25d13c86d16c4220695e34b243effa999f45f2",
+    "bytes": 92164,
+    "family": "JetBrains Mono",
+    "style": "Regular",
+    "version": "Version 2.304; ttfautohint (v1.8.4.7-5d5b)"
+  },
+  {
+    "asset": "SpaceGrotesk-Bold.woff2",
+    "sha256": "06d705cebbab916f0c0fe82b6c6f4cae06aa07fd6f5ee078421206040326ef63",
+    "bytes": 41780,
+    "family": "Space Grotesk",
+    "style": "Bold",
+    "version": "Version 2.000; ttfautohint (v1.8.3)"
+  },
+  {
+    "asset": "SpaceGrotesk-Regular.woff2",
+    "sha256": "c6620e3d49a9f9dba3be3aa93c89d6d5a51096cb1c616d2691edb630551d5da5",
+    "bytes": 42708,
+    "family": "Space Grotesk",
+    "style": "Regular",
+    "version": "Version 2.000; ttfautohint (v1.8.3)"
+  }
+]
