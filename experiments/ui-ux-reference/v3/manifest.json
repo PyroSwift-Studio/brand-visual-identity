@@ -1,0 +1,23 @@
+{
+  "type": "Unapproved art direction; original generated raster concept",
+  "number_generated": 3,
+  "source_brand": "7714ddb4ba3a5d9dd58caf752ebb0f7a75c92c41",
+  "design_brief_revision": "428827aff31e68fc23cae508ea976b6ee20b5d03",
+  "plates": [
+    {
+      "asset": "plates/01-thermal-atlas.jpg",
+      "status": "GO: investigate the spatial metaphor",
+      "sha256": "5dbdcd36f073fe36741d7f4637080011697ef9b9e72494a6a80bc4131f81c07e"
+    },
+    {
+      "asset": "plates/02-flight-deck.jpg",
+      "status": "GO: interaction pattern only; NO-GO: visual treatment",
+      "sha256": "874915f47ba3fc42ae33c89d8c3d42eeb38cb5a3e57292721a1e8e65fec8996d"
+    },
+    {
+      "asset": "plates/03-paper-instrument.jpg",
+      "status": "GO: aligned-calendar proposal; NO-GO: presentation shell",
+      "sha256": "b5bc3abd6f4b1c7f0d5c3fbb922611dcb7a5b85181b6da8b725025143618f4cd"
+    }
+  ]
+}
