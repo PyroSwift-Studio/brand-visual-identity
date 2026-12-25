@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01-glance",
+    "source": 0,
+    "title": "Normal and attention-needed",
+    "alt": "Two quiet light computer-health windows; one says everything looks normal, the other memory needs attention.",
+    "keep": "A stable first-screen hierarchy: one readable state, three small resource rows and one reason to investigate. The change is apparent without adding a dashboard wall.",
+    "correct": "The generated Details links are deliberately too faint for production and its percentage annotations are illustrative. Use a contrast-tested, focusable text action. Memory pressure needs a real, explicitly labeled warning; Ember identifies the route to review, not the severity.",
+    "example": "User can distinguish normal, attention-needed and unknown from one glance. Never label missing samples normal."
+  },
+  {
+    "id": "02-expert",
+    "source": 1,
+    "title": "The selected object expands",
+    "alt": "Dark process table and selected instance, then a larger inspector with history and stale evidence.",
+    "keep": "The selected row and instance slot remain anchored while the inspector gains history and evidence. The phrase “Sample unknown” is useful.",
+    "correct": "The model repeats identifiers, adds fictional metrics and uses text that is too dark. A real row has exact process identity, scope and start time; never copy these IDs. Lift text to tested slate and label each stale value with its timestamp.",
+    "example": "Opening and closing the inspector never loses the selected identity, keyboard focus or history context."
+  },
+  {
+    "id": "03-responsive",
+    "source": 2,
+    "title": "Same task, different shell",
+    "alt": "Desktop, tablet and phone views of a fictional calibration task with list and detail surfaces.",
+    "keep": "The list and task identity survive the change from desktop split view to phone list and detail sheet. The phone gives each label room rather than shrinking a table.",
+    "correct": "Generated screen-size labels and sample readings are illustrative. A real calibration approval needs verified role, scope and consequences; this reference is not equipment control. Keep the next action visible at genuine touch sizes.",
+    "example": "At 320 CSS px and 200% text, the equivalent web flow still exposes state and its next action; test native touch independently."
+  },
+  {
+    "id": "04-data",
+    "source": 3,
+    "title": "Calibration review / data plane",
+    "alt": "Light research table with selected row, status badges, inspector chart and a configuration panel.",
+    "keep": "A narrow Cobalt selection seam, aligned columns and explicit Measured, Stale and Unavailable words separate diagnosis from decoration.",
+    "correct": "Duplicated IDs, stylized chart labels and slider details are generated examples, not usable telemetry or controls. Use stable unique row identity, separate measure/target/time/unit, readable stale text and actual authorization for any configuration. No color alone.",
+    "example": "Readers can compare rows, explain a missing sample and find the same selected item after filtering. Cobalt never means generic info."
+  },
+  {
+    "id": "05-developer",
+    "source": 10,
+    "title": "Review evidence before action",
+    "alt": "Dark developer review workspace with file tree, code/diff and test evidence panel.",
+    "keep": "The file/diff frame and status evidence stay distinct. Inspect tests without covering the code or replacing the project’s context.",
+    "correct": "Generated code and test labels are placeholders, not compilable or tested code. Actual per-test pass/fail/not-run must come from real witnesses. The dim Not run label needs contrast; native window radius is illustrative. Keep the selected file and any uncommitted content.",
+    "example": "A user can reach the file tree, review evidence, view a failure and return with keyboard only; never label a test passed before execution."
+  },
+  {
+    "id": "06-editor",
+    "source": 5,
+    "title": "Creation without interruption",
+    "alt": "Light document editor with outline, reading canvas, editing selection and saved/undo feedback.",
+    "keep": "The outline, main reading measure and editing context remain stable. The model’s saved/undo positions suggest feedback close to the edit rather than modal interruptions.",
+    "correct": "The generated claim of perfect typesetting is not evidence. Actual save status distinguishes local, publishing, failed and offline; Undo restores the described revision. Keep editing tools reachable without relying on hover alone.",
+    "example": "When a document save fails, edited content remains, status becomes explicit and a safe retry is available."
+  },
+  {
+    "id": "07-discovery",
+    "source": 6,
+    "title": "Start, search and recover",
+    "alt": "Three light phone views: create project, project/task list with search, and no-results state.",
+    "keep": "One dominant first action, a visible skip route, short list and preserved query when no result matches. The no-results state has a useful next step.",
+    "correct": "The image uses white lettering on raw orange; use tested dark ink or a dark neutral CTA instead. Tiny shortcuts/size labels are illustrative. Keep a real persistent field label, search query and focus after filters change.",
+    "example": "An unfamiliar reader can create or skip setup, find an item and clear a mistaken filter without starting over."
+  },
+  {
+    "id": "08-states",
+    "source": 7,
+    "title": "Six outcomes, one panel",
+    "alt": "Two-by-three matrix of a sensor results panel: loading, empty, no matches, error, unknown/stale and recovered.",
+    "keep": "The same panel maintains stable heading and geometry. Empty, no matching filters and last-known stale are visibly different. Recovery returns a labeled state.",
+    "correct": "The image invents error codes, sample values and pixel dimensions. Do not copy them. Unknown/stale needs readable text, source age and recovery, not a disabled-looking zero. Loading skeletons do not stand in for known values.",
+    "example": "A stale last-known value is labeled as such. No-data and no-matches have different next actions. Recovery preserves filters and selection."
+  },
+  {
+    "id": "09-safe",
+    "source": 11,
+    "title": "Preview and observed outcome",
+    "alt": "Light fictional local preview-job flow with exact selected job names, stop preview and partial result.",
+    "keep": "Preview names and scope remain visible, Cancel is present, partial completion is distinct from success. Keep the running item available for inspection or leaving unchanged.",
+    "correct": "The preview and result are fictional. Real identity, effects, reversibility, pending state (not depicted here) and observed outcomes must come from implementation. Add the missing pending step from the following authored sequence; never treat a stop request as verified success.",
+    "example": "Report only independently observed completion. Preserve the exact still-running item, show why status is uncertain, and offer a scoped recovery without automatically retrying."
+  },
+  {
+    "id": "10-world",
+    "source": 9,
+    "title": "Quiet game HUD and pause",
+    "alt": "Original dark coastal world with sparse exploration HUD; adjacent paused objectives and inventory.",
+    "keep": "The player sees the scene, one contextual action and a small objective/state indicator. Pause surfaces bring details forward without filling the exploration view.",
+    "correct": "Generated safe-zone dimensions, inventory values and tiny HUD text are illustrative. Test foreground/background contrast across bright and dark scenes. Correct meaningful labels and provide accessible controller, keyboard and touch equivalents plus motion settings.",
+    "example": "Player can locate the currently relevant objective, pause, inspect inventory and resume with each supported input mode, reduced motion and legible text."
+  }
+]

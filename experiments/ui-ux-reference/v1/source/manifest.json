@@ -1,0 +1,169 @@
+{
+  "status": "Original generated raster concept plates and independently authored design reference; fictional UI, no operational product, exact metrics or conformance claim. No repository or brand production change.",
+  "brand_revision": "7714ddb4ba3a5d9dd58caf752ebb0f7a75c92c41",
+  "brand_release": "2.2.0 Dual-Temperature Precision",
+  "brand_files": {
+    "DESIGN.md": "4f47a8c2d9e29ee92adf65f2ff1d565a57dbd261a506db64e8442b924472b34d",
+    "production-rules.json": "e39454391780f63000fcdda5717eaa44e3a5860cac1bba6831b87cf00514ce4d",
+    "pyroswift_symbol_standalone_darkvoid_RGB.svg": "8c8c2dddf72076b9455da326cbbfaa51b1a4c5cd2201917a7f6b1bb8d563bf4f",
+    "pyroswift_symbol_standalone_positive_RGB.svg": "9fff9237dd5da54414a545832e042809302c698519b7273c7b2a5c198bce7550",
+    "revision.txt": "774e15549ac19e6185a17875d73e9f1ff90f8dc1848404dbfcdf295540120066",
+    "specification.md": "22b13ea5a20671041eb8fa663c2c11a2b048183c5bc0eceffecda3369468e172"
+  },
+  "generated_count": 12,
+  "curated_count": 10,
+  "plates": [
+    {
+      "id": "01-glance",
+      "status": "selected",
+      "asset": "plates/01-glance.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "9ca7dfe6152f415b935642cadfd2d1b5b85d0d71776412f8283740a4beaa4dc1",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. EVERYDAY COMPUTER HEALTH / LIGHT ALABASTER / EMBER ONLY. Two side-by-side desktops of the SAME ordinary-user first screen with different true states: left normal, heading “Everything looks normal”, small CPU, memory, disk rows and unobtrusive Details; right “Memory needs attention”, short reason “Memory pressure is rising”, timestamp and “Review cause” action. Same identity and stable layout, status text+small shape not red-only, no speedometer or huge dashboard grid. A user can glance and leave; expert processes hidden behind Details. Elegant spare adult utility.",
+      "visible_strength": "A stable first-screen hierarchy: one readable state, three small resource rows and one reason to investigate. The change is apparent without adding a dashboard wall.",
+      "implementation_correction": "The generated Details links are deliberately too faint for production and its percentage annotations are illustrative. Use a contrast-tested, focusable text action. Memory pressure needs a real, explicitly labeled warning; Ember identifies the route to review, not the severity."
+    },
+    {
+      "id": "02-expert",
+      "status": "selected",
+      "asset": "plates/02-expert.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "b3625bb5c24f674050bc2042636265f06eacf5637aec1c84157b4eb5af3c1810",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. PROGRESSIVE DETAIL / OBSIDIAN / EMBER ONLY. Show two stages of the same monitor: simple selected application row, expert inspect pane opened at right in compact desktop workspace. Stable searchable process list, selected row, simple CPU/memory history line and exact PID/start identity label, clear “Sample unknown” stale marker and last known timestamp, diagnostic action. Short labels “Processes”, “Selected instance”, “History”, “Evidence”. Secondary control collapsed. Avoid random code clutter and fake alert animation. Confident native desktop layout.",
+      "visible_strength": "The selected row and instance slot remain anchored while the inspector gains history and evidence. The phrase “Sample unknown” is useful.",
+      "implementation_correction": "The model repeats identifiers, adds fictional metrics and uses text that is too dark. A real row has exact process identity, scope and start time; never copy these IDs. Lift text to tested slate and label each stale value with its timestamp."
+    },
+    {
+      "id": "03-responsive",
+      "status": "selected",
+      "asset": "plates/03-responsive.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "2081fe035f4f4c368cf37a1b5b15906ad85d5634994f7a6b35549b0e979532d4",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. RESPONSIVE PRODUCT UI / ALABASTER / EMBER ONLY. Carefully composed desktop, tablet and smartphone views of the same fictional task review workflow. Desktop split list and details, tablet two-pane where space permits, phone responds with one focused list, top search, readable status and bottom-safe controls, then a full-height sheet with task detail; no tiny desktop table on phone. Master seam indicates selected row, restrained primary action. Shared vocabulary and state identity across devices. Large plausible touch targets with whitespace, no fake device brand or hardware. Practical native patterns.",
+      "visible_strength": "The list and task identity survive the change from desktop split view to phone list and detail sheet. The phone gives each label room rather than shrinking a table.",
+      "implementation_correction": "Generated screen-size labels and sample readings are illustrative. A real calibration approval needs verified role, scope and consequences; this reference is not equipment control. Keep the next action visible at genuine touch sizes."
+    },
+    {
+      "id": "04-data",
+      "status": "selected",
+      "asset": "plates/04-data.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "7d581dd4ffdf4a5a7165b99b4733c3e663e2b4be134983d98e842e3ea90de826",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. PRECISION TOOL / ALABASTER / COBALT FLAME ONLY (research calibration edition). Data-heavy screen of fictional process calibration: clear title “Calibration review”, filter/search bar, dense table with aligned numbers and units, stable sticky header, selected row and narrow inspector with simple line chart, explicit “Measured”, “Stale” or “Unavailable” badges plus symbols and timestamps. Non-color distinctions, no chart junk, 3D or giant colored KPI cards. Tabular numerals only where justified. Cobalt hairline on selected research item, all other surfaces matte neutral. Fictional figures illustrative.",
+      "visible_strength": "A narrow Cobalt selection seam, aligned columns and explicit Measured, Stale and Unavailable words separate diagnosis from decoration.",
+      "implementation_correction": "Duplicated IDs, stylized chart labels and slider details are generated examples, not usable telemetry or controls. Use stable unique row identity, separate measure/target/time/unit, readable stale text and actual authorization for any configuration. No color alone."
+    },
+    {
+      "id": "05-developer",
+      "status": "selected",
+      "asset": "plates/05-developer.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "c7e030b9689e7d5b92f7cf77560bf875c3390ba9b36e46ed7ae0c1dbbbc2c372",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. DEVELOPER REVIEW / OBSIDIAN / EMBER ONLY. Fictional local sample code review for a harmless text parser project. One compact desktop layout: left project file tree “parser.ts”, “parser.test.ts”; central readable few-line diff with simple neutral sample test and limited syntax color; right proof panel “Review findings”, “Passed”, “Failed”, “Not run”; bottom command palette entry and clear keyboard focus. Primary action “Review changes”, secondary “Run local test”; no actual success claims. A calm coherent developer tool, not an existing IDE. No plant, thermal equipment, safety hardware, system lock, kill controls or unrelated settings. Candid concise labels, accessible foreground intent, one small ember selection seam.",
+      "visible_strength": "The file/diff frame and status evidence stay distinct. Inspect tests without covering the code or replacing the project’s context.",
+      "implementation_correction": "Generated code and test labels are placeholders, not compilable or tested code. Actual per-test pass/fail/not-run must come from real witnesses. The dim Not run label needs contrast; native window radius is illustrative. Keep the selected file and any uncommitted content."
+    },
+    {
+      "id": "06-editor",
+      "status": "selected",
+      "asset": "plates/06-editor.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "1cc3dfe2aeabace94a80bbbfd63a61084fcb8b60f597123143237f424444d59b",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. EDITORIAL CREATION / ALABASTER / EMBER ONLY. Refined document/layout app with an open article on a generous central canvas, left outline and collapsed tool panel, clear type/content hierarchy and unobtrusive contextual toolbar. Secondary state user editing title and visible “Saved locally” / “Undo” feedback without covering body. Plausible clean type, no photos, no random marketing graphic. Preserve reading width, predictable panel boundaries and native text selection. Empty space purposeful, no sticky colored toolbar or clutter.",
+      "visible_strength": "The outline, main reading measure and editing context remain stable. The model’s saved/undo positions suggest feedback close to the edit rather than modal interruptions.",
+      "implementation_correction": "The generated claim of perfect typesetting is not evidence. Actual save status distinguishes local, publishing, failed and offline; Undo restores the described revision. Keep editing tools reachable without relying on hover alone."
+    },
+    {
+      "id": "07-discovery",
+      "status": "selected",
+      "asset": "plates/07-discovery.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "ef9acc27645ad0807b931aa52e167bfe8414ab9354a6759ef4752449da08e5e7",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. ONBOARDING AND FINDABILITY / ALABASTER / EMBER ONLY. Three coherent screen sketches of fictional project/task app: short first-run step “Create a project” with skip path; main organized list with search field and keyboard hint; compact search results or no-results state with query still visible and helpful “Clear filters”. Same header/list language, one dominant next action, useful defaults and explicit recovery, no onboarding carousel or forced signup wall. Native-like mobile or desktop proportion, clean hierarchy and spacious rows.",
+      "visible_strength": "One dominant first action, a visible skip route, short list and preserved query when no result matches. The no-results state has a useful next step.",
+      "implementation_correction": "The image uses white lettering on raw orange; use tested dark ink or a dark neutral CTA instead. Tiny shortcuts/size labels are illustrative. Keep a real persistent field label, search query and focus after filters change."
+    },
+    {
+      "id": "08-states",
+      "status": "selected",
+      "asset": "plates/08-states.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "0ca15b36cb1dfa6b2ef9ed14eb6adda9a3cf12ccb148ac37c804e1760c490ed2",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. SAME COMPONENT / SIX STATES / ALABASTER / EMBER ONLY. Aligned two-by-three studio reference matrix of the SAME small results panel, stable dimensions/headings. Label states “Loading”, “Empty”, “No matches”, “Error”, “Unknown / stale”, “Recovered”. Truthful concise UI: skeleton placeholder not fake metric; meaningful empty next action; search no-results with clear filter; error with retry and explanation; stale last-known value visibly labeled not zero or green; recovered with selected context restored. Restrained status icons/text, no full-colored alarms, decorative illustrations or giant spinners. Same state identity.",
+      "visible_strength": "The same panel maintains stable heading and geometry. Empty, no matching filters and last-known stale are visibly different. Recovery returns a labeled state.",
+      "implementation_correction": "The image invents error codes, sample values and pixel dimensions. Do not copy them. Unknown/stale needs readable text, source age and recovery, not a disabled-looking zero. Loading skeletons do not stand in for known values."
+    },
+    {
+      "id": "09-safe",
+      "status": "selected",
+      "asset": "plates/09-safe.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "a1b008a729630550cabfc6ad45f434d28dcb2b64a68fc6c2a729c4cecdc5fe96",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. SAFE LOCAL SOFTWARE ACTION / LIGHT ALABASTER / EMBER ONLY. Three clearly readable equal stages of a fictional local preview app, not physical equipment. Stage 1 “Selected: 2 local preview jobs”, rows “Preview worker A” and “Report renderer B”; Stage 2 preview modal “Stop 2 preview jobs?” with “Previews pause; saved work is kept”, explicit Cancel and “Stop 2 jobs”; Stage 3 status “1 stopped / 1 still running” with “Inspect status” and “Keep running” recovery. Show exact same names, stable selection and one small color seam. No force-stop, kill, hardware, plant, temperature or industrial operations, no misleading green success; use clear status text/shape. No fake measurements. Strong readable understated white/alabaster UI, high-end app design.",
+      "visible_strength": "Preview names and scope remain visible, Cancel is present, partial completion is distinct from success. Keep the running item available for inspection or leaving unchanged.",
+      "implementation_correction": "The preview and result are fictional. Real identity, effects, reversibility, pending state (not depicted here) and observed outcomes must come from implementation. Add the missing pending step from the following authored sequence; never treat a stop request as verified success."
+    },
+    {
+      "id": "10-world",
+      "status": "selected",
+      "asset": "plates/10-world.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "37f3a037b8e005ed5b055057baec45ef663b90c61e02df452df8bebccaf1efb5",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. INTERACTIVE WORLD / OBSIDIAN / EMBER ONLY. Original quiet fictional coastal exploration game UI, no franchise imitation. Spacious moody matte architectural shoreline/abstract horizon, minimal readable HUD: compact compass/goal marker, small labeled health/stamina or state, contextual action; leave world visible. Adjacent paused inspection screen with same world identity, short objectives, simple inventory columns or settings list, obvious back/resume and focus. No neon, status clutter, loot confetti, heavy card chrome, text wallpaper, existing brand/logo or huge glowing bars. Sparse hierarchy and clear player control.",
+      "visible_strength": "The player sees the scene, one contextual action and a small objective/state indicator. Pause surfaces bring details forward without filling the exploration view.",
+      "implementation_correction": "Generated safe-zone dimensions, inventory values and tiny HUD text are illustrative. Test foreground/background contrast across bright and dark scenes. Correct meaningful labels and provide accessible controller, keyboard and touch equivalents plus motion settings."
+    },
+    {
+      "status": "unselected",
+      "asset": "unselected/original-developer.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "d54549b8dabecc07c18c3d8328c5e63a8553309a3fb46fd8321ed026564170fa",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. DEVELOPER WORKBENCH / OBSIDIAN / EMBER ONLY. Original debugging and review app for a build: narrow project navigation, main readable file/diff pane with very few plausible lines, right contextual test evidence with status words “Passed”, “Not run”, “Failed”, bottom command field reachable by keyboard. Clear focus/selected file seam; one Review primary action. No hacker text, rainbow syntax, fake code walls or existing IDE imitation. Professional stable content pane, sensible code gutter, purposeful whitespace and concise explanation. One secondary panel collapsed.",
+      "reason": "Unselected because generated labels introduced ambiguous equipment/system-lock or forced-stop actions. A harmless local-software redirection produced a more useful visual concept."
+    },
+    {
+      "status": "unselected",
+      "asset": "unselected/original-safe-control.jpg",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "sha256": "4696650f140db98e281cd11f71fe54c1670dfdb42124f72ba7c643e3fe97b4cf",
+      "prompt": "Original professional product design studio UI/UX art-direction plate for PyroSwift Studio v2.2, Dual-Temperature Precision. Landscape 16:9 concept board with one or two strongly differentiated plausible interface screens and restrained annotations. Flat matte architectural surfaces, generous grid, clear text hierarchy, fine visible boundaries, restrained square and small-radius corners, orthogonal layout. 80% neutral ground, 15% structural graphite/slate, at most 5% single controlled thermal accent. No glossy gradients, glass, neon, glow, drop-shadow cards, background grids, huge decorative icons, clutter, fake charts or counterfeit logos. Original fictional application and content, no third-party interface imitation. Use short readable English labels, honest state words, visible whitespace and strong composition. Not an operating product or measured UX test. Visually compelling via typography, spacing and authentic hierarchy. SAFE CONTROL / OBSIDIAN / EMBER ONLY. Original three-stage interaction reference for task manager: two selected fixture tasks, explicit preview sheet “Stop 2 tasks?” listing exact names/IDs and consequences, completion state with visible outcome “1 stopped / 1 still running” and reason plus retry or recovery path. Clear Cancel safe default, destructive action labeled by verb and scope; no auto-dismissing toast hiding outcomes, no blanket system control. Show stable background context, keyboard focus and text+icon status, one subtle accent. Static concept, no actual action.",
+      "reason": "Unselected because generated labels introduced ambiguous equipment/system-lock or forced-stop actions. A harmless local-software redirection produced a more useful visual concept."
+    }
+  ]
+}

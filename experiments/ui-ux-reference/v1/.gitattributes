@@ -1,0 +1,2 @@
+# Preserve upstream license bytes exactly.
+source/licenses/*.txt -text whitespace=-blank-at-eol
