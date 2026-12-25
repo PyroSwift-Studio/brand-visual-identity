@@ -1,0 +1,2163 @@
+/* ==========================================================================
+   PyroSwift Studio UI/UX Design Book v4: "Machined Thermal Precision"
+   Dial: ENERGY 3 / RHYTHM 3 / MOTION 2
+   Zero backdrop-filter | Zero neon glow | 0/2/4px affordance radius ladder
+   ========================================================================== */
+
+:root {
+  /* Canonical Primitives (W3C DTCG tokens/pyroswift.tokens.json v2.2.0) */
+  --ps-alabaster-50: #FFFFFF;
+  --ps-alabaster-100: #F7F6F4;
+  --ps-alabaster-200: #ECEAE4;
+  --ps-alabaster-300: #DDD9D0;
+  --ps-alabaster-400: #8A8479;
+
+  --ps-obsidian-950: #08090C;
+  --ps-obsidian-900: #0F0F13;
+  --ps-obsidian-850: #111317;
+  --ps-obsidian-800: #13161E;
+  --ps-obsidian-750: #1A1D24;
+  --ps-obsidian-650: #2E3442;
+  --ps-obsidian-600: #33373E;
+  --ps-obsidian-500: #4A4E57;
+  --ps-obsidian-400: #6D7688;
+  --ps-obsidian-250: #BAC2D0;
+
+  --ps-ember-300: #FF8D61;
+  --ps-ember-400: #FF5E2B;
+  --ps-ember-500: #EF4F24;
+  --ps-ember-700: #B8320E;
+
+  --ps-cobalt-300: #9BC5FF;
+  --ps-cobalt-400: #75A7FF;
+  --ps-cobalt-500: #214FDF;
+  --ps-cobalt-700: #163EAA;
+
+  /* Orthogonal Status Colors (paired with text + shape) */
+  --ps-status-success: #1F9D6B;
+  --ps-status-success-light: #0F6B46;
+  --ps-status-info: #28B5E1;
+  --ps-status-info-light: #0E6B8A;
+  --ps-status-warning: #E5A91A;
+  --ps-status-warning-light: #8A5E00;
+  --ps-status-destructive: #E12D53;
+  --ps-status-destructive-light: #B0193A;
+
+  /* Typography */
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", Arial, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Roboto Mono", Consolas, monospace;
+
+  /* Radius Ladder (R-11: Affordance Semantics) */
+  --r-arch: 0px;
+  --r-panel: 2px;
+  --r-control: 4px;
+
+  /* Spacing Scale (8px base, 4px half-unit) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 16px;
+  --s-4: 24px;
+  --s-5: 32px;
+  --s-6: 48px;
+  --s-7: 64px;
+  --s-8: 96px;
+
+  /* Motion (tokens/pyroswift.tokens.json) */
+  --ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --dur-micro: 180ms;
+  --dur-panel: 360ms;
+  --dur-hero: 620ms;
+
+  /* Layout */
+  --gutter: clamp(16px, 3.6vw, 48px);
+  --max-w: 1360px;
+
+  /* Default semantic tokens (Alabaster) */
+  --canvas: var(--ps-alabaster-100);
+  --elevated: var(--ps-alabaster-50);
+  --subtle: var(--ps-alabaster-200);
+  --ink: var(--ps-obsidian-900);
+  --ink-2: var(--ps-obsidian-500);
+  --hairline: var(--ps-alabaster-300);
+  --border-ctrl: var(--ps-alabaster-400);
+  --ember-text: var(--ps-ember-700);
+  --ember-seam: var(--ps-ember-500);
+  --ember-fill: var(--ps-ember-700);
+  --ember-fill-ink: #FFFFFF;
+  --ember-fill-hover: #962709;
+  --cobalt-text: var(--ps-cobalt-700);
+  --cobalt-seam: var(--ps-cobalt-500);
+  --focus-color: var(--ps-ember-700);
+  --hatch-ink: rgba(15, 15, 19, 0.14);
+  --status-ok: var(--ps-status-success-light);
+  --status-info: var(--ps-status-info-light);
+  --status-warn: var(--ps-status-warning-light);
+  --status-err: var(--ps-status-destructive-light);
+}
+
+/* Polarity Scopes (Spread-level or Book-wide Override) */
+[data-polarity="alabaster"],
+html[data-force-polarity="alabaster"] [data-polarity] {
+  --canvas: var(--ps-alabaster-100);
+  --elevated: var(--ps-alabaster-50);
+  --subtle: var(--ps-alabaster-200);
+  --ink: var(--ps-obsidian-900);
+  --ink-2: var(--ps-obsidian-500);
+  --hairline: var(--ps-alabaster-300);
+  --border-ctrl: var(--ps-alabaster-400);
+  --ember-text: var(--ps-ember-700);
+  --ember-seam: var(--ps-ember-500);
+  --ember-fill: var(--ps-ember-700);
+  --ember-fill-ink: #FFFFFF;
+  --ember-fill-hover: #962709;
+  --cobalt-text: var(--ps-cobalt-700);
+  --cobalt-seam: var(--ps-cobalt-500);
+  --focus-color: var(--ps-ember-700);
+  --hatch-ink: rgba(15, 15, 19, 0.14);
+  --status-ok: var(--ps-status-success-light);
+  --status-info: var(--ps-status-info-light);
+  --status-warn: var(--ps-status-warning-light);
+  --status-err: var(--ps-status-destructive-light);
+}
+
+[data-polarity="obsidian"],
+html[data-force-polarity="obsidian"] [data-polarity] {
+  --canvas: var(--ps-obsidian-850);
+  --elevated: var(--ps-obsidian-750);
+  --subtle: var(--ps-obsidian-800);
+  --ink: var(--ps-alabaster-100);
+  --ink-2: var(--ps-obsidian-250);
+  --hairline: rgba(255, 255, 255, 0.12);
+  --border-ctrl: var(--ps-obsidian-400);
+  --ember-text: var(--ps-ember-400);
+  --ember-seam: var(--ps-ember-400);
+  --ember-fill: var(--ps-ember-400);
+  --ember-fill-ink: var(--ps-obsidian-950);
+  --ember-fill-hover: var(--ps-ember-300);
+  --cobalt-text: var(--ps-cobalt-300);
+  --cobalt-seam: var(--ps-cobalt-400);
+  --focus-color: var(--ps-ember-400);
+  --hatch-ink: rgba(247, 246, 244, 0.14);
+  --status-ok: #4CD49A;
+  --status-info: #5CCDF0;
+  --status-warn: #F0BC42;
+  --status-err: #FF6B8A;
+}
+
+[data-polarity="void"],
+html[data-force-polarity="void"] [data-polarity] {
+  --canvas: var(--ps-obsidian-950);
+  --elevated: var(--ps-obsidian-800);
+  --subtle: var(--ps-obsidian-850);
+  --ink: var(--ps-alabaster-100);
+  --ink-2: var(--ps-obsidian-250);
+  --hairline: rgba(255, 94, 43, 0.24);
+  --border-ctrl: var(--ps-obsidian-400);
+  --ember-text: var(--ps-ember-400);
+  --ember-seam: var(--ps-ember-400);
+  --ember-fill: var(--ps-ember-400);
+  --ember-fill-ink: var(--ps-obsidian-950);
+  --ember-fill-hover: var(--ps-ember-300);
+  --cobalt-text: var(--ps-cobalt-300);
+  --cobalt-seam: var(--ps-cobalt-400);
+  --focus-color: var(--ps-ember-400);
+  --hatch-ink: rgba(247, 246, 244, 0.16);
+  --status-ok: #4CD49A;
+  --status-info: #5CCDF0;
+  --status-warn: #F0BC42;
+  --status-err: #FF6B8A;
+}
+
+/* Always preserve the 3 comparative columns on Spread 03 regardless of global override */
+.tri-col[data-fixed-polarity="alabaster"] {
+  --canvas: var(--ps-alabaster-100);
+  --elevated: var(--ps-alabaster-50);
+  --subtle: var(--ps-alabaster-200);
+  --ink: var(--ps-obsidian-900);
+  --ink-2: var(--ps-obsidian-500);
+  --hairline: var(--ps-alabaster-300);
+  --border-ctrl: var(--ps-alabaster-400);
+  --ember-text: var(--ps-ember-700);
+  --ember-seam: var(--ps-ember-500);
+  --ember-fill: var(--ps-ember-700);
+  --ember-fill-ink: #FFFFFF;
+  --cobalt-text: var(--ps-cobalt-700);
+  --cobalt-seam: var(--ps-cobalt-500);
+  --focus-color: var(--ps-ember-700);
+}
+.tri-col[data-fixed-polarity="obsidian"] {
+  --canvas: var(--ps-obsidian-850);
+  --elevated: var(--ps-obsidian-750);
+  --subtle: var(--ps-obsidian-800);
+  --ink: var(--ps-alabaster-100);
+  --ink-2: var(--ps-obsidian-250);
+  --hairline: rgba(255, 255, 255, 0.12);
+  --border-ctrl: var(--ps-obsidian-400);
+  --ember-text: var(--ps-ember-400);
+  --ember-seam: var(--ps-ember-400);
+  --ember-fill: var(--ps-ember-400);
+  --ember-fill-ink: var(--ps-obsidian-950);
+  --cobalt-text: var(--ps-cobalt-300);
+  --cobalt-seam: var(--ps-cobalt-400);
+  --focus-color: var(--ps-ember-400);
+}
+.tri-col[data-fixed-polarity="void"] {
+  --canvas: var(--ps-obsidian-950);
+  --elevated: var(--ps-obsidian-800);
+  --subtle: var(--ps-obsidian-850);
+  --ink: var(--ps-alabaster-100);
+  --ink-2: var(--ps-obsidian-250);
+  --hairline: rgba(255, 94, 43, 0.24);
+  --border-ctrl: var(--ps-obsidian-400);
+  --ember-text: var(--ps-ember-400);
+  --ember-seam: var(--ps-ember-400);
+  --ember-fill: var(--ps-ember-400);
+  --ember-fill-ink: var(--ps-obsidian-950);
+  --cobalt-text: var(--ps-cobalt-300);
+  --cobalt-seam: var(--ps-cobalt-400);
+  --focus-color: var(--ps-ember-400);
+}
+
+/* Base Reset & Accessible Interaction Affordances (R-32, R-39) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 68px;
+  background: var(--ps-alabaster-100);
+  color: var(--ps-obsidian-900);
+  -webkit-text-size-adjust: 100%;
+}
+
+html[data-reduced-motion="true"] {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--canvas);
+  overflow-x: clip;
+}
+
+/* Base-layer pointer affordance (R-39) */
+a[href],
+button:not(:disabled),
+summary,
+select:not(:disabled),
+input[type="range"]:not(:disabled),
+input[type="checkbox"]:not(:disabled),
+input[type="radio"]:not(:disabled),
+label[for],
+[role="tab"]:not([aria-disabled="true"]),
+[role="switch"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"],
+input:disabled {
+  cursor: not-allowed;
+}
+
+/* Unobscured WCAG 2.2 AA/AAA Focus Perimeter (R-32, SC 2.4.7 / 2.4.13) */
+:where(a, button, input, select, summary, [tabindex], [role="tab"], [role="switch"]):focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 900;
+  padding: 12px 16px;
+  min-height: 44px;
+  background: var(--ps-obsidian-950);
+  color: var(--ps-alabaster-100);
+  border: 2px solid var(--ps-ember-400);
+  border-radius: var(--r-control);
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+p {
+  margin: 0;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Compact Top Monograph Utility Bar (Solid, Zero Blur, Mobile-Safe)
+   ========================================================================== */
+.book-header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: var(--ps-obsidian-950);
+  color: var(--ps-alabaster-100);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  --focus-color: var(--ps-ember-400);
+}
+
+.book-header-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 6px var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 54px;
+}
+
+.header-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ps-alabaster-100);
+  text-decoration: none;
+  min-height: 44px;
+  padding: 4px 2px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+}
+
+.header-brand svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.header-edition {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ps-obsidian-250);
+  padding-left: 10px;
+  border-left: 1px solid var(--ps-obsidian-600);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.polarity-group {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--ps-obsidian-400);
+  border-radius: var(--r-control);
+  overflow: hidden;
+}
+
+.hdr-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ps-obsidian-250);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0 11px;
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color var(--dur-micro) var(--ease-snap), color var(--dur-micro) var(--ease-snap);
+}
+
+.hdr-btn:hover {
+  background: var(--ps-obsidian-750);
+  color: var(--ps-alabaster-100);
+}
+
+.hdr-btn[aria-pressed="true"] {
+  background: var(--ps-ember-400);
+  color: var(--ps-obsidian-950);
+  font-weight: 700;
+}
+
+.hdr-outline-btn {
+  border: 1px solid var(--ps-obsidian-400);
+  border-radius: var(--r-control);
+}
+
+.hdr-outline-btn[aria-expanded="true"] {
+  border-color: var(--ps-ember-400);
+  color: var(--ps-alabaster-100);
+}
+
+/* Chapter Index Drawer */
+.chapter-drawer {
+  background: var(--ps-obsidian-850);
+  border-bottom: 2px solid var(--ps-ember-400);
+  color: var(--ps-alabaster-100);
+}
+
+.chapter-drawer[hidden] {
+  display: none;
+}
+
+.chapter-drawer-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 16px var(--gutter) 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 8px 16px;
+}
+
+.drawer-link {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 8px;
+  color: var(--ps-alabaster-100);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+  transition: border-color var(--dur-micro) var(--ease-snap), color var(--dur-micro) var(--ease-snap);
+}
+
+.drawer-link:hover {
+  border-bottom-color: var(--ps-ember-400);
+  color: var(--ps-ember-300);
+}
+
+.drawer-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ps-ember-400);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Shared Spread Primitives
+   ========================================================================== */
+.spread {
+  background: var(--canvas);
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline);
+  padding: clamp(48px, 6.5vw, 96px) 0;
+  transition: background-color var(--dur-panel) var(--ease-glide), color var(--dur-panel) var(--ease-glide);
+}
+
+.spread-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.folio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  padding-bottom: 14px;
+  margin-bottom: clamp(24px, 3vw, 40px);
+  border-bottom: 1px solid var(--hairline);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-2);
+}
+
+.folio-num {
+  color: var(--ember-text);
+  font-weight: 700;
+}
+
+.folio-cobalt {
+  color: var(--cobalt-text);
+}
+
+.spread-title {
+  font-size: clamp(1.9rem, 3.6vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  max-width: 18ch;
+}
+
+.spread-lead {
+  font-size: clamp(1rem, 1.15vw, 1.12rem);
+  line-height: 1.6;
+  color: var(--ink-2);
+  max-width: 62ch;
+}
+
+/* Architectural Thermal Seam (Identity Motif) */
+.thermal-seam-ember {
+  height: 2px;
+  background: var(--ember-seam);
+  width: 100%;
+}
+
+.thermal-seam-cobalt {
+  height: 2px;
+  background: var(--cobalt-seam);
+  width: 100%;
+}
+
+.seam-left-ember {
+  border-left: 2px solid var(--ember-seam);
+  padding-left: 14px;
+}
+
+.seam-left-cobalt {
+  border-left: 2px solid var(--cobalt-seam);
+  padding-left: 14px;
+}
+
+/* Precision Panel (2px radius) & Architectural Plate (0px radius) */
+.panel {
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  padding: clamp(16px, 2vw, 24px);
+}
+
+.plate-frame {
+  margin: 0;
+  border-radius: var(--r-arch);
+  overflow: hidden;
+  background: var(--ps-obsidian-950);
+  border: 1px solid var(--hairline);
+}
+
+.plate-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.plate-caption {
+  padding: 10px 14px;
+  background: var(--elevated);
+  border-top: 1px solid var(--hairline);
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+
+/* Tactile Controls (4px radius, >=44px touch target) */
+.btn {
+  appearance: none;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--border-ctrl);
+  background: var(--elevated);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color var(--dur-micro) var(--ease-snap), border-color var(--dur-micro) var(--ease-snap), transform var(--dur-micro) var(--ease-snap);
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--ink);
+  background: var(--subtle);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-ember {
+  background: var(--ember-fill);
+  border-color: var(--ember-fill);
+  color: var(--ember-fill-ink);
+}
+
+.btn-ember:hover:not(:disabled) {
+  background: var(--ember-fill-hover);
+  border-color: var(--ember-fill-hover);
+  color: var(--ember-fill-ink);
+}
+
+.btn:disabled {
+  opacity: 0.48;
+  border-style: dashed;
+}
+
+.tab-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 18px;
+}
+
+.tab-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  padding: 10px 14px;
+  min-height: 44px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--ink-2);
+  transition: color var(--dur-micro) var(--ease-snap), border-color var(--dur-micro) var(--ease-snap);
+}
+
+.tab-btn:hover {
+  color: var(--ink);
+}
+
+.tab-btn[aria-selected="true"],
+.tab-btn[aria-pressed="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--ember-seam);
+  font-weight: 700;
+}
+
+.tab-btn.cobalt-tab[aria-selected="true"],
+.tab-btn.cobalt-tab[aria-pressed="true"] {
+  border-bottom-color: var(--cobalt-seam);
+}
+
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: var(--r-panel);
+  border: 1px solid currentColor;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.status-ok { color: var(--status-ok); }
+.status-info { color: var(--status-info); }
+.status-warn { color: var(--status-warn); }
+.status-err { color: var(--status-err); }
+.status-ember { color: var(--ember-text); }
+.status-cobalt { color: var(--cobalt-text); }
+
+/* Range Sliders (Accessible, High-Contrast) */
+input[type="range"] {
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--ember-seam);
+  background: transparent;
+}
+
+input[type="range"].cobalt-range {
+  accent-color: var(--cobalt-seam);
+}
+
+.live-region {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-2);
+  min-height: 1.4em;
+}
+
+/* ==========================================================================
+   SPREAD 01: Asymmetric Monumental Cover (5-col / 7-col Full-Bleed Split)
+   ========================================================================== */
+.spread-01 {
+  padding-top: clamp(28px, 4vw, 56px);
+  padding-bottom: clamp(44px, 5vw, 72px);
+}
+
+.cover-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+
+.cover-mark-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--ember-seam);
+  margin-bottom: 28px;
+}
+
+.cover-lockup {
+  height: 36px;
+  max-width: 240px;
+  display: flex;
+  align-items: center;
+}
+
+.cover-lockup svg {
+  height: 32px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.optical-step svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#optical-actual-wrap svg,
+#optical-loupe-wrap svg {
+  display: block;
+  max-width: 100%;
+}
+
+.cover-title {
+  font-size: clamp(2.5rem, 5.2vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  margin-bottom: 20px;
+}
+
+.cover-scope {
+  font-size: 1.02rem;
+  color: var(--ink-2);
+  max-width: 44ch;
+  margin-bottom: 24px;
+}
+
+.cover-meta-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 24px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+}
+
+.cover-meta-label {
+  display: block;
+  color: var(--ink-2);
+  margin-bottom: 2px;
+}
+
+.cover-meta-val {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.index-ledger {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.index-ledger a {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background-color var(--dur-micro) var(--ease-snap), padding-left var(--dur-micro) var(--ease-glide);
+}
+
+.index-ledger a:hover {
+  background: var(--subtle);
+  padding-left: 12px;
+}
+
+.ledger-key {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ember-text);
+  font-weight: 700;
+}
+
+.ledger-polarity {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-2);
+}
+
+.cover-plate-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cover-thesis-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.thesis-box {
+  padding: 16px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+}
+
+.thesis-box h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.thesis-box p {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+
+/* ==========================================================================
+   SPREAD 02: Asymmetric 260px Rail + Right Stage + Bottom Proportion Bar
+   ========================================================================== */
+.rail-stage-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+
+.concept-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.concept-rail h2 {
+  font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+}
+
+.concept-rail p {
+  font-size: 0.94rem;
+  color: var(--ink-2);
+}
+
+.dual-sim-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sim-controls-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.slider-card {
+  padding: 16px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+}
+
+.slider-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.slider-head label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Surface Budget Proportion Bar */
+.proportion-meter-wrap {
+  padding: 18px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+}
+
+.proportion-bar {
+  display: flex;
+  height: 28px;
+  width: 100%;
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.prop-neutral {
+  background: repeating-linear-gradient(-45deg, var(--canvas), var(--canvas) 4px, var(--hatch-ink) 4px, var(--hatch-ink) 5px);
+  transition: width var(--dur-micro) var(--ease-snap);
+}
+.prop-structure {
+  background: var(--ps-obsidian-600);
+  transition: width var(--dur-micro) var(--ease-snap);
+}
+.prop-ember {
+  background: var(--ember-seam);
+  transition: width var(--dur-micro) var(--ease-snap);
+}
+.prop-cobalt {
+  background: var(--cobalt-seam);
+  transition: width var(--dur-micro) var(--ease-snap);
+}
+
+.proportion-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 18px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-2);
+}
+
+.sim-preview-surface {
+  padding: 20px;
+  border-radius: var(--r-panel);
+  border: 1px solid var(--border-ctrl);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: center;
+}
+
+.status-ortho-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.status-cell {
+  padding: 12px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   SPREAD 03: Tri-Polarity Simultaneous Split + Token Crosswalk
+   ========================================================================== */
+.spread-03-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: end;
+  margin-bottom: 24px;
+}
+
+.tri-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.tri-col {
+  background: var(--canvas);
+  color: var(--ink);
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+}
+
+.tri-col-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--hairline);
+  padding-bottom: 10px;
+}
+
+.tri-elevated {
+  background: var(--elevated);
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tri-token-highlight {
+  outline: 2px solid var(--ember-seam);
+  outline-offset: 2px;
+}
+
+.tri-token-highlight-cobalt {
+  outline: 2px solid var(--cobalt-seam);
+  outline-offset: 2px;
+}
+
+.specimen-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--border-ctrl);
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.specimen-chip-ember {
+  background: var(--ember-fill);
+  border-color: var(--ember-fill);
+  color: var(--ember-fill-ink);
+}
+
+.ledger-hint {
+  margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-2);
+}
+
+.crosswalk-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.token-btn-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.token-chip-btn {
+  appearance: none;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--border-ctrl);
+  background: var(--elevated);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.token-chip-btn[aria-pressed="true"] {
+  border-color: var(--ember-seam);
+  background: var(--subtle);
+  box-shadow: inset 3px 0 0 var(--ember-seam);
+  font-weight: 700;
+}
+
+.crosswalk-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.crosswalk-table th,
+.crosswalk-table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.swatch-sq {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--border-ctrl);
+  vertical-align: -2px;
+  margin-right: 6px;
+}
+
+/* ==========================================================================
+   SPREAD 04: NASA/NYCTA Swiss Blueprint Specimen Grid (Optical Floors)
+   ========================================================================== */
+.optical-panoramic {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  padding: 20px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  margin-bottom: 24px;
+  align-items: end;
+}
+
+.optical-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 8px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  background: var(--canvas);
+}
+
+.optical-bench {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.loupe-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.loupe-box {
+  min-height: 196px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  background: var(--canvas);
+}
+
+.loupe-magnified {
+  background-color: var(--ps-obsidian-950);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 12px 12px;
+  color: var(--ps-alabaster-100);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.spec-table th,
+.spec-table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.spec-table th {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-2);
+}
+
+/* ==========================================================================
+   SPREAD 05: Editorial Magazine Spread (65/35 Type + Marginalia)
+   ========================================================================== */
+.editorial-65-35 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: clamp(24px, 3.5vw, 48px);
+  align-items: start;
+}
+
+.type-specimen-box {
+  padding: 24px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  position: relative;
+}
+
+.type-specimen-box.show-grid {
+  background-image:
+    linear-gradient(to right, rgba(33, 79, 223, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(33, 79, 223, 0.09) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.measure-frame {
+  border-left: 2px solid var(--cobalt-seam);
+  padding-left: 16px;
+  margin: 18px 0;
+  max-width: 100%;
+  transition: width var(--dur-micro) var(--ease-snap);
+}
+
+.type-display-sample {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  margin-bottom: 12px;
+}
+
+.type-body-sample {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.tnum-demo {
+  margin-top: 20px;
+  padding: 16px;
+  background: var(--ps-obsidian-850);
+  color: var(--ps-alabaster-100);
+  border-radius: var(--r-panel);
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+}
+
+.tnum-demo.prop-nums {
+  font-family: var(--font-body);
+  font-variant-numeric: proportional-nums;
+}
+
+.tnum-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 16px;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.radius-staircase {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.radius-card {
+  appearance: none;
+  min-height: 76px;
+  padding: 12px;
+  text-align: left;
+  background: var(--elevated);
+  border: 1px solid var(--border-ctrl);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.radius-card[aria-pressed="true"] {
+  border-color: var(--ember-seam);
+  border-width: 2px;
+}
+
+/* ==========================================================================
+   SPREAD 06: Cinematic 2-Tier Horizontal Split (System Relief + Drawer)
+   ========================================================================== */
+.relief-stage-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 20px;
+}
+
+.relief-canvas-panel {
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.relief-canvas-panel.monochrome-mode {
+  filter: grayscale(1);
+}
+
+.relief-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--ps-obsidian-950);
+  border: 1px solid var(--hairline);
+}
+
+.stratum-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.drawer-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  background: var(--elevated);
+}
+
+.drawer-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.drawer-table th,
+.drawer-table td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.drawer-table tr.selected-row {
+  background: rgba(117, 167, 255, 0.14);
+  box-shadow: inset 3px 0 0 var(--cobalt-seam);
+}
+
+.drawer-table tr.ember-row {
+  background: rgba(255, 94, 43, 0.13);
+  box-shadow: inset 3px 0 0 var(--ember-seam);
+}
+
+/* ==========================================================================
+   SPREAD 07: Full-Width Causal Stage Rail + 55/45 Diff & Provenance Split
+   ========================================================================== */
+.stage-rail {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 24px;
+}
+
+.stage-node {
+  padding: 16px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-top: 3px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stage-node.is-done {
+  border-top-color: var(--cobalt-seam);
+}
+
+.stage-node.is-unknown {
+  border-top-color: var(--ember-seam);
+  border-style: dashed;
+  border-top-style: solid;
+}
+
+.stage-node.is-pass {
+  border-top-color: var(--status-ok);
+}
+
+.relay-55-45 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.code-diff {
+  margin: 0;
+  padding: 14px;
+  background: var(--ps-obsidian-950);
+  color: var(--ps-alabaster-100);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-x: auto;
+}
+
+.diff-del {
+  display: block;
+  background: rgba(225, 45, 83, 0.18);
+  color: #FF8DA4;
+  padding: 0 6px;
+}
+
+.diff-add {
+  display: block;
+  background: rgba(31, 157, 107, 0.2);
+  color: #6BE4B3;
+  padding: 0 6px;
+}
+
+.stale-card {
+  padding: 16px;
+  background: var(--subtle);
+  border: 1px solid var(--border-ctrl);
+  border-left: 3px solid var(--cobalt-seam);
+  border-radius: var(--r-panel);
+  margin-bottom: 16px;
+}
+
+/* ==========================================================================
+   SPREAD 08: Quiet Editorial 50/50 Paper & Evidence Inset (Wick)
+   ========================================================================== */
+.paper-50-50 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: clamp(24px, 4vw, 52px);
+  align-items: start;
+}
+
+.wick-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wick-msg {
+  padding: 16px 18px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+}
+
+.wick-msg-user {
+  border-left: 2px solid var(--ink);
+}
+
+.wick-msg-assistant {
+  border-left: 2px solid var(--cobalt-seam);
+}
+
+.evidence-inset {
+  padding: 20px;
+  background: var(--elevated);
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: 72px repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  margin: 14px 0;
+  align-items: center;
+}
+
+.cal-tick {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.cal-row-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.cal-slot {
+  appearance: none;
+  min-height: 44px;
+  padding: 4px;
+  border-radius: var(--r-panel);
+  border: 1px solid var(--border-ctrl);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-align: center;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+.cal-slot.is-busy {
+  background: repeating-linear-gradient(-45deg, var(--subtle), var(--subtle) 4px, var(--hatch-ink) 4px, var(--hatch-ink) 5px);
+  color: var(--ink-2);
+}
+
+.cal-slot.is-proposed {
+  border: 2px solid var(--cobalt-seam);
+  color: var(--cobalt-text);
+  background: var(--elevated);
+}
+
+.cal-receipt {
+  padding: 18px;
+  border: 1px solid var(--border-ctrl);
+  border-left: 3px solid var(--ember-seam);
+  border-radius: var(--r-panel);
+  background: var(--canvas);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ==========================================================================
+   SPREAD 09: Asymmetric Quad Telemetry Bench (58/42 + 42/58)
+   ========================================================================== */
+.quad-row-a {
+  display: grid;
+  grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.quad-row-b {
+  display: grid;
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+  gap: 20px;
+}
+
+.motion-track {
+  position: relative;
+  height: 48px;
+  background: var(--canvas);
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.motion-runner {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 64px;
+  height: 34px;
+  border-radius: var(--r-control);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  transform: translateX(0);
+}
+
+.motion-runner.glide {
+  background: var(--ember-fill);
+  color: var(--ember-fill-ink);
+}
+
+.motion-runner.snap {
+  background: var(--cobalt-seam);
+  color: #FFFFFF;
+}
+
+.motion-track.at-end .motion-runner {
+  transform: translateX(calc(100% * 2.6));
+}
+
+.hit-inspect-active .btn,
+.hit-inspect-active .tab-btn {
+  outline: 1px dashed var(--cobalt-seam);
+  outline-offset: 1px;
+}
+
+.resilience-box {
+  min-height: 150px;
+  padding: 18px;
+  background: var(--canvas);
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.progress-bar-calm {
+  height: 4px;
+  width: 100%;
+  background: var(--hairline);
+  overflow: hidden;
+}
+
+.progress-bar-calm-fill {
+  height: 100%;
+  width: 62%;
+  background: var(--cobalt-seam);
+}
+
+/* Accessible Native Dialog (Escape to close, R-26 / R-32) */
+dialog.ps-dialog {
+  max-width: 460px;
+  width: calc(100% - 32px);
+  padding: 24px;
+  border: 1px solid var(--border-ctrl);
+  border-top: 3px solid var(--ember-seam);
+  border-radius: var(--r-panel);
+  background: var(--ps-obsidian-850);
+  color: var(--ps-alabaster-100);
+  --ink: var(--ps-alabaster-100);
+  --ink-2: var(--ps-obsidian-250);
+  --elevated: var(--ps-obsidian-750);
+  --subtle: var(--ps-obsidian-800);
+  --border-ctrl: var(--ps-obsidian-400);
+  --ember-fill: var(--ps-ember-400);
+  --ember-fill-ink: var(--ps-obsidian-950);
+  --ember-fill-hover: var(--ps-ember-300);
+  --focus-color: var(--ps-ember-400);
+}
+
+dialog.ps-dialog::backdrop {
+  background: rgba(8, 9, 12, 0.72);
+}
+
+/* ==========================================================================
+   SPREAD 10: NASA/NYCTA Prohibition Folio + Live DOM Audit + Colophon
+   ========================================================================== */
+.prohibit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.prohibit-card {
+  padding: 16px;
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prohibit-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+}
+
+.do-box {
+  padding: 8px;
+  border: 1px solid var(--status-ok);
+  border-radius: var(--r-panel);
+}
+
+.dont-box {
+  padding: 8px;
+  border: 1px solid var(--status-err);
+  border-radius: var(--r-panel);
+}
+
+.audit-ledger {
+  padding: 20px;
+  background: var(--elevated);
+  border: 1px solid var(--border-ctrl);
+  border-radius: var(--r-panel);
+  margin-bottom: 24px;
+}
+
+.audit-results {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.audit-item {
+  padding: 10px 12px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-panel);
+  background: var(--canvas);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.book-footer {
+  padding: 28px 0 48px;
+  background: var(--canvas);
+  color: var(--ink-2);
+  font-size: 0.86rem;
+}
+
+.colophon-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 24px;
+  padding-top: 20px;
+  border-top: 2px solid var(--ink);
+}
+
+/* ==========================================================================
+   Reduced Motion Compliance (R-19, R-39)
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* ==========================================================================
+   Multi-State Responsive Reflow (Phone / Tablet / Desktop - R-03)
+   Scoped to screen so 297mm landscape print preserves full multi-column spreads
+   ========================================================================== */
+@media screen and (max-width: 1040px) {
+  .cover-grid,
+  .rail-stage-grid,
+  .optical-bench,
+  .editorial-65-35,
+  .relief-stage-top,
+  .relay-55-45,
+  .paper-50-50,
+  .quad-row-a,
+  .quad-row-b,
+  .crosswalk-strip,
+  .spread-03-head,
+  .colophon-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tri-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stage-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prohibit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .optical-panoramic {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .status-ortho-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .header-edition {
+    display: none;
+  }
+
+  .polarity-group {
+    display: none;
+  }
+
+  .spread {
+    padding: 36px 0;
+  }
+
+  .cover-meta-row,
+  .cover-thesis-grid,
+  .sim-controls-row,
+  .loupe-stage,
+  .radius-staircase,
+  .stage-rail,
+  .prohibit-grid,
+  .status-ortho-grid,
+  .prohibit-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .optical-panoramic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sim-preview-surface {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cal-grid {
+    grid-template-columns: 56px repeat(6, minmax(42px, 1fr));
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .motion-track.at-end .motion-runner {
+    transform: translateX(140px);
+  }
+}
+
+/* ==========================================================================
+   10-Page Landscape Monograph Print Specification (@media print)
+   297mm x 186mm (16:10 Landscape Architectural Book)
+   ========================================================================== */
+@page {
+  size: 297mm 186mm;
+  margin: 0;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html, body {
+    width: 297mm;
+    background: #FFFFFF;
+    font-size: 10px;
+    line-height: 1.42;
+  }
+
+  .book-header,
+  .chapter-drawer,
+  .skip-link,
+  .no-print {
+    display: none !important;
+  }
+
+  .spread {
+    width: 297mm;
+    height: 186mm;
+    padding: 8mm 11mm;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    border-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .spread:last-of-type {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .spread-inner {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+  }
+
+  .folio-bar {
+    margin-bottom: 9px;
+    padding-bottom: 5px;
+    font-size: 8.5px;
+  }
+
+  .cover-title {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  .spread-title {
+    font-size: 20px;
+  }
+
+  .spread-lead {
+    font-size: 10px;
+    line-height: 1.42;
+  }
+
+  .panel, .thesis-box, .slider-card, .tri-col, .prohibit-card, .audit-ledger, .evidence-inset, .relief-canvas-panel, .stale-card, .wick-msg {
+    padding: 8px 10px;
+  }
+
+  .plate-caption {
+    padding: 5px 8px;
+    font-size: 8.5px;
+  }
+
+  .plate-frame img {
+    max-height: 62mm;
+    object-fit: cover;
+  }
+
+  .spread-01 .plate-frame img {
+    max-height: 98mm;
+  }
+
+  #spread-01 .cover-grid {
+    gap: 24px;
+  }
+  #spread-01 .cover-mark-wrap {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+  }
+  #spread-01 .cover-meta-row {
+    padding: 8px 0;
+    margin-bottom: 10px;
+  }
+  #spread-01 .cover-scope {
+    font-size: 10px;
+    margin-bottom: 10px;
+  }
+  #spread-01 .cover-thesis-grid {
+    gap: 10px;
+  }
+
+  #spread-02 .rail-stage-grid {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+  }
+  #spread-02 .dual-sim-stage {
+    gap: 10px;
+  }
+
+  #spread-03 .plate-frame {
+    margin-bottom: 10px !important;
+  }
+  #spread-03 .plate-frame img {
+    max-height: 36mm;
+  }
+  #spread-03 .tri-grid {
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  #spread-03 .tri-elevated {
+    padding: 8px 10px;
+    gap: 5px;
+  }
+  #spread-03 .spread-03-head {
+    margin-bottom: 10px;
+    gap: 12px;
+  }
+
+  #spread-04 .optical-panoramic {
+    padding: 10px;
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+  #spread-04 .optical-step {
+    padding: 6px;
+    gap: 5px;
+  }
+  #spread-04 .loupe-box {
+    min-height: 124px;
+    padding: 8px;
+  }
+  #spread-04 .spec-table th,
+  #spread-04 .spec-table td {
+    padding: 5px 6px;
+    font-size: 9px;
+  }
+
+  #spread-05 .type-specimen-box {
+    padding: 12px 14px;
+  }
+  #spread-05 .type-display-sample {
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+  #spread-05 .measure-frame {
+    margin: 10px 0;
+  }
+  #spread-05 .tnum-demo {
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 9px;
+  }
+  #spread-05 .plate-frame img {
+    max-height: 60mm;
+  }
+  #spread-05 .radius-card {
+    min-height: 52px;
+    padding: 8px;
+  }
+
+  #spread-06 .relief-stage-top {
+    margin-bottom: 10px;
+    gap: 12px;
+  }
+  #spread-06 .relief-svg {
+    max-height: 165px;
+  }
+  #spread-06 .plate-frame img {
+    max-height: 62mm;
+  }
+  #spread-06 .drawer-table th,
+  #spread-06 .drawer-table td {
+    padding: 6px 8px;
+    font-size: 9px;
+  }
+
+  #spread-07 .stage-rail {
+    margin: 10px 0 12px;
+    gap: 8px;
+  }
+  #spread-07 .stage-node {
+    padding: 8px 10px;
+  }
+  #spread-07 .code-diff {
+    padding: 8px 10px;
+    font-size: 9px;
+  }
+  #spread-07 .stale-card {
+    margin-bottom: 10px;
+  }
+  #spread-07 .plate-frame img {
+    max-height: 56mm;
+  }
+
+  #spread-08 .plate-frame img {
+    max-height: 58mm;
+  }
+  #spread-08 .wick-thread {
+    gap: 10px;
+  }
+  #spread-08 .cal-slot {
+    min-height: 30px;
+    font-size: 8.5px;
+  }
+
+  #spread-09 .quad-row-a {
+    margin-bottom: 12px;
+    gap: 12px;
+  }
+  #spread-09 .quad-row-b {
+    gap: 12px;
+  }
+  #spread-09 .motion-track {
+    height: 36px;
+    margin: 6px 0;
+  }
+  #spread-09 .motion-runner {
+    height: 24px;
+    top: 5px;
+  }
+  #spread-09 .resilience-box {
+    min-height: 104px;
+    padding: 10px 12px;
+  }
+
+  #spread-10 .plate-frame img {
+    max-height: 44mm;
+  }
+  #spread-10 .prohibit-grid {
+    gap: 8px;
+    margin: 10px 0;
+  }
+  #spread-10 .prohibit-card {
+    padding: 7px 9px;
+    gap: 5px;
+  }
+  #spread-10 .audit-ledger {
+    padding: 8px 10px;
+    margin-bottom: 0;
+  }
+  #spread-10 .audit-results {
+    margin-top: 8px;
+    gap: 5px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  #spread-10 .audit-item {
+    padding: 5px 7px;
+    font-size: 8px;
+  }
+
+  .index-ledger a {
+    min-height: 20px;
+    padding: 2px 4px;
+    font-size: 9.5px;
+  }
+
+  .btn, .tab-btn, .token-chip-btn {
+    min-height: 24px;
+    padding: 3px 8px;
+    font-size: 9px;
+  }
+
+  .tab-strip {
+    margin-bottom: 10px;
+  }
+
+  input[type="range"] {
+    min-height: 22px;
+  }
+
+  .crosswalk-table th,
+  .crosswalk-table td {
+    padding: 5px 6px;
+    font-size: 9px;
+  }
+
+  .book-footer {
+    display: none !important;
+  }
+}
