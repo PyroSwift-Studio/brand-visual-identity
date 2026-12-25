@@ -1,0 +1,235 @@
+{
+  "engine": "Chrome/159.0.8154.113",
+  "offline": true,
+  "externalRequests": 0,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "assets": {
+    "spreads": 10,
+    "loadedFaces": [
+      "Space Grotesk:700",
+      "Inter:400",
+      "Inter:600",
+      "JetBrains Mono:400"
+    ],
+    "images": [
+      {
+        "src": "plates/01-monolith-seam-cover.jpg",
+        "loaded": true,
+        "natural": "1344x756",
+        "hasDims": true
+      },
+      {
+        "src": "plates/02-tri-polarity-materials.jpg",
+        "loaded": true,
+        "natural": "1344x756",
+        "hasDims": true
+      },
+      {
+        "src": "plates/03-folded-paper-grid-relief.jpg",
+        "loaded": true,
+        "natural": "1152x864",
+        "hasDims": true
+      },
+      {
+        "src": "plates/04-machined-system-relief.jpg",
+        "loaded": true,
+        "natural": "1344x756",
+        "hasDims": true
+      },
+      {
+        "src": "plates/05-causal-seam-trajectory.jpg",
+        "loaded": true,
+        "natural": "1344x756",
+        "hasDims": true
+      },
+      {
+        "src": "plates/06-alabaster-evidence-inset.jpg",
+        "loaded": true,
+        "natural": "1152x864",
+        "hasDims": true
+      },
+      {
+        "src": "plates/07-prohibition-material-study.jpg",
+        "loaded": true,
+        "natural": "1344x756",
+        "hasDims": true
+      }
+    ],
+    "emDashes": 0,
+    "blurCount": 0,
+    "h1Count": 1,
+    "lang": "en",
+    "title": "PyroSwift Studio UI/UX Design Book v4 (Machined Thermal Precision)"
+  },
+  "layouts": [
+    {
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyWidth": 320,
+      "overflow": false
+    },
+    {
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyWidth": 375,
+      "overflow": false
+    },
+    {
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyWidth": 768,
+      "overflow": false
+    },
+    {
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyWidth": 1280,
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyWidth": 1440,
+      "overflow": false
+    }
+  ],
+  "reducedMotionCheck": {
+    "matches": true,
+    "transitionDuration": "1e-05s"
+  },
+  "clickThrough": [
+    {
+      "name": "Header chapter index drawer",
+      "pass": true,
+      "detail": "opens and closes cleanly"
+    },
+    {
+      "name": "Header 4-mode polarity switcher",
+      "pass": true,
+      "detail": "cycles Alabaster/Obsidian/Void/Spreads"
+    },
+    {
+      "name": "Spread 02 Dual-Temperature proportion gate & reset",
+      "pass": true,
+      "detail": "triggers BREACH at 7.0% and resets cleanly to 1.4 / 2.6%"
+    },
+    {
+      "name": "Spread 03 Synchronized token crosswalk & copy",
+      "pass": true,
+      "detail": "highlights 3 polarities, computes WCAG, copies token"
+    },
+    {
+      "name": "Spread 04 Optical floor magnifier & register swap",
+      "pass": true,
+      "detail": "auto-swaps 18-facet/6-plane at 31/32px and flags <16px"
+    },
+    {
+      "name": "Spread 05 Typography measure, grid & radius bench",
+      "pass": true,
+      "detail": "grid overlay, tnum toggle, and 0/2/4px radius notes work"
+    },
+    {
+      "name": "Spread 06 Machined System Relief apparatus",
+      "pass": true,
+      "detail": "unknown gap disables action; contention pause confirms and recovers"
+    },
+    {
+      "name": "Spread 07 Relay causal handoff console",
+      "pass": true,
+      "detail": "locks Apply on Unknown/Requested; unlocks on Verified Pass"
+    },
+    {
+      "name": "Spread 08 Wick calendar conflict & receipt",
+      "pass": true,
+      "detail": "recomputes 13:00 on conflict, collapses to receipt, undoes cleanly"
+    },
+    {
+      "name": "Spread 09 Motion lab, dialog & R-27 resilience",
+      "pass": true,
+      "detail": "all controls, dialog Escape/close, and Empty/Loading/Error/Loaded work"
+    },
+    {
+      "name": "Spread 10 Live DOM self-audit gate",
+      "pass": true,
+      "detail": "8 checks passed"
+    },
+    {
+      "name": "Keyboard 1-0 spread navigation & CSP hygiene",
+      "pass": true,
+      "detail": "keys 1-0 announce and jump; 0 inline onclick handlers"
+    }
+  ],
+  "printMetrics": [
+    {
+      "page": 1,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 2,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 3,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 4,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 5,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 6,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 7,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 8,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 9,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    },
+    {
+      "page": 10,
+      "width": 1123,
+      "height": 703,
+      "scrollHeight": 703,
+      "overflowPx": 0
+    }
+  ]
+}
